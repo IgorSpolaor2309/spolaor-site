@@ -1,6 +1,6 @@
 {
   "turno": "2026-11-30-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "anuncio-reprovado-pagina-de-destino-google-ads",
   "inicio": "2026-11-30T18:09:17-03:00",
@@ -121,6 +121,10 @@
     "observacoes": "Subagente revisor conferiu as 13 afirmações contra o texto extraído das fontes: aprovar com correções. Corrigido: abertura sem afirmação de frequência ('na maioria das vezes'); 'quase todos' virou 'boa parte' com ressalva de pontos técnicos e de que abrir no navegador não garante acesso do AdsBot; intersticial descrito por inteiro; link ao artigo de domínio sem prometer data de vencimento; trechos quase literais reescritos; 'o mais seguro' virou recomendação; Índice de qualidade com 'itens como'; itens de recomendação marcados na lista final; 'não rastreável' e 'inacessível' identificados como dois grupos da política."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-11-30T21:14:10.221Z",
+    "url": "https://blog.spolaortecnologia.com.br/anuncio-reprovado-pagina-de-destino-google-ads",
+    "commit": "3c6257a1f6ab24f76796759245ac6b4aeb046603",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
