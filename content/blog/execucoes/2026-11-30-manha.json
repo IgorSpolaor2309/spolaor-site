@@ -1,0 +1,171 @@
+{
+  "turno": "2026-11-30-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "pagina-de-agendamento-google-agenda-para-negocio",
+  "inicio": "2026-11-30T08:06:42-03:00",
+  "fim": "2026-11-30T09:10:00-03:00",
+  "motivo": "Dúvida prática de quem agenda por mensagem (pauta 'agenda-por-mensagem'): a página de agendamento gratuita do Google Agenda resolve? Todas as regras e limites vêm da Central de Ajuda oficial lida nesta execução. Serviço principal (agendamento) diferente do artigo anterior (automação), e fora do tema LGPD, que já teve dois textos na semana anterior.",
+  "temas": [
+    {
+      "tema": "Página de agendamento do Google Agenda: o que a conta gratuita faz e onde para",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais lidas; liga limites concretos (uma página, sem Pix, lembretes pagos) ao serviço de agendamento online."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013, art. 2º)",
+      "notas": "utilidade 4, servico 5, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto nos artigos vender-pelo-whatsapp-ou-loja-virtual-quando-mudar e cliente-desistiu-da-compra-online-direito-de-arrependimento."
+    },
+    {
+      "tema": "Landing page para anúncio e requisitos de destino do Google Ads",
+      "notas": "utilidade 4, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Página oficial não lida nesta execução; fica na pauta."
+    },
+    {
+      "tema": "Banner de cookies do site (guia da ANPD)",
+      "notas": "utilidade 4, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Evitar terceiro texto de LGPD em pouco tempo."
+    },
+    {
+      "tema": "Novidades de Google/Meta/WhatsApp para pequenas empresas em novembro",
+      "notas": "utilidade 2, servico 3, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Busca não trouxe mudança nova de novembro com página oficial; itens encontrados já cobertos (Gemini, agente da Meta, WhatsApp no Perfil)."
+    }
+  ],
+  "pesquisas": [
+    "novidades novembro 2026 Perfil da Empresa Google WhatsApp Business Instagram pequenas empresas",
+    "Decreto 7.962/2013 informações obrigatórias loja virtual CNPJ endereço site",
+    "agendamento por WhatsApp ou agendamento online clínica salão dúvidas",
+    "Google Agenda programação de horários agendamento recursos premium conta pessoal ajuda",
+    "Google Ads requisitos de destino política página de destino ajuda"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/calendar/answer/16287038?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": "Matriz de recursos premium extraída do HTML (marcas são imagens)."
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/10729749?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/190998?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/13762729?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/10733297?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/10737245?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/11902347?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": "Lida; usada para a ressalva sobre verificação de e-mail, não citada como fonte."
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/10730791?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": "Lida; não usada."
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/11423292?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": "Baixada; não usada."
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/16287054?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": "Baixada; não usada."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "lida": false,
+      "como": "não aberta",
+      "observacao": "Tema descartado por já estar coberto em artigos anteriores."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Conta pessoal ou Business Starter: uma única página de agendamento",
+      "fonte": "https://support.google.com/calendar/answer/16287038?hl=pt-BR",
+      "trecho": "Com uma Conta do Google pessoal ou um plano do Workspace Business Starter, você pode criar uma única página de agendamento de horário"
+    },
+    {
+      "afirmacao": "Recursos premium e quais planos os têm (matriz)",
+      "fonte": "https://support.google.com/calendar/answer/16287038?hl=pt-BR",
+      "trecho": "Criar mais de um agendamento de horários / Enviar lembretes automáticos por e-mail / Verificar a disponibilidade em várias agendas / Aceitar pagamentos por horários (tabela; sem marca para Google One Premium, Google AI Pro e Google AI Ultra)"
+    },
+    {
+      "afirmacao": "Frontline, Essentials e assinaturas antigas não podem usar",
+      "fonte": "https://support.google.com/calendar/answer/16287038?hl=pt-BR",
+      "trecho": "no Workspace Frontline, no Essentials ou em uma assinatura mais antiga que deixou de ser comercializada, não é possível fazer esses agendamentos."
+    },
+    {
+      "afirmacao": "Criação só no computador; antecedência mínima padrão de 4 h",
+      "fonte": "https://support.google.com/calendar/answer/10729749?hl=pt-BR",
+      "trecho": "Não é possível criar um agendamento de horários no app Agenda para Android ou iPhone e iPad. [...] por padrão, há um tempo mínimo de antecedência de 4 horas"
+    },
+    {
+      "afirmacao": "Configurações: intervalo, máximo por dia, local, formulário com nome, sobrenome e e-mail obrigatórios",
+      "fonte": "https://support.google.com/calendar/answer/10729749?hl=pt-BR",
+      "trecho": "Intervalo: adicione tempo entre os horários na sua agenda. Número máximo de agendamentos por dia [...] campos obrigatórios para: Nome Sobrenome Endereço de e-mail"
+    },
+    {
+      "afirmacao": "Horário marcado entra na agenda; página bloqueia horários indisponíveis",
+      "fonte": "https://support.google.com/calendar/answer/190998?hl=pt-BR",
+      "trecho": "Quando alguém agenda um horário, ele é adicionado à sua agenda. Para evitar conflitos com outros eventos na sua agenda, a página de agendamento de horário bloqueia os horários em que você não está disponível."
+    },
+    {
+      "afirmacao": "Pagamento só cartão de crédito, Apple Pay e Google Pay, via Stripe; reembolso não automático",
+      "fonte": "https://support.google.com/calendar/answer/13762729?hl=pt-BR",
+      "trecho": "Os clientes só podem escolher entre as opções de pagamento por cartão de crédito, Apple Pay e Google Pay. [...] O reembolso não é processado automaticamente"
+    },
+    {
+      "afirmacao": "Página pública mostra foto e nome; incorporação em sites (Wix, WordPress, Google Sites)",
+      "fonte": "https://support.google.com/calendar/answer/10733297?hl=pt-BR",
+      "trecho": "Sua página de agendamento de horário é sempre pública. Todos que tiverem o link poderão visualizar: A página de agendamento de horário Foto do perfil Nome da conta"
+    },
+    {
+      "afirmacao": "E-mail de confirmação encaminhado permite cancelar; cancelamento libera o horário",
+      "fonte": "https://support.google.com/calendar/answer/10737245?hl=pt-BR",
+      "trecho": "o horário do compromisso cancelado aparece como disponível na página de agendamento. [...] o destinatário poderá cancelar o horário agendado."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente revisor conferiu contra o texto extraído das fontes e o HTML da matriz: aprovar com correções. Corrigido: citação não literal ('só podem'); abertura passou a separar Google One/Workspace e excluir o Business Starter; 'um tipo de atendimento' virou 'uma única duração'; lembretes por e-mail restritos aos planos que os têm; redação da matriz (agendas secundárias, verificação de e-mail para quem não tem Conta do Google); ressalva da foto em agendas secundárias; cancelamento descrito como do organizador e frase sobre encaixe marcada como hipótese; removido 'profissional' da descrição do serviço; referente de 'ela' corrigido."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

@@ -280,6 +280,20 @@
       "pergunta": "Orçamento aprovado pelo WhatsApp vale? Como registrar a aprovação do cliente e as mudanças depois dela (conferir art. 40 e art. 39, VI, do CDC)",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "pagina-agendamento-google-agenda",
+      "servico": "agendamento",
+      "pergunta": "Página de agendamento do Google Agenda: o que a conta gratuita faz e quando um agendamento online próprio faz mais sentido",
+      "situacao": "usado",
+      "slug": "pagina-de-agendamento-google-agenda-para-negocio"
+    },
+    {
+      "id": "sinal-pix-horario-marcado",
+      "servico": "agendamento",
+      "pergunta": "Sinal por Pix para horário marcado: como cobrar, conferir e devolver sem fazer tudo pela conversa (conferir regras do Pix no Banco Central e o CDC antes de escrever)",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }
