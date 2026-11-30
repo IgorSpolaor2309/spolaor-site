@@ -19,8 +19,8 @@
       "id": "landing-page-anuncio",
       "servico": "sites",
       "pergunta": "Landing page para anúncio: o que ela precisa ter para o contato acontecer",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "anuncio-reprovado-pagina-de-destino-google-ads"
     },
     {
       "id": "dominio-e-hospedagem",
@@ -292,6 +292,13 @@
       "id": "sinal-pix-horario-marcado",
       "servico": "agendamento",
       "pergunta": "Sinal por Pix para horário marcado: como cobrar, conferir e devolver sem fazer tudo pela conversa (conferir regras do Pix no Banco Central e o CDC antes de escrever)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "telefone-whatsapp-no-site-texto",
+      "servico": "diagnostico-site",
+      "pergunta": "Telefone e WhatsApp no site: por que deixar em texto clicável e não em imagem, e como conferir no celular",
       "situacao": "ideia",
       "slug": null
     }

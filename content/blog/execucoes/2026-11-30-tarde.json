@@ -1,0 +1,126 @@
+{
+  "turno": "2026-11-30-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "anuncio-reprovado-pagina-de-destino-google-ads",
+  "inicio": "2026-11-30T18:09:17-03:00",
+  "fim": "2026-11-30T18:45:00-03:00",
+  "motivo": "Não houve novidade que corrigisse ou complementasse o artigo da manhã (página de agendamento do Google Agenda): a busca não trouxe mudança recente com página oficial. Escolhido um assunto diferente, adiado de manhã por falta de leitura da fonte: o que reprova um anúncio por causa da página de destino, com a política oficial do Google Ads lida nesta execução. Serviço principal (sites/diagnóstico de site) diferente do artigo da manhã (agendamento).",
+  "temas": [
+    {
+      "tema": "Anúncio reprovado por causa da página de destino (Requisitos de destino do Google Ads)",
+      "notas": "utilidade 4, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Política oficial lida na íntegra; traduz regras em erros comuns de pequenos negócios e leva a landing page e diagnóstico de site."
+    },
+    {
+      "tema": "Complemento ao artigo da manhã (novidades no agendamento do Google Agenda)",
+      "notas": "utilidade 3, servico 5, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade nova encontrada; nada a corrigir ou complementar."
+    },
+    {
+      "tema": "Banner de cookies do site (guia da ANPD)",
+      "notas": "utilidade 4, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "LGPD já teve três textos na semana anterior."
+    },
+    {
+      "tema": "Aprovação de orçamento pelo WhatsApp (CDC art. 40)",
+      "notas": "utilidade 4, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Orçamento já tratado em 27/11; fonte não lida nesta execução."
+    },
+    {
+      "tema": "Novidades WhatsApp Business/Instagram/Perfil da Empresa",
+      "notas": "utilidade 2, servico 3, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Busca só trouxe material de fornecedores, sem página oficial com mudança recente."
+    }
+  ],
+  "pesquisas": [
+    "Google Agenda agendamento de horários novidade lembretes pagamento novembro 2026",
+    "WhatsApp Business Perfil da Empresa Google Instagram mudança pequenas empresas dezembro 2026",
+    "Google Ads política página de destino requisitos de destino ajuda",
+    "anúncio reprovado \"destino não funciona\" Google Ads site pequena empresa dúvida"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": "Página inteira lida (todas as seções da política)."
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/14086?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": ""
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "A política exige página funcional, útil e fácil de navegar; versão em inglês é a oficial",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "o site seja funcional, útil e fácil de navegar [...] A versão em inglês é a versão oficial usada para aplicar as políticas do Google Ads."
+    },
+    {
+      "afirmacao": "Erros 403/404/500 ao AdsBot e mensagens como 'Site em construção' reprovam; URL com erro de digitação gera 404",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "Exemplos: \"Você acessou esta página por engano\", \"Ops! Não tem nada aqui!\", \"Site em construção\" [...] Se o URL fornecido estiver incorreto ou tiver um erro de digitação, o destino vai retornar um erro \"Página não encontrada (404)\""
+    },
+    {
+      "afirmacao": "Erro de DNS: domínio não registrado ou expirado",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "Seu domínio da web não está registrado oficialmente ou expirou."
+    },
+    {
+      "afirmacao": "Conteúdo insuficiente: domínio reservado, 'Em breve', página em branco, páginas intermediárias, conteúdo copiado",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "um domínio reservado, um site que se destina apenas a reservar um endereço da Web, mostrando \"Em construção\", \"Em breve\" ou mensagens semelhantes."
+    },
+    {
+      "afirmacao": "Experiência de destino: pop-ups que impedem ver o conteúdo, botão Voltar, site lento, link para download/arquivo/e-mail; intersticial aceito se não impede sair",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "Sites com pop-ups ou intersticiais que impedem o usuário de conferir o conteúdo solicitado, sites que desativam ou interferem no botão \"Voltar\" do navegador ou sites que não são carregados rapidamente"
+    },
+    {
+      "afirmacao": "Domínio do anúncio diferente do URL final ou redirecionamento para outro domínio reprova (exceção com aprovação prévia)",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "o URL de visualização precisa representar corretamente o destino, e o URL final não pode redirecionar o usuário a outro domínio."
+    },
+    {
+      "afirmacao": "robots.txt, configurações do servidor e bloqueio regional impedem o acesso do AdsBot",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "Páginas de destino que não podem ser rastreadas pelo Google AdsBot porque há uma proibição no arquivo robots.txt. Configurações do lado do servidor que impedem o Google AdsBot de acessar a página de destino."
+    },
+    {
+      "afirmacao": "Telefone do anúncio: no site do mesmo domínio, em texto; ou confirmar domínio via Search Console/tag",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "O URL de verificação precisa ter o mesmo domínio que o URL de visualização do seu anúncio. O número precisa ser um texto. Se for uma imagem, não obedecerá à política."
+    },
+    {
+      "afirmacao": "Sem suspensão imediata; aviso pelo menos 7 dias antes",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "Violações dessa política não levam à suspensão imediata da conta. O Google vai enviar um aviso pelo menos 7 dias antes da suspensão."
+    },
+    {
+      "afirmacao": "Campanhas inteligentes podem usar o Perfil da Empresa como destino",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "Os usuários de campanhas inteligentes poderão escolher o Perfil da Empresa (otimizado para seu anúncio) deles como página de destino se o site não estiver funcionando."
+    },
+    {
+      "afirmacao": "Experiência na página de destino é fator do Índice de qualidade",
+      "fonte": "https://support.google.com/google-ads/answer/14086?hl=pt-BR",
+      "trecho": "A experiência na página de destino é um dos vários fatores que determinam o Índice de qualidade de uma palavra-chave."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente revisor conferiu as 13 afirmações contra o texto extraído das fontes: aprovar com correções. Corrigido: abertura sem afirmação de frequência ('na maioria das vezes'); 'quase todos' virou 'boa parte' com ressalva de pontos técnicos e de que abrir no navegador não garante acesso do AdsBot; intersticial descrito por inteiro; link ao artigo de domínio sem prometer data de vencimento; trechos quase literais reescritos; 'o mais seguro' virou recomendação; Índice de qualidade com 'itens como'; itens de recomendação marcados na lista final; 'não rastreável' e 'inacessível' identificados como dois grupos da política."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
