@@ -1,0 +1,119 @@
+{
+  "turno": "2026-12-01-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "sinal-por-pix-horario-marcado",
+  "inicio": "2026-12-01T18:09:24-03:00",
+  "fim": "2026-12-01T18:14:33-03:00",
+  "motivo": "Turno da tarde: o artigo da manhã (descadastro de promoções no WhatsApp) não tinha novidade a corrigir ou complementar (o changelog da Marketing Messages API da Meta só trouxe, em 20/11, mudança de código de erro a partir de março de 2027, sem relação com o descadastro). Escolhido o item da pauta 'sinal-pix-horario-marcado' (agendamento), serviço diferente do artigo da manhã, com regras lidas no original (Regulamento Pix no site do Banco Central, Código Civil e CDC no Planalto).",
+  "temas": [
+    {
+      "tema": "Sinal por Pix para horário marcado: cobrar, conferir e devolver",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; regras do Pix (devolução, Pix Cobrança) e da lei (arras, CDC) confirmadas no original."
+    },
+    {
+      "tema": "Banner de cookies do site (guia da ANPD)",
+      "notas": "utilidade 3, servico 4, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Já tratado com destaque no artigo sobre aviso de privacidade no site."
+    },
+    {
+      "tema": "Preferências de marketing no WhatsApp (erro 131050) como complemento do artigo da manhã",
+      "notas": "utilidade 3, servico 3, busca 2, original 3",
+      "decisao": "adiado",
+      "motivo": "Sem novidade posterior ao artigo da manhã; o artigo já cita o código 131050."
+    },
+    {
+      "tema": "Telefone e WhatsApp no site em texto clicável",
+      "notas": "utilidade 3, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Sem fonte oficial lida nesta execução."
+    }
+  ],
+  "pesquisas": [
+    "novidades dezembro 2026 WhatsApp Business Google Perfil da Empresa Pix regra nova pequenas empresas",
+    "WhatsApp Business marketing messages opt-out update November 2026",
+    "site da empresa banner de cookies obrigatório LGPD ANPD guia cookies pequena empresa",
+    "Banco Central Pix devolução pelo recebedor prazo 90 dias regulamento Pix Resolução BCB 1",
+    "sinal arras Código Civil art. 418 desistência devolução em dobro consultório agendamento sinal Pix cancelamento cliente"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=1",
+      "lida": true,
+      "como": "curl na API de conteúdo do próprio site (bcb.gov.br/api/conteudo/app/normativos/exibenormativo), que alimenta a página; texto extraído com python",
+      "observacao": "Versão 43 do normativo; arts. 11-A, 11-C, 40, 41 e 41-A lidos na redação vigente."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": "Arts. 417 a 420 (art. 418 com redação da Lei 14.905/2024). Primeira tentativa retornou resposta vazia; a segunda abriu."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": "Arts. 6º, 46, 49 e 51."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/changelog.md",
+      "lida": true,
+      "como": "curl",
+      "observacao": "Conferência de novidades para o artigo da manhã; não usada no artigo."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/changelog.md",
+      "lida": true,
+      "como": "curl",
+      "observacao": "Conferência de novidades; não usada no artigo."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Contratos de consumo não obrigam se o consumidor não teve oportunidade de conhecer o conteúdo antes (CDC art. 46)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Art. 46. Os contratos que regulam as relações de consumo não obrigarão os consumidores, se não lhes for dada a oportunidade de tomar conhecimento prévio de seu conteúdo"
+    },
+    {
+      "afirmacao": "Direito à informação adequada e clara sobre serviços e preço (CDC art. 6º, III)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "III - a informação adequada e clara sobre os diferentes produtos e serviços, com especificação correta de quantidade, características, composição, qualidade, tributos incidentes e preço"
+    },
+    {
+      "afirmacao": "Nulidade de cláusulas que tiram o reembolso nos casos do código ou causam desvantagem exagerada (CDC art. 51, II e IV)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "II - subtraiam ao consumidor a opção de reembolso da quantia já paga, nos casos previstos neste código; [...] IV - estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada"
+    },
+    {
+      "afirmacao": "Desistência em 7 dias quando a contratação é fora do estabelecimento, com devolução (CDC art. 49)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "O consumidor pode desistir do contrato, no prazo de 7 dias [...] sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio."
+    },
+    {
+      "afirmacao": "Sinal restituído ou abatido se o contrato é cumprido; retenção ou devolução mais o equivalente na inexecução; arrependimento (CC arts. 417, 418, 420)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "trecho": "II - por parte de quem recebeu as arras, poderá quem as deu haver o contrato por desfeito e exigir a sua devolução mais o equivalente, com atualização monetária, juros e honorários de advogado."
+    },
+    {
+      "afirmacao": "Pix Cobrança e oferta facultativa pelos participantes (Regulamento Pix arts. 11-A e 11-C)",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=1",
+      "trecho": "Art. 11-C.  A oferta do Pix Cobrança pelos participantes do Pix é facultativa"
+    },
+    {
+      "afirmacao": "Devolução iniciada pelo recebedor, total ou parcial, em até 90 dias, com saldo suficiente, remetida à instituição do pagador (arts. 40, 41 §1º, 41-A)",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=1",
+      "trecho": "deverão ser iniciadas em até 90 (noventa) dias contados da data em que houver sido realizada a transação original"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu as citações e os três trechos do frontmatter contra o texto original: todos conferem. Veredito 'aprovado com ajustes'; todos aplicados: descrição do serviço de agendamento alinhada à página (pagamento antecipado quando o projeto inclui provedor), introdução ajustada ao texto do art. 46, art. 418 II reescrito como faculdade de quem pagou, art. 41 §1º citado, corte marcado no trecho do Regulamento, data explícita da consulta, frase sem fonte sobre botão de devolução trocada por recomendação de perguntar ao banco, exemplo sem tom de garantia, ajustes de redação e 'automacao' retirado de servicos."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

@@ -292,8 +292,8 @@
       "id": "sinal-pix-horario-marcado",
       "servico": "agendamento",
       "pergunta": "Sinal por Pix para horário marcado: como cobrar, conferir e devolver sem fazer tudo pela conversa (conferir regras do Pix no Banco Central e o CDC antes de escrever)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "sinal-por-pix-horario-marcado"
     },
     {
       "id": "telefone-whatsapp-no-site-texto",
@@ -306,6 +306,13 @@
       "id": "webhook-preferencias-marketing-whatsapp",
       "servico": "automacao",
       "pergunta": "Mensagem de marketing não entregue no WhatsApp (erro 131050): o que significa e como manter o cadastro de clientes em dia com as preferências (conferir na documentação da Meta)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "politica-cancelamento-servico-agendado",
+      "servico": "agendamento",
+      "pergunta": "Política de cancelamento e remarcação para serviço com hora marcada: o que escrever, onde mostrar e o que conferir no CDC antes de publicar",
       "situacao": "ideia",
       "slug": null
     }
