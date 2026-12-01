@@ -271,8 +271,8 @@
       "id": "descadastro-promocoes-whatsapp",
       "servico": "automacao",
       "pergunta": "Cliente pediu para sair da lista de promoções: como registrar a revogação do consentimento e garantir que ninguém da equipe volte a enviar (conferir art. 8º, § 5º, e art. 18, IX, da LGPD)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "cliente-pediu-para-sair-das-promocoes-whatsapp"
     },
     {
       "id": "validade-e-aprovacao-do-orcamento",
@@ -299,6 +299,13 @@
       "id": "telefone-whatsapp-no-site-texto",
       "servico": "diagnostico-site",
       "pergunta": "Telefone e WhatsApp no site: por que deixar em texto clicável e não em imagem, e como conferir no celular",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "webhook-preferencias-marketing-whatsapp",
+      "servico": "automacao",
+      "pergunta": "Mensagem de marketing não entregue no WhatsApp (erro 131050): o que significa e como manter o cadastro de clientes em dia com as preferências (conferir na documentação da Meta)",
       "situacao": "ideia",
       "slug": null
     }

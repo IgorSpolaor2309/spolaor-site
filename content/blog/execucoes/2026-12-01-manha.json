@@ -1,0 +1,122 @@
+{
+  "turno": "2026-12-01-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "cliente-pediu-para-sair-das-promocoes-whatsapp",
+  "inicio": "2026-12-01T08:06:51-03:00",
+  "fim": "2026-12-01T08:10:51-03:00",
+  "motivo": "Item da pauta 'descadastro-promocoes-whatsapp' (automação): dúvida duradoura de operação, com as regras lidas no original (LGPD no Planalto, Política de Mensagens do WhatsApp Business e documentação da Meta). Serviço principal diferente do artigo anterior (sites/diagnóstico de site). A busca de novidades não trouxe mudança recente com página oficial que afetasse os clientes.",
+  "temas": [
+    {
+      "tema": "Cliente pediu para sair das promoções no WhatsApp: registro e descadastro",
+      "notas": "utilidade 4, servico 4, busca 3, original 4",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; regras confirmadas em fontes oficiais lidas; ângulo operacional novo (o pedido valer para todas as listas)."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "descartado",
+      "motivo": "Sobrepõe-se a artigos já publicados (arrependimento e vender pelo WhatsApp ou loja), que já tratam do decreto."
+    },
+    {
+      "tema": "Loja virtual em plataforma pronta ou sob medida",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Sem fonte oficial nova para sustentar diferencial; fica na pauta."
+    },
+    {
+      "tema": "Conferir quem pagou com Pix, boleto e cartão (baixa de recebimentos)",
+      "notas": "utilidade 4, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Exige leitura dos manuais do Banco Central; fica para outro turno."
+    }
+  ],
+  "pesquisas": [
+    "novidades novembro 2026 WhatsApp Business Google Perfil da Empresa Pix pequenas empresas mudança",
+    "loja virtual informações obrigatórias Decreto 7.962 site endereço CNPJ política de troca dúvida",
+    "WhatsApp Business política mensagens opt-out cliente pediu para parar de receber promoções empresa",
+    "WhatsApp Business Messaging Policy opt-out \"respect all requests\" marketing messages stop"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": "Arts. 7º, 8º, 10 e 18 lidos. Primeira tentativa retornou resposta vazia; a segunda abriu."
+    },
+    {
+      "url": "https://whatsappbusiness.com/pt-br/policy/?lang=pt_BR",
+      "lida": true,
+      "como": "curl + extração de texto (python)",
+      "observacao": "Última atualização: 23 de setembro de 2026. Parte do texto da página pt-BR está em inglês."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in",
+      "lida": true,
+      "como": "curl (versão .md da página)",
+      "observacao": ""
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates",
+      "lida": true,
+      "como": "curl (versão .md da página)",
+      "observacao": "Seção User preferences for marketing messages."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "O consentimento pode ser revogado a qualquer momento, por procedimento gratuito e facilitado, ratificados os tratamentos anteriores",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "trecho": "§ 5º O consentimento pode ser revogado a qualquer momento mediante manifestação expressa do titular, por procedimento gratuito e facilitado, ratificados os tratamentos realizados sob amparo do consentimento anteriormente manifestado enquanto não houver requerimento de eliminação"
+    },
+    {
+      "afirmacao": "Revogação do consentimento é direito do titular (art. 18, IX)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "trecho": "IX - revogação do consentimento, nos termos do § 5º do art. 8º desta Lei."
+    },
+    {
+      "afirmacao": "O ônus da prova do consentimento é da empresa; autorizações genéricas são nulas",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "trecho": "§ 2º Cabe ao controlador o ônus da prova de que o consentimento foi obtido em conformidade com o disposto nesta Lei. [...] § 4º O consentimento deverá referir-se a finalidades determinadas, e as autorizações genéricas para o tratamento de dados pessoais serão nulas."
+    },
+    {
+      "afirmacao": "A LGPD prevê também o legítimo interesse como base (art. 7º, IX, e art. 10)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "trecho": "IX - quando necessário para atender aos interesses legítimos do controlador ou de terceiro, exceto no caso de prevalecerem direitos e liberdades fundamentais do titular"
+    },
+    {
+      "afirmacao": "A política do WhatsApp manda respeitar pedidos de saída feitos dentro e fora do WhatsApp",
+      "fonte": "https://whatsappbusiness.com/pt-br/policy/?lang=pt_BR",
+      "trecho": "Você deve respeitar todas as solicitações (dentro e fora do WhatsApp) feitas por uma pessoa que deseja bloquear, descontinuar ou, de alguma outra forma, deixar de receber suas comunicações enviadas por meio do WhatsApp, inclusive removendo-a da sua lista de contatos."
+    },
+    {
+      "afirmacao": "Só é permitido contatar quem deu o número e a permissão",
+      "fonte": "https://whatsappbusiness.com/pt-br/policy/?lang=pt_BR",
+      "trecho": "You may only contact people on WhatsApp if: (a) they have given you their mobile phone number or username; and (b) you have received opt-in permission from the recipient confirming that they wish to receive subsequent messages or calls from you."
+    },
+    {
+      "afirmacao": "Usuários podem bloquear ou denunciar; o WhatsApp pode limitar envios com base nisso",
+      "fonte": "https://whatsappbusiness.com/pt-br/policy/?lang=pt_BR",
+      "trecho": "Os usuários podem bloquear ou denunciar empresas. Nossos sistemas podem limitar a quantidade de mensagens que uma empresa pode enviar ou de ligações que ela pode iniciar, com base nesse feedback do usuário."
+    },
+    {
+      "afirmacao": "Configuração Offers and announcements; modelo de marketing a quem parou não é entregue e falha com código 131050",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates",
+      "trecho": "If you attempt to send a marketing template to a WhatsApp user who has stopped marketing template messages from your business, the API will process the request but not send the message. [...] code set to 131050"
+    },
+    {
+      "afirmacao": "A Meta recomenda instruções claras para deixar de receber categorias de mensagens",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in",
+      "trecho": "Provide clear instructions for how people can opt out of receiving specific categories of messages, and honor these requests."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu as 7 afirmações principais e os 4 trechos contra o texto original: todas conferem; links internos válidos; sem dado inventado. Apontou 6 ajustes de baixa gravidade, todos aplicados: ressalva do § 5º sobre eliminação; 'problema com a lei' restringido ao caso de base no consentimento; aspas removidas de tradução própria; título trocado de 'garantir' para 'evitar'; 'evita bloqueio' trocado por 'reduz a chance'; duas generalizações sem fonte suavizadas."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
