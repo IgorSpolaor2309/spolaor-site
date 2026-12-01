@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-01-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "cliente-pediu-para-sair-das-promocoes-whatsapp",
   "inicio": "2026-12-01T08:06:51-03:00",
@@ -117,6 +117,10 @@
     "observacoes": "Revisor independente (subagente) conferiu as 7 afirmações principais e os 4 trechos contra o texto original: todas conferem; links internos válidos; sem dado inventado. Apontou 6 ajustes de baixa gravidade, todos aplicados: ressalva do § 5º sobre eliminação; 'problema com a lei' restringido ao caso de base no consentimento; aspas removidas de tradução própria; título trocado de 'garantir' para 'evitar'; 'evita bloqueio' trocado por 'reduz a chance'; duas generalizações sem fonte suavizadas."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-01T11:11:52.263Z",
+    "url": "https://blog.spolaortecnologia.com.br/cliente-pediu-para-sair-das-promocoes-whatsapp",
+    "commit": "9d3d68d83bcb30cd306dc17c69edb4aa9896bc2e",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
