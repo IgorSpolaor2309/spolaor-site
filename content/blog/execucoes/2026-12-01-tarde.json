@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-01-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "sinal-por-pix-horario-marcado",
   "inicio": "2026-12-01T18:09:24-03:00",
@@ -114,6 +114,10 @@
     "observacoes": "Revisor independente (subagente) conferiu as citações e os três trechos do frontmatter contra o texto original: todos conferem. Veredito 'aprovado com ajustes'; todos aplicados: descrição do serviço de agendamento alinhada à página (pagamento antecipado quando o projeto inclui provedor), introdução ajustada ao texto do art. 46, art. 418 II reescrito como faculdade de quem pagou, art. 41 §1º citado, corte marcado no trecho do Regulamento, data explícita da consulta, frase sem fonte sobre botão de devolução trocada por recomendação de perguntar ao banco, exemplo sem tom de garantia, ajustes de redação e 'automacao' retirado de servicos."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-01T21:15:43.431Z",
+    "url": "https://blog.spolaortecnologia.com.br/sinal-por-pix-horario-marcado",
+    "commit": "7fbc302e68ffdcb1800303b784a33f2882e60d5a",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
