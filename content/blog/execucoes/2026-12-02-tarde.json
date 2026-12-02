@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-02-tarde",
-  "situacao": "enviado",
+  "situacao": "atualizado",
   "acao": "atualizacao",
   "artigo": "botao-agendar-perfil-da-empresa-google",
   "inicio": "2026-12-02T18:09:34-03:00",
@@ -72,6 +72,10 @@
     "observacoes": "Revisor independente (subagente) conferiu as 5 afirmações e o trecho contra o texto original: corretos. Apontou: (1) parágrafo de recomendação sobre link próprio x provedor ficou sob o novo título — movido para antes da nova seção; (2) data de consulta na introdução — acrescentada a reconferência de 02/12/2026; (3) 'a pedido ao próprio provedor' — trocado por 'mediante pedido ao próprio provedor'. Observação opcional sobre 'Agendamento' x 'Agendamentos' mantida como está, pois cada forma segue a sua fonte."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-02T21:12:18.508Z",
+    "url": "https://blog.spolaortecnologia.com.br/botao-agendar-perfil-da-empresa-google",
+    "commit": "1d9fad452d6764d7ebbc4d7675699c8440fd95ef",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
