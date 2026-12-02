@@ -264,8 +264,8 @@
       "id": "origem-dos-contatos",
       "servico": "sistemas",
       "pergunta": "Como registrar de onde veio cada contato (Google, Instagram, indicação) na planilha ou no CRM sem dar trabalho à equipe",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "de-onde-veio-cada-cliente-origem-dos-contatos"
     },
     {
       "id": "descadastro-promocoes-whatsapp",
@@ -313,6 +313,13 @@
       "id": "politica-cancelamento-servico-agendado",
       "servico": "agendamento",
       "pergunta": "Política de cancelamento e remarcação para serviço com hora marcada: o que escrever, onde mostrar e o que conferir no CDC antes de publicar",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "ocultar-provedor-agendamento-google",
+      "servico": "agendamento",
+      "pergunta": "Atualizar o artigo do botão de agendar no Perfil da Empresa no Google: a ajuda oficial agora descreve uma chave para ocultar provedor terceirizado de agendamento ou reserva (conferir de novo na página 6218037 antes de editar)",
       "situacao": "ideia",
       "slug": null
     }

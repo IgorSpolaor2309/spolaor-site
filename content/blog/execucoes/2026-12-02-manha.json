@@ -1,0 +1,133 @@
+{
+  "turno": "2026-12-02-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "de-onde-veio-cada-cliente-origem-dos-contatos",
+  "inicio": "2026-12-02T08:06:58-03:00",
+  "fim": "2026-12-02T08:11:11-03:00",
+  "motivo": "Dúvida de operação recorrente ligada a CRM/sistemas e automação, ainda não tratada como tema próprio; fontes oficiais (Google Analytics, WhatsApp, LGPD) abertas e lidas. Serviço diferente do artigo anterior (agendamento).",
+  "temas": [
+    {
+      "tema": "De onde veio cada cliente: registrar a origem dos contatos",
+      "notas": "utilidade 4, servico 4, busca 4, original 3",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; afirmações técnicas confirmadas na ajuda oficial do Google Analytics e do WhatsApp."
+    },
+    {
+      "tema": "Orçamento aprovado pelo WhatsApp: registrar aprovação e mudanças (CDC art. 40)",
+      "notas": "utilidade 4, servico 4, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "O art. 40 e o art. 39, VI, já são explicados no artigo de orçamento sem resposta; precisa de ângulo novo."
+    },
+    {
+      "tema": "Atualização do artigo do botão de agendar: chave para ocultar provedor terceirizado no Perfil da Empresa",
+      "notas": "utilidade 4, servico 3, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Complemento válido (a ajuda oficial 6218037 agora descreve a chave de ocultar), mas é do mesmo serviço do artigo anterior (agendamento); registrado na pauta para um próximo turno."
+    },
+    {
+      "tema": "Telefone e WhatsApp no site em texto clicável",
+      "notas": "utilidade 3, servico 4, busca 3, original 3",
+      "decisao": "descartado",
+      "motivo": "Menor soma."
+    }
+  ],
+  "pesquisas": [
+    "novidades WhatsApp Business Google Perfil da Empresa Pix dezembro 2026 pequenas empresas",
+    "orçamento aprovado pelo WhatsApp tem validade CDC artigo 40 prestador de serviço",
+    "loja virtual informações obrigatórias decreto 7.962 CNPJ endereço site",
+    "Perfil da Empresa no Google ofertas de terceiros remover link de reserva pedido ajuda",
+    "Google Business Profile manage third-party ordering booking links provider remove help 2026",
+    "Google Analytics ajuda parâmetros UTM coletar dados de campanha URLs personalizados utm_source utm_medium",
+    "faq.whatsapp.com como usar o link de conversa wa.me mensagem pré-preenchida"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/analytics/answer/10917952?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Parâmetros UTM, uso obrigatório dos três, maiúsculas/minúsculas, relatório de aquisição."
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/11242870?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Definição de origem e mídia."
+    },
+    {
+      "url": "https://faq.whatsapp.com/5913398998672934/?locale=pt_BR",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "curl trouxe só o título (conteúdo carregado por script); texto lido via WebFetch, duas vezes (rotina e revisor)."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Art. 6º, III."
+    },
+    {
+      "url": "https://support.google.com/business/answer/6218037?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Não usada no artigo; base da ideia de atualização registrada na pauta."
+    },
+    {
+      "url": "https://support.google.com/business/answer/13769188?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Não usada no artigo."
+    },
+    {
+      "url": "https://support.google.com/business/answer/10842217?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Não usada no artigo."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "utm_source identifica o referenciador, utm_medium a mídia e utm_campaign a campanha (produto, slogan, código promocional).",
+      "fonte": "https://support.google.com/analytics/answer/10917952?hl=pt-BR",
+      "trecho": "utm_source: referenciador, por exemplo, google, newsletter4, outdoor. utm_medium: mídia de marketing, por exemplo, cpc, banner e e-mail. utm_campaign: produto, slogan, código promocional"
+    },
+    {
+      "afirmacao": "Ao adicionar parâmetros, devem ser usados sempre utm_source, utm_medium e utm_campaign.",
+      "fonte": "https://support.google.com/analytics/answer/10917952?hl=pt-BR",
+      "trecho": "Ao adicionar parâmetros a um URL, você deve usar sempre utm_source, utm_medium e utm_campaign."
+    },
+    {
+      "afirmacao": "Os valores diferenciam maiúsculas de minúsculas.",
+      "fonte": "https://support.google.com/analytics/answer/10917952?hl=pt-BR",
+      "trecho": "Os valores dos parâmetros diferenciam maiúsculas de minúsculas. Por exemplo, utm_source=google é diferente de utm_source=Google."
+    },
+    {
+      "afirmacao": "Os dados aparecem no relatório Aquisição > Aquisição de tráfego.",
+      "fonte": "https://support.google.com/analytics/answer/10917952?hl=pt-BR",
+      "trecho": "Você pode ver as opções Origem/mídia da sessão, Mídia da sessão, Origem da sessão e Campanha da sessão no relatório \"Aquisição > Aquisição de tráfego\"."
+    },
+    {
+      "afirmacao": "Origem é de onde vem o tráfego; mídia é como as pessoas chegam.",
+      "fonte": "https://support.google.com/analytics/answer/11242870?hl=pt-BR",
+      "trecho": "Origem: de onde vem seu tráfego, como Google, Baidu e Bing. Mídia: como os usuários chegam ao seu site ou app, por exemplo, resultados orgânicos, CPC e e-mail."
+    },
+    {
+      "afirmacao": "Link wa.me com número internacional e mensagem pronta via ?text=, que aparece no campo de texto.",
+      "fonte": "https://faq.whatsapp.com/5913398998672934/?locale=pt_BR",
+      "trecho": "Use o URL https://wa.me/númerodetelefonedowhatsapp/?text=textourl [...] A mensagem pronta será exibida automaticamente no campo destinado ao texto na conversa."
+    },
+    {
+      "afirmacao": "LGPD, princípio da necessidade: tratamento limitado ao mínimo necessário.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "trecho": "III - necessidade: limitação do tratamento ao mínimo necessário para a realização de suas finalidades"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu as 7 afirmações contra o texto original: todas OK, trechos literais, links internos existentes, sem violação do posicionamento. Corrigido: frase que sugeria que a mensagem pronta preenche o CRM sozinha (agora depende de integração e confirmação de quem atende); 'o erro mais comum' (soava como dado próprio) trocado por recomendação; 'na maioria das empresas, três coisas resolvem' trocado por 'recomendamos'; fonte GA 11242870 passou a ser citada no texto; definição de utm_campaign alinhada à fonte; ajuste de português na frase final. Sobreposição parcial com o artigo do relatório de performance (que já menciona UTM) apontada e aceita: o novo texto aprofunda e há link entre os dois."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
