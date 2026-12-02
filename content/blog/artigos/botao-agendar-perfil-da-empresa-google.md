@@ -4,15 +4,15 @@
   "descricao": "Como pôr um botão de agendamento no Perfil da Empresa no Google, a diferença entre link próprio e provedor e as regras que fazem o link ser recusado.",
   "status": "publicado",
   "publicadoEm": "2026-11-19T08:50:00-03:00",
-  "atualizadoEm": "2026-11-19T08:50:00-03:00",
+  "atualizadoEm": "2026-12-02T18:30:00-03:00",
   "turno": "2026-11-19-manha",
   "servicos": ["agendamento", "sites"],
   "fontes": [
     {
       "titulo": "Gerenciar seus links de empresas locais (Ajuda do Perfil da Empresa no Google)",
       "url": "https://support.google.com/business/answer/6218037?hl=pt-BR",
-      "consultadoEm": "2026-11-19",
-      "trecho": "Não é possível excluir manualmente provedores de agendamento ou reserva de terceiros diretamente nas configurações do Perfil da Empresa. [...] Os provedores terceirizados devem processar os pedidos de cancelamento em até 5 dias úteis."
+      "consultadoEm": "2026-12-02",
+      "trecho": "Você pode ocultar um provedor terceirizado de agendamento ou reserva diretamente no seu Perfil da Empresa [...] Ao lado do provedor terceirizado que você quer ocultar, desative a chave e selecione Confirmar. [...] Os provedores terceirizados devem processar os pedidos de cancelamento em até 5 dias úteis."
     },
     {
       "titulo": "Configurar agendamentos usando um provedor (Ajuda do Perfil da Empresa no Google)",
@@ -28,13 +28,14 @@
     }
   ],
   "historico": [
-    { "em": "2026-11-19T08:50:00-03:00", "turno": "2026-11-19-manha", "tipo": "publicacao", "resumo": "Publicação." }
+    { "em": "2026-11-19T08:50:00-03:00", "turno": "2026-11-19-manha", "tipo": "publicacao", "resumo": "Publicação." },
+    { "em": "2026-12-02T18:30:00-03:00", "turno": "2026-12-02-tarde", "tipo": "atualizacao", "resumo": "A ajuda oficial do Google (página 6218037, consultada em 02/12/2026) passou a descrever uma chave para ocultar provedor terceirizado de agendamento ou reserva direto no perfil. Acrescentado o passo a passo, a diferença entre ocultar e remover e o ajuste na lista de conferência." }
   ]
 }
 ---
 Dá para colocar um botão de agendamento no Perfil da Empresa no Google de dois jeitos: **adicionando o link da sua própria página de agendamento** ou **conectando um provedor de agendamento** parceiro do Google. Para adicionar o link próprio, o perfil precisa estar verificado. E o link não pode ser qualquer um: pelas diretrizes do Google, ele precisa levar a uma página em que o cliente consiga de fato marcar o horário, e links de redes sociais, de mensagens e encurtadores não são aceitos. Na prática, isso significa que o link do Instagram ou o link que abre a conversa no WhatsApp não servem como botão de agendar.
 
-Abaixo, o passo a passo segundo a ajuda oficial do Google (consultada em 19/11/2026), a diferença entre as duas opções e uma lista do que conferir na página de agendamento antes de colar o link.
+Abaixo, o passo a passo segundo a ajuda oficial do Google (consultada em 19/11/2026; a página de links de empresas locais foi conferida de novo em 02/12/2026), a diferença entre as duas opções e uma lista do que conferir na página de agendamento antes de colar o link.
 
 ## Como adicionar o link de agendamento
 
@@ -55,9 +56,24 @@ Pelo que a ajuda do Google diz, as diferenças práticas são estas:
 
 - **Dados de desempenho.** Com provedor, dá para acompanhar a performance dos agendamentos pelo Reservar com o Google. Com link personalizado, esses dados não estão disponíveis.
 - **Cobrança.** O Google avisa que, quando o agendamento é feito pelo Google, o provedor pode fazer a cobrança, e orienta falar com o provedor para saber mais. Confira as condições com ele antes.
-- **Saída.** Segundo a página [Gerenciar seus links de empresas locais](https://support.google.com/business/answer/6218037?hl=pt-BR), links de agendamento ou reserva colocados por terceiros não podem ser excluídos por você nas configurações do perfil. Para tirar, é preciso pedir ao próprio provedor, que deve processar o cancelamento em até 5 dias úteis; se não fizer, o caminho é denunciar a violação ao Google. Essa página também informa que parceiros podem adicionar esses links ao perfil automaticamente.
+- **Saída.** Segundo a página [Gerenciar seus links de empresas locais](https://support.google.com/business/answer/6218037?hl=pt-BR), parceiros podem adicionar links de agendamento ou reserva ao perfil automaticamente. Você pode **ocultar** um provedor terceirizado pelo próprio perfil, mas não pode **excluí-lo** nas configurações; para remover de vez, é preciso pedir ao provedor. Os dois caminhos estão na seção abaixo.
 
 Na maioria dos casos, recomendamos decidir pela ferramenta de agenda que funciona melhor no dia a dia do negócio (confirmação, remarcação, lembretes, controle de vários profissionais) e só depois ver como ela chega ao Google. Se a ferramenta escolhida está entre os provedores, a integração é uma opção. Se não está, o link próprio resolve o botão, sem os dados de desempenho.
+
+## Como ocultar ou remover um provedor que você não quer no perfil
+
+*Seção acrescentada em 02/12/2026.* A ajuda oficial do Google (página [Gerenciar seus links de empresas locais](https://support.google.com/business/answer/6218037?hl=pt-BR), consultada em 02/12/2026) agora descreve duas saídas diferentes para links de agendamento ou reserva colocados por terceiros.
+
+**Ocultar, pelo próprio perfil.** O caminho indicado é:
+
+1. Acesse o Perfil da Empresa e selecione **Agendamento**. No Google Maps, selecione **Editar perfil** e depois **Agendamento**.
+2. Ao lado do provedor terceirizado que você quer ocultar, desative a chave e selecione **Confirmar**.
+
+Para mostrar o provedor de novo, basta reativar a chave. Os links personalizados que você mesmo adicionou continuam podendo ser editados ou removidos diretamente.
+
+**Remover de vez, pelo provedor.** A mesma página diz que não é possível excluir manualmente esses provedores nas configurações do perfil. Para remover, fale com o provedor pelo link de cancelamento, pelo formulário de suporte ou pelo portal da conta. Ele deve processar o pedido em até 5 dias úteis; se não fizer isso nesse prazo, o caminho é denunciar a violação ao Google.
+
+Na prática, recomendamos ocultar primeiro, para que o cliente pare de ver um botão que leva a uma agenda que você não usa, e pedir a remoção ao provedor em seguida, se não pretende voltar a usá-lo. Vale anotar a data do pedido para saber quando os 5 dias úteis terminam.
 
 ## O que faz o Google recusar ou remover o link
 
@@ -81,7 +97,7 @@ Uma lista curta, a partir das regras acima e de recomendações nossas:
 3. **A página de horários abre sem login** (exigência do Google para o robô de verificação) e, como recomendação nossa, o cliente consegue marcar do começo ao fim no celular sem precisar criar conta.
 4. **A página abre numa aba anônima**, sem login, sem CAPTCHA e sem erro. É um teste inicial simples; ele não garante que o robô do Google consiga abrir a página (bloqueios por robô ou por endereço não aparecem nesse teste).
 5. **Cada unidade tem a sua página**, se a empresa tiver mais de um endereço.
-6. **Você sabe quem colocou cada link** que aparece no perfil e como tirá-lo, principalmente se houver provedores que você não contratou.
+6. **Você sabe quem colocou cada link** que aparece no perfil. Provedor que você não contratou ou não usa mais pode ser ocultado pela chave em **Agendamento** e, se for o caso, removido mediante pedido ao próprio provedor.
 
 Vale lembrar que o botão só leva a pessoa até a agenda. O que acontece depois (confirmação, lembrete, remarcação, horário vago) depende da ferramenta e de como ela é usada; escrevemos sobre isso em [como reduzir faltas em horário marcado](/como-reduzir-faltas-horario-marcado). E se a página de agendamento faz parte do seu site, vale conferir também se ela carrega bem no celular: veja [como conferir se o site está lento sem ser técnico](/site-lento-como-conferir-sem-ser-tecnico).
 

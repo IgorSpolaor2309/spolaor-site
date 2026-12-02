@@ -1,0 +1,77 @@
+{
+  "turno": "2026-12-02-tarde",
+  "situacao": "enviado",
+  "acao": "atualizacao",
+  "artigo": "botao-agendar-perfil-da-empresa-google",
+  "inicio": "2026-12-02T18:09:34-03:00",
+  "fim": "2026-12-02T18:30:00-03:00",
+  "motivo": "A ajuda oficial do Google (6218037) passou a descrever a chave para ocultar provedor terceirizado de agendamento ou reserva no Perfil da Empresa; o artigo de 19/11 dizia só que não era possível excluí-lo. É complemento de artigo existente, então atualização em vez de artigo novo. O artigo da manhã (origem dos contatos, sistemas/automação) não precisou de correção; o serviço desta atualização (agendamento) é diferente.",
+  "temas": [
+    {
+      "tema": "Atualizar o artigo do botão de agendar: chave para ocultar provedor terceirizado",
+      "notas": "utilidade 4, servico 4, busca 3, original 4",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; mudança confirmada na página oficial aberta nesta execução; corrige uma lacuna de artigo publicado."
+    },
+    {
+      "tema": "Política de cancelamento e cobrança por falta em horário marcado",
+      "notas": "utilidade 5, servico 4, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Depende de leitura jurídica (CDC arts. 39 e 51, pareceres do CFM) que pede pesquisa mais longa e fontes primárias; fica na pauta."
+    },
+    {
+      "tema": "Novidades do WhatsApp Business (pagamentos P2M, busca de empresas)",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Busca não trouxe mudança nova e datada com fonte oficial; o agente de IA da Meta já tem artigo."
+    },
+    {
+      "tema": "Telefone e WhatsApp no site em texto clicável",
+      "notas": "utilidade 3, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Menor soma."
+    }
+  ],
+  "pesquisas": [
+    "novidades dezembro 2026 WhatsApp Business Perfil da Empresa Google Pix pequenas empresas",
+    "política de cancelamento horário marcado salão clínica cobrar falta CDC pode cobrar"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/6218037?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Seção 'Remover links de terceiros', incluindo 'Ocultar links de agendamento ou reserva de terceiros'; demais passos citados no artigo conferidos de novo."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Parceiros podem adicionar links de agendamento ou reserva automaticamente ao perfil.",
+      "fonte": "https://support.google.com/business/answer/6218037?hl=pt-BR",
+      "trecho": "Os links para determinados serviços (como pedidos de comida, agendamentos ou reservas) podem ser adicionados automaticamente ao seu Perfil da Empresa por parceiros terceirizados."
+    },
+    {
+      "afirmacao": "É possível ocultar provedor terceirizado pela chave em Agendamento (no Maps: Editar perfil > Agendamento) e Confirmar.",
+      "fonte": "https://support.google.com/business/answer/6218037?hl=pt-BR",
+      "trecho": "Você pode ocultar um provedor terceirizado de agendamento ou reserva diretamente no seu Perfil da Empresa: Acesse o Perfil da Empresa e selecione Agendamento. No Google Maps, selecione Editar perfil Agendamento. Ao lado do provedor terceirizado que você quer ocultar, desative a chave e selecione Confirmar."
+    },
+    {
+      "afirmacao": "Reativar a chave mostra o provedor de novo; links personalizados continuam editáveis ou removíveis.",
+      "fonte": "https://support.google.com/business/answer/6218037?hl=pt-BR",
+      "trecho": "Para mostrar o provedor novamente mais tarde, ative a chave de novo. Os links personalizados que você adicionou ainda podem ser editados ou removidos diretamente."
+    },
+    {
+      "afirmacao": "Não é possível excluir manualmente; remoção pelo provedor em até 5 dias úteis, senão denunciar a violação.",
+      "fonte": "https://support.google.com/business/answer/6218037?hl=pt-BR",
+      "trecho": "Você não pode excluir manualmente provedores de agendamento ou reserva de terceiros nas configurações do Perfil da Empresa. [...] Os provedores terceirizados devem processar os pedidos de cancelamento em até 5 dias úteis. Se o provedor terceirizado não remover o link nesse prazo, denuncie uma violação de terceiros"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu as 5 afirmações e o trecho contra o texto original: corretos. Apontou: (1) parágrafo de recomendação sobre link próprio x provedor ficou sob o novo título — movido para antes da nova seção; (2) data de consulta na introdução — acrescentada a reconferência de 02/12/2026; (3) 'a pedido ao próprio provedor' — trocado por 'mediante pedido ao próprio provedor'. Observação opcional sobre 'Agendamento' x 'Agendamentos' mantida como está, pois cada forma segue a sua fonte."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

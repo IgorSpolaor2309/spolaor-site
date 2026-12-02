@@ -320,8 +320,8 @@
       "id": "ocultar-provedor-agendamento-google",
       "servico": "agendamento",
       "pergunta": "Atualizar o artigo do botão de agendar no Perfil da Empresa no Google: a ajuda oficial agora descreve uma chave para ocultar provedor terceirizado de agendamento ou reserva (conferir de novo na página 6218037 antes de editar)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "botao-agendar-perfil-da-empresa-google"
     }
   ]
 }
