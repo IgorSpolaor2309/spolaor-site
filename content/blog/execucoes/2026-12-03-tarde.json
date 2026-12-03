@@ -1,0 +1,161 @@
+{
+  "turno": "2026-12-03-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "desconto-no-pix-loja-virtual-como-mostrar",
+  "inicio": "2026-12-03T18:09:15-03:00",
+  "fim": "2026-12-03T18:13:48-03:00",
+  "motivo": "Dúvida prática de quem vende on-line (posso dar desconto no Pix e como mostrar?), ligada a lojas virtuais, sustentada por textos legais oficiais abertos e lidos (Lei 13.455/2017, Lei 10.962/2004, Decreto 5.903/2006) e pelo encerramento da vigência da MP 1.288/2025. O artigo da manhã (banner de cookies) é outro assunto e serviço principal diferente (diagnóstico de site); não havia novidade que o corrigisse ou complementasse, então não coube atualização. Nenhuma novidade de plataforma confirmada em fonte oficial nesta tarde.",
+  "temas": [
+    {
+      "tema": "Desconto no Pix na loja virtual: como mostrar preço à vista, parcelado e desconto",
+      "notas": "utilidade 5, servico 4, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; item da pauta; fontes legais oficiais abertas; ângulo não coberto (o artigo de 24/11 só cita o art. 3º do Decreto 5.903 de passagem); serviço principal diferente do artigo da manhã."
+    },
+    {
+      "tema": "Atualizar o artigo da manhã (banner de cookies)",
+      "notas": "utilidade 2, servico 4, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade encontrada depois da manhã que corrija ou complemente o artigo."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação para serviço com hora marcada",
+      "notas": "utilidade 4, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Depende de interpretação do CDC; exigiria mais fontes oficiais nesta execução."
+    },
+    {
+      "tema": "Novidades do WhatsApp Business em dezembro de 2026",
+      "notas": "utilidade 3, servico 4, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "A busca só trouxe materiais de 2025 ou páginas comerciais; nada confirmado em fonte oficial recente."
+    }
+  ],
+  "pesquisas": [
+    "novidades dezembro 2026 WhatsApp Business Google Perfil da Empresa Pix pequenas empresas",
+    "Lei 10.962 art. 5-A desconto forma de pagamento preço diferenciado Pix loja virtual informar",
+    "\"Lei nº 13.455\" 2017 diferenciação de preços prazo instrumento de pagamento camara.leg.br legin",
+    "Medida Provisória 1.288/2025 Pix situação perdeu eficácia encerramento vigência congresso nacional",
+    "Decreto 5.903/2006 preço à vista parcelamento informar valor total prestações juros comércio eletrônico texto art. 3º"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13455-26-junho-2017-785093-publicacaooriginal-153193-pl.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13455-26-junho-2017-785093-norma-pl.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2004/lei-10962-11-outubro-2004-534307-normaatualizada-pl.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2004/lei-10962-11-outubro-2004-534307-norma-pl.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2006/decreto-5903-20-setembro-2006-545543-normaatualizada-pe.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2006/decreto-5903-20-setembro-2006-545543-norma-pe.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/medpro/2025/medidaprovisoria-1288-16-janeiro-2025-796904-publicacaooriginal-174125-pe.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/atodecpm/2025/atodeclaratoriodopresidentedamesa-48-10-junho-2025-797583-publicacaooriginal-175626-cn.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13455.htm",
+      "motivo": "curl: resposta vazia do servidor; usada a versão da Câmara."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/d5903.htm",
+      "motivo": "curl: resposta vazia do servidor; usada a versão da Câmara."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "A Lei 13.455/2017 autoriza preço diferente conforme o prazo ou o instrumento de pagamento",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13455-26-junho-2017-785093-publicacaooriginal-153193-pl.html",
+      "trecho": "Art. 1º Fica autorizada a diferenciação de preços de bens e serviços oferecidos ao público em função do prazo ou do instrumento de pagamento utilizado."
+    },
+    {
+      "afirmacao": "É nula cláusula de arranjos/prestadores de pagamento que proíba ou restrinja a diferenciação",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13455-26-junho-2017-785093-publicacaooriginal-153193-pl.html",
+      "trecho": "É nula a cláusula contratual, estabelecida no âmbito de arranjos de pagamento ou de outros acordos para prestação de serviço de pagamento, que proíba ou restrinja a diferenciação de preços"
+    },
+    {
+      "afirmacao": "Art. 5º-A da Lei 10.962: informar descontos em local e formato visíveis; sanções do CDC",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2004/lei-10962-11-outubro-2004-534307-normaatualizada-pl.html",
+      "trecho": "Art. 5º-A. O fornecedor deve informar, em local e formato visíveis ao consumidor, eventuais descontos oferecidos em função do prazo ou do instrumento de pagamento utilizado. Parágrafo único. Aplicam-se às infrações a este artigo as sanções previstas na Lei nº 8.078"
+    },
+    {
+      "afirmacao": "No comércio eletrônico, preço à vista ostensivo junto à imagem, fonte não inferior a doze",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2004/lei-10962-11-outubro-2004-534307-normaatualizada-pl.html",
+      "trecho": "no comércio eletrônico, mediante divulgação ostensiva do preço à vista, junto à imagem do produto ou descrição do serviço, em caracteres facilmente legíveis com tamanho de fonte não inferior a doze."
+    },
+    {
+      "afirmacao": "Preço com total à vista; no parcelamento, total, número, periodicidade e valor das prestações, juros e acréscimos",
+      "fonte": "https://www2.camara.leg.br/legin/fed/decret/2006/decreto-5903-20-setembro-2006-545543-normaatualizada-pe.html",
+      "trecho": "Art. 3º O preço de produto ou serviço deverá ser informado discriminando-se o total à vista. Parágrafo único. No caso de outorga de crédito, como nas hipóteses de financiamento ou parcelamento, deverão ser também discriminados"
+    },
+    {
+      "afirmacao": "Arts. 2º, 3º e 9º do Decreto 5.903 aplicam-se ao comércio eletrônico; informar só parcelas é infração",
+      "fonte": "https://www2.camara.leg.br/legin/fed/decret/2006/decreto-5903-20-setembro-2006-545543-normaatualizada-pe.html",
+      "trecho": "O disposto nos arts. 2º, 3º e 9º deste Decreto aplica-se às contratações no comércio eletrônico. / IV - informar preços apenas em parcelas, obrigando o consumidor ao cálculo do total;"
+    },
+    {
+      "afirmacao": "Clareza é a informação entendida sem interpretação ou cálculo",
+      "fonte": "https://www2.camara.leg.br/legin/fed/decret/2006/decreto-5903-20-setembro-2006-545543-normaatualizada-pe.html",
+      "trecho": "II - clareza, a informação que pode ser entendida de imediato e com facilidade pelo consumidor, sem abreviaturas que dificultem a sua compreensão, e sem a necessidade de qualquer interpretação ou cálculo;"
+    },
+    {
+      "afirmacao": "MP 1.288/2025 tratava como abusiva cobrança maior no Pix à vista e equiparava Pix à vista a espécie para a Lei 13.455",
+      "fonte": "https://www2.camara.leg.br/legin/fed/medpro/2025/medidaprovisoria-1288-16-janeiro-2025-796904-publicacaooriginal-174125-pe.html",
+      "trecho": "§ 4º Para fins de aplicação do disposto na Lei nº 13.455, de 26 de junho de 2017, o pagamento realizado por meio de Pix à vista equipara-se ao pagamento em espécie."
+    },
+    {
+      "afirmacao": "A MP 1.288 teve a vigência encerrada em 2/6/2025",
+      "fonte": "https://www2.camara.leg.br/legin/fed/atodecpm/2025/atodeclaratoriodopresidentedamesa-48-10-junho-2025-797583-publicacaooriginal-175626-cn.html",
+      "trecho": "teve seu prazo de vigência encerrado no dia 2 de junho de 2025."
+    },
+    {
+      "afirmacao": "Lei 13.455, Lei 10.962 e Decreto 5.903 aparecem sem revogação expressa na base da Câmara",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13455-26-junho-2017-785093-norma-pl.html",
+      "trecho": "Situação: Não consta revogação expressa (idem nas páginas de dados da norma da Lei 10.962 e do Decreto 5.903)"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as afirmações contra o texto extraído das fontes e aprovou com correções. Corrigido: 'desaconselha' trocado por 'trata como infração' (art. 9º, IV); conclusão de que as normas seguem valendo trocada pela situação 'Não consta revogação expressa' com as páginas de dados da norma da Câmara como fontes (abertas e conferidas); removida a afirmação sem fonte de que circulam textos citando a MP; descrição do Ato Declaratório precisada; 'não foi convertida' trocado por 'perdeu a vigência sem virar lei'; exemplo passou a mostrar periodicidade e total do parcelado; ressalva de que a lei fala em instrumento de pagamento e não em Pix; ajustes de frequência e generalização sem base."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
