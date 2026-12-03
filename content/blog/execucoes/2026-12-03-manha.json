@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-03-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "banner-de-cookies-do-site-como-conferir",
   "inicio": "2026-12-03T08:06:53-03:00",
@@ -160,6 +160,10 @@
     "observacoes": "Subagente conferiu todas as afirmações e citações contra o texto extraído das fontes (e reabriu o PDF): nenhum problema importante. Ajustes menores aplicados: 'precisa' trocado por 'deveria' e sem 'mesma facilidade' (o guia é de boas práticas); ressalva de que o botão único é desaconselhado quando há cookies que dependem de consentimento; 'na maioria dos casos' trocado por 'muitas vezes'. Antes da revisão, removidos por falta de apoio no guia: exemplo do carrinho como cookie necessário e 'banner que some sozinho'. Afirmações sobre fiscalização/sanções da ANPD em 2026 não entraram (só em blogs)."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-03T11:12:59.501Z",
+    "url": "https://blog.spolaortecnologia.com.br/banner-de-cookies-do-site-como-conferir",
+    "commit": "1c9dc223471aab47605fc434e028e0a4759b3b22",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
