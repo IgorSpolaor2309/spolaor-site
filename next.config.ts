@@ -6,6 +6,10 @@ const nextConfig: NextConfig = {
   images: { formats: ["image/avif", "image/webp"] },
   experimental: { optimizePackageImports: ["motion"] },
   // Área privada (/leads): nunca indexada nem guardada em cache compartilhado.
+  // Página de materiais do Instagram (link fixo das respostas do direct). O arquivo é trocado toda semana.
+  async rewrites() {
+    return [{ source: "/materiais", destination: "/materiais/index.html" }];
+  },
   async headers() {
     return [
       {

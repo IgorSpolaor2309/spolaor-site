@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/icon.png">
+<title>Materiais Spolaor</title>
+<meta name="description" content="Materiais gratuitos da Spolaor Tecnologia: prompts, modelos e checklists para o seu negócio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, for small business owners arriving from an Instagram DM
+   IDEA a kit delivered in the direct: three compartments named by the word they commented
+   PICTURE a phone with the DM (comment AUTOMAÇÃO, reply with the link) beside three large keyword doors
+   COLOUR navy #002965 band, white ground, blue #007CE2 and cyan #00DBFB from the logo, orange #FD8808 accent
+   TYPE Sora (wide geometric, like the logo) + Inter
+   LAYOUT laptop: navy band, title and three doors left, phone right; phone: title, doors, then sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#071226);--ink:light-dark(#0b1d3f,#e8eefb);--soft:light-dark(#4a5a78,#a9b6d0);--navy:#002965;--blue:light-dark(#007ce2,#3aa0ff);--cyan:#00dbfb;--orange:#fd8808;--card:light-dark(#f3f7fc,#0d1d38);--line:light-dark(#d9e3f0,#1f3357);--chip:light-dark(#e6f1fd,#12284a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hero{background:var(--navy);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-12%;top:-40%;width:60%;height:180%;background:linear-gradient(160deg,#007ce2,#00dbfb);opacity:.18;border-radius:50%;pointer-events:none}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:clamp(20px,4vw,44px);position:relative;z-index:1}
+.logo{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:6px 12px 6px 6px;text-decoration:none}
+.logo img{width:42px;height:auto;display:block}
+.logo span{font:700 14px/1.1 Sora,sans-serif;color:var(--navy);letter-spacing:.06em}
+.week{font-size:14px;color:#cfe3ff;white-space:nowrap}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:800;max-width:15ch}
+.hero p{color:#d8e6fb;font-size:17px;max-width:52ch;margin:16px 0 24px}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.door{display:block;text-decoration:none;color:var(--navy);background:#fff;border-radius:16px;padding:16px 14px 14px;border-top:6px solid var(--k);min-height:44px;transition:transform .15s}
+.door:hover{transform:translateY(-3px)}
+.door:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.door b{display:block;font:800 clamp(15px,1.7vw,20px)/1.1 Sora,sans-serif;overflow-wrap:anywhere}
+.door small{display:block;color:#4a5a78;font-size:14px;margin-top:6px;line-height:1.35}
+.phone{justify-self:center;width:min(100%,290px)}
+.phone svg{width:100%;height:auto;display:block}
+section{scroll-margin-top:12px}
+.khead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;align-items:end;border-bottom:2px solid var(--line);padding-bottom:18px;margin-bottom:26px}
+.ktag{font:800 clamp(30px,5vw,48px)/1 Sora,sans-serif;color:var(--k);letter-spacing:-.01em}
+.khead p{margin:0;color:var(--soft);max-width:60ch}
+.idx{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.idx a{font-size:14px;text-decoration:none;background:var(--chip);color:var(--ink);padding:7px 12px;border-radius:999px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--card);border-radius:18px;padding:clamp(18px,2.4vw,28px);border:1px solid var(--line);scroll-margin-top:12px}
+.card.wide{grid-column:1/-1}
+.from{font-size:14px;color:var(--soft);margin:0 0 6px}
+.from b{color:var(--k);font-weight:700}
+.card h3{font-size:clamp(20px,2.2vw,24px);margin-bottom:14px}
+.card p{margin:0 0 12px}
+.card ul,.card ol{margin:0 0 12px;padding-left:20px}
+.card li{margin-bottom:6px}
+.note{font-size:14px;color:var(--soft)}
+.hl{color:var(--orange);font-weight:700}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.four div{background:var(--bg);border-radius:12px;padding:14px;border:1px solid var(--line)}
+.four h4{margin:0 0 4px;font:700 16px Sora,sans-serif;color:var(--blue)}
+.four p{font-size:15px;margin:0 0 6px}
+.msg{background:var(--bg);border-left:4px solid var(--cyan);border-radius:10px;padding:12px 14px;margin:0 0 10px;font-size:15px}
+.msg i{display:block;font-style:normal;font-size:13px;color:var(--soft);margin-bottom:2px}
+.prompt{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 14px 56px;font-size:15px;white-space:pre-wrap;margin:0 0 12px}
+.copy{position:absolute;right:10px;bottom:10px}
+button{font:600 15px Inter,sans-serif;border-radius:10px;border:0;padding:10px 14px;min-height:44px;cursor:pointer;background:var(--navy);color:#fff}
+:root[data-theme=dark] button{background:var(--blue)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) button{background:var(--blue)}}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.q{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.q input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--orange);flex:none}
+.res{margin-top:16px;background:var(--navy);color:#fff;border-radius:14px;padding:16px 18px}
+.res b{color:var(--cyan)}
+.bars{display:grid;gap:6px;margin:10px 0 0}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2em;gap:8px;align-items:center;font-size:14px}
+.bar span{height:10px;border-radius:6px;background:rgba(255,255,255,.15);overflow:hidden}
+.bar span i{display:block;height:100%;background:linear-gradient(90deg,#007ce2,#00dbfb);width:0;transition:width .3s}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.two>div{background:var(--bg);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+.two h4{margin:0 0 8px;font:700 16px Sora,sans-serif}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:center}
+th:first-child,td:first-child{text-align:left}
+td input[type=text]{width:100%;font:16px Inter,sans-serif;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink);min-width:11em}
+td input[type=number]{width:4.5em;font:16px Inter,sans-serif;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
+td input[type=checkbox]{width:20px;height:20px;accent-color:var(--blue)}
+.tot{white-space:nowrap;font-variant-numeric:tabular-nums}
+.yes{color:var(--orange);font-weight:700;white-space:nowrap}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.steps{counter-reset:s;list-style:none;padding:0!important}
+.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:14px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--orange);color:#fff;font:700 15px/32px Sora,sans-serif;text-align:center}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.check input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--orange);flex:none}
+.check small{display:block;color:var(--soft);font-size:14px}
+.score{font:700 18px Sora,sans-serif;margin-top:12px}
+.mock{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;align-items:start}
+.screen{border:10px solid #0b1d3f;border-radius:30px;background:#fff;color:#1d2433;overflow:hidden;font-size:13px;line-height:1.4}
+.screen .s{padding:12px 14px;border-bottom:1px solid #eef1f6}
+.screen .s:first-child{background:#fff4ea}
+.screen h5{margin:0 0 4px;font:700 17px Sora,sans-serif;color:#7a3a00}
+.wa{display:block;text-align:center;background:#1fae5b;color:#fff;border-radius:999px;padding:8px;font-weight:700;margin-top:8px;font-size:13px}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.prods div{background:#f6f0ea;border-radius:8px;padding:6px;text-align:center;font-size:12px}
+.prods svg{width:100%;height:38px;display:block}
+.stars{color:#f5a400;letter-spacing:1px}
+.cta{background:linear-gradient(120deg,#002965,#007ce2);color:#fff}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.cta h2{font-size:clamp(26px,3.4vw,38px)}
+.cta p{color:#dbe9ff;margin:10px 0 0}
+.cta a.btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:12px;white-space:nowrap}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.phone{display:none}.mock{grid-template-columns:minmax(0,1fr)}.screen{max-width:320px}}
+@media(max-width:720px){.grid,.two,.four{grid-template-columns:minmax(0,1fr)}.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.doors{grid-template-columns:minmax(0,1fr)}.door{display:flex;align-items:baseline;gap:12px;padding:14px}.door small{margin:0}.khead{grid-template-columns:minmax(0,1fr)}.week{display:none}table{font-size:13px}th,td{padding:6px 3px}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap">
+  <div class="top">
+   <a class="logo" href="https://www.spolaortecnologia.com.br"><img src="data:image/webp;base64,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" alt="Spolaor Tecnologia"><span>SPOLAOR</span></a>
+   <span class="week">Semana de 7 a 13 de dezembro</span>
+  </div>
+  <div class="hgrid">
+   <div>
+    <h1>Seu material chegou. É só escolher a palavra.</h1>
+    <p>Você comentou ou mandou uma palavra no nosso Instagram. Toque nela e vá direto para os materiais da semana. É tudo grátis e feito para quem tem um negócio e pouco tempo.</p>
+    <nav class="doors" aria-label="Palavras">
+     <a class="door" href="#automacao" style="--k:#007ce2"><b>AUTOMAÇÃO</b><small>6 listas, modelos e passo a passo</small></a>
+     <a class="door" href="#prompt" style="--k:#00dbfb"><b>PROMPT</b><small>5 textos prontos para o ChatGPT</small></a>
+     <a class="door" href="#site" style="--k:#fd8808"><b>SITE</b><small>3 checklists e modelo de página</small></a>
+    </nav>
+   </div>
+   <div class="phone" aria-hidden="true">
+    <svg viewBox="0 0 290 440">
+     <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#007ce2"/><stop offset="1" stop-color="#00dbfb"/></linearGradient></defs>
+     <rect x="20" y="8" width="250" height="424" rx="36" fill="#0b1d3f"/>
+     <rect x="31" y="20" width="228" height="400" rx="27" fill="#fff"/>
+     <rect x="110" y="28" width="70" height="8" rx="4" fill="#0b1d3f"/>
+     <circle cx="62" cy="68" r="15" fill="url(#g)"/>
+     <text x="86" y="64" font-family="Inter" font-size="13" font-weight="700" fill="#0b1d3f">spolaor.tecnologia</text>
+     <text x="86" y="81" font-family="Inter" font-size="11" fill="#7a869c">Mensagem</text>
+     <line x1="31" y1="98" x2="259" y2="98" stroke="#eef1f6"/>
+     <rect x="150" y="118" width="96" height="34" rx="17" fill="#e9edf3"/>
+     <text x="198" y="140" text-anchor="middle" font-family="Inter" font-size="13" font-weight="700" fill="#fd8808">AUTOMAÇÃO</text>
+     <rect x="44" y="168" width="178" height="74" rx="18" fill="url(#g)"/>
+     <text x="58" y="192" font-family="Inter" font-size="12" fill="#fff">Oi! Que bom que você curtiu.</text>
+     <text x="58" y="210" font-family="Inter" font-size="12" fill="#fff">Seu material está aqui</text>
+     <text x="58" y="228" font-family="Inter" font-size="12" fill="#fff">embaixo. É só tocar.</text>
+     <rect x="44" y="250" width="178" height="40" rx="14" fill="#fff" stroke="#d9e3f0"/>
+     <text x="133" y="275" text-anchor="middle" font-family="Inter" font-size="13" font-weight="700" fill="#007ce2">Ver meu material</text>
+     <rect x="44" y="304" width="178" height="92" rx="14" fill="#f3f7fc"/>
+     <rect x="56" y="316" width="70" height="8" rx="4" fill="#007ce2"/>
+     <rect x="56" y="332" width="150" height="7" rx="3.5" fill="#c9d6ea"/>
+     <rect x="56" y="346" width="128" height="7" rx="3.5" fill="#c9d6ea"/>
+     <rect x="56" y="366" width="44" height="18" rx="9" fill="#fd8808"/>
+     <rect x="106" y="366" width="44" height="18" rx="9" fill="#00dbfb"/>
+     <rect x="156" y="366" width="44" height="18" rx="9" fill="#002965"/>
+    </svg>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="automacao" class="band" style="--k:var(--blue)">
+ <div class="wrap">
+  <div class="khead">
+   <h2 class="ktag">AUTOMAÇÃO</h2>
+   <p>O que dá para tirar da sua mão, com exemplos prontos para copiar.</p>
+   <div class="idx">
+    <a href="#a-funcionarios">4 funcionários de IA</a><a href="#a-modelos">Modelos de mensagem</a><a href="#a-diagnostico">Diagnóstico rápido</a><a href="#a-whatsapp">Passo a passo no WhatsApp</a><a href="#a-equipe">IA e equipe</a><a href="#a-planilha">Planilha das tarefas</a>
+   </div>
+  </div>
+  <div class="grid">
+
+   <article class="card wide" id="a-funcionarios">
+    <p class="from">Do Reels de <b>segunda</b>: "os funcionários que não dormem"</p>
+    <h3>Os 4 funcionários de IA que dá para ter no seu negócio</h3>
+    <div class="four">
+     <div><h4>Atendente</h4><p>Responde na hora as perguntas que se repetem: preço, horário, endereço, como comprar. Até de madrugada.</p><p class="note">Comece anotando as 10 perguntas que você mais recebe.</p></div>
+     <div><h4>Organizador</h4><p>Guarda cada cliente num lugar só: o que comprou, quando e quanto. E avisa quem sumiu.</p><p class="note">Comece juntando os contatos dos clientes numa planilha.</p></div>
+     <div><h4>Lembrador</h4><p>Manda lembrete de horário, de pagamento e de retorno. "Oi, Ana! Seu horário é amanhã às 10h."</p><p class="note">Comece contando quantas faltas você teve no último mês.</p></div>
+     <div><h4>Vendedor</h4><p>Uma página que explica o que você vende e leva para o WhatsApp, e uma mensagem que chama de volta quem pediu orçamento.</p><p class="note">Comece com uma página com preço, fotos e botão de WhatsApp.</p></div>
+    </div>
+    <p style="margin-top:14px">Não precisa ter os quatro de uma vez. Escolha o que mais toma o seu tempo hoje e comece só por ele.</p>
+   </article>
+
+   <article class="card" id="a-modelos">
+    <p class="from">Da imagem de <b>terça</b>: "cliente que espera, compra do concorrente"</p>
+    <h3>Modelos de mensagem para o WhatsApp Business</h3>
+    <p>Troque o que está entre parênteses pelos dados do seu negócio.</p>
+    <div class="msg"><i>Boas-vindas</i>Oi! Que bom falar com você aqui na (nome da empresa). Me conta o que você precisa que eu já te respondo. Se quiser adiantar, os preços e horários estão aqui: (link).</div>
+    <div class="msg"><i>Boas-vindas, curta</i>Olá! Obrigado pela mensagem. É orçamento, agendamento ou dúvida? Me conta que eu já te direciono.</div>
+    <div class="msg"><i>Fora do horário</i>Oi! Agora estamos fora do horário, mas sua mensagem chegou. Amanhã a partir das (hora) a gente te responde. Enquanto isso, veja preços e horários aqui: (link).</div>
+    <div class="msg"><i>Fim de semana</i>Oi! A gente descansa no fim de semana, mas segunda cedo sua mensagem é a primeira da fila. Se for urgente, escreva URGENTE que a gente dá um jeito.</div>
+    <p class="note">Como colocar no WhatsApp está no passo a passo logo abaixo.</p>
+   </article>
+
+   <article class="card" id="a-diagnostico">
+    <p class="from">Do carrossel de <b>quarta</b>: "5 sinais de que você está perdendo clientes"</p>
+    <h3>Diagnóstico rápido: por onde começar</h3>
+    <p>Marque o que acontece no seu negócio hoje.</p>
+    <div id="diag"></div>
+    <div class="res" id="diagres" aria-live="polite"></div>
+   </article>
+
+   <article class="card" id="a-whatsapp">
+    <p class="from">Do Reels de <b>quinta</b>: "IA no WhatsApp por 24 horas"</p>
+    <h3>Passo a passo: resposta automática no WhatsApp Business</h3>
+    <ol class="steps">
+     <li><b>Abra as ferramentas.</b> No Android, toque nos três pontinhos e em Ferramentas comerciais. No iPhone, toque em Configurações e em Ferramentas comerciais.</li>
+     <li><b>Mensagem de saudação.</b> Ative, cole um dos modelos de boas-vindas e escolha mandar para todos. Ela vai para quem fala com você pela primeira vez ou depois de um tempo sem conversa.</li>
+     <li><b>Mensagem de ausência.</b> Ative, cole o modelo de fora do horário e, em programar, escolha fora do horário comercial (o horário fica no seu perfil comercial).</li>
+     <li><b>Respostas rápidas.</b> Crie atalhos para o que você digita todo dia, como /preco e /endereco.</li>
+     <li><b>Teste por 24 horas.</b> Peça para alguém mandar mensagem de dia e de noite e conte quantas pessoas foram respondidas na hora.</li>
+    </ol>
+    <p class="note">Os nomes dos menus mudam um pouco de uma versão do app para outra. Uma atendente de IA que conversa de verdade, com as suas respostas, já precisa de uma ferramenta extra.</p>
+   </article>
+
+   <article class="card" id="a-equipe">
+    <p class="from">Do Reels de <b>sábado</b>: "a IA vai roubar meu emprego?"</p>
+    <h3>O que passar para a IA e o que fica com a equipe</h3>
+    <div class="two">
+     <div><h4 style="color:var(--blue)">Passa para a IA</h4><ul><li>Responder as perguntas de sempre</li><li>Confirmar e lembrar horários</li><li>Mandar o orçamento padrão</li><li>Organizar contatos e pedidos</li><li>Chamar de volta quem sumiu</li><li>Pedir avaliação depois do atendimento</li></ul></div>
+     <div><h4 style="color:var(--orange)">Fica com a equipe</h4><ul><li>Negociar e fechar casos especiais</li><li>Resolver reclamação</li><li>Atender quem está na loja</li><li>Dar opinião técnica e personalizar</li><li>Decidir desconto</li><li>Cuidar dos clientes mais fiéis</li></ul></div>
+    </div>
+    <p style="margin-top:14px">A regra é simples: <span class="hl">se é sempre igual, vai para a IA.</span> Se precisa de julgamento ou de carinho, fica com a equipe.</p>
+   </article>
+
+   <article class="card wide" id="a-planilha">
+    <p class="from">Da imagem de <b>domingo</b>: "o que você fez na mão 3 vezes essa semana?"</p>
+    <h3>Planilha das tarefas repetidas</h3>
+    <p>Anote a tarefa, marque os dias em que fez e quanto tempo leva. O que aparece 3 vezes ou mais dá para automatizar. As três primeiras linhas são exemplos: troque pelas suas.</p>
+    <div class="scroll"><table id="plan"><thead><tr><th>Tarefa</th><th>S</th><th>T</th><th>Q</th><th>Q</th><th>S</th><th>S</th><th>D</th><th>Min. cada</th><th>Por semana</th><th>Automatizar?</th></tr></thead><tbody></tbody></table></div>
+    <div class="btns"><button type="button" id="addrow">Adicionar tarefa</button><button type="button" class="ghost" id="copytab">Copiar para a planilha</button><button type="button" class="ghost" id="clear">Limpar</button></div>
+    <p class="note" id="plannote" aria-live="polite">"Copiar para a planilha" copia a tabela para você colar no Google Planilhas ou no Excel.</p>
+   </article>
+
+  </div>
+ </div>
+</section>
+
+<section id="prompt" class="band" style="--k:#00a9cf">
+ <div class="wrap">
+  <div class="khead">
+   <h2 class="ktag">PROMPT</h2>
+   <p>Textos prontos para colar no ChatGPT ou em outra IA. Troque o que está entre colchetes pelos dados do seu negócio.</p>
+   <div class="idx">
+    <a href="#p-perguntas">Perguntas e respostas</a><a href="#p-simular">Simular a atendente</a><a href="#p-dia">Analisar o seu dia</a><a href="#p-regras">Regras da atendente</a><a href="#p-roteiro">Roteiro de vídeo</a>
+   </div>
+  </div>
+  <div class="grid">
+   <article class="card" id="p-perguntas">
+    <p class="from">Do Reels de <b>terça</b>: "entrevistei uma IA"</p>
+    <h3>Monte as perguntas e respostas da sua atendente</h3>
+    <pre class="prompt">Você é especialista em atendimento de pequenos negócios. Meu negócio é [o que vende, cidade e quem são os clientes].
+
+Monte as 15 perguntas que meus clientes mais fazem no WhatsApp antes de comprar. Para cada uma, escreva uma resposta curta, simpática e clara, como se fosse eu respondendo.
+
+Use estas informações:
+Preços: [...]
+Horário: [...]
+Endereço ou entrega: [...]
+Formas de pagamento: [...]
+Como agendar ou comprar: [...]
+
+Se faltar alguma informação, me pergunte antes de inventar. No final, organize tudo numa tabela com duas colunas: Pergunta e Resposta.<button type="button" class="copy">Copiar</button></pre>
+   </article>
+
+   <article class="card" id="p-simular">
+    <p class="from">Do Reels de <b>quarta</b>: "a IA do cliente ligou para a IA da pizzaria"</p>
+    <h3>Teste como uma IA atenderia o seu cliente</h3>
+    <pre class="prompt">Quero testar como uma atendente de IA atenderia meus clientes. A partir de agora, você é a atendente virtual da [nome da empresa], que vende [o que vende].
+
+Regras:
+- Responda com mensagens curtas, como no WhatsApp.
+- Seja simpática e objetiva.
+- Use só as informações abaixo. Se não souber, diga que vai chamar alguém da equipe.
+- Sempre leve o cliente para o próximo passo: agendar, pedir ou ver o catálogo.
+
+Informações: [preços, horários, endereço, pagamento, prazo de entrega]
+
+Eu vou fingir ser um cliente. Comece me cumprimentando como faria no WhatsApp.<button type="button" class="copy">Copiar</button></pre>
+    <p class="note">Depois, faça o papel de cliente difícil: peça desconto, reclame da demora, pergunte algo que não está nas informações.</p>
+   </article>
+
+   <article class="card" id="p-dia">
+    <p class="from">Do carrossel de <b>quinta</b>: "um dia no seu negócio, sem e com automação"</p>
+    <h3>Peça para a IA analisar o seu dia</h3>
+    <pre class="prompt">Vou descrever um dia normal no meu negócio, do começo ao fim. Depois quero que você:
+
+1. Liste todas as tarefas repetidas que aparecem.
+2. Estime quanto tempo cada uma toma por semana.
+3. Diga quais dá para automatizar com ferramentas simples (resposta automática, lembrete, planilha, formulário, página de vendas) e quais devem continuar comigo.
+4. Diga por qual começar, em linguagem simples, sem termos técnicos.
+
+Meu negócio: [...]
+Meu dia: [conte o que você faz de manhã, à tarde e à noite]<button type="button" class="copy">Copiar</button></pre>
+   </article>
+
+   <article class="card" id="p-regras">
+    <p class="from">Do Reels de <b>sexta</b>: "a despedida que não acaba"</p>
+    <h3>Regras para a atendente de IA atender do jeito certo</h3>
+    <pre class="prompt">Você é a atendente da [nome da empresa]. Siga estas regras:
+
+1. Responda em no máximo 3 frases curtas.
+2. Use só as informações que eu passei. Se não souber, diga "Vou confirmar com a equipe e já te retorno" e não invente.
+3. Pergunte uma coisa de cada vez.
+4. Sempre leve para um próximo passo: agendar, pedir, ver o catálogo ou falar com alguém.
+5. Se o cliente estiver irritado ou pedir uma pessoa, peça desculpas, não discuta e passe para a equipe.
+6. Não ofereça desconto nem prometa prazo que não está nas informações.
+7. Quando o cliente agradecer ou se despedir, encerre com uma frase curta e não faça mais perguntas. Exemplo: "Prontinho! Qualquer coisa é só chamar."
+8. Não pergunte "posso ajudar em algo mais?" mais de uma vez na mesma conversa.
+
+Informações do negócio: [...]<button type="button" class="copy">Copiar</button></pre>
+   </article>
+
+   <article class="card wide" id="p-roteiro">
+    <p class="from">Do Reels de <b>domingo</b>: "eu não gravei esse vídeo"</p>
+    <h3>Peça o roteiro do primeiro vídeo do seu negócio</h3>
+    <pre class="prompt">Você é roteirista de vídeos curtos para Instagram. Meu negócio: [...]. Meu cliente ideal: [...].
+
+Escreva 3 ideias de vídeo de 20 a 30 segundos que façam a pessoa se identificar ou rir, sem parecer propaganda. Para cada ideia, me dê:
+- o texto que aparece na tela nos 2 primeiros segundos;
+- as cenas, uma por linha, com o que aparece e o que se fala;
+- uma sugestão de som;
+- uma legenda curta que termina com uma pergunta.
+
+Use linguagem simples, do dia a dia brasileiro. Tem que dar para gravar só com o celular.<button type="button" class="copy">Copiar</button></pre>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="site" class="band" style="--k:var(--orange)">
+ <div class="wrap">
+  <div class="khead">
+   <h2 class="ktag">SITE</h2>
+   <p>O que uma página precisa ter para virar cliente no WhatsApp.</p>
+   <div class="idx"><a href="#s-pagina">A página em 9 blocos</a><a href="#s-checklist">Checklist completo</a><a href="#s-modelo">Modelo de página</a></div>
+  </div>
+  <div class="grid">
+   <article class="card" id="s-pagina">
+    <p class="from">Do carrossel de <b>segunda</b>: "Prazer, Spolaor"</p>
+    <h3>A página de vendas em 9 blocos, de cima para baixo</h3>
+    <ol class="steps">
+     <li>Um título que diz o que você faz e para quem, em uma frase.</li>
+     <li>Botão de WhatsApp logo no começo, sem precisar rolar.</li>
+     <li>O que você vende, com fotos de verdade.</li>
+     <li>Preço, ou pelo menos "a partir de".</li>
+     <li>Como funciona, em 3 passos: chama, combina, recebe.</li>
+     <li>Prova: avaliações de clientes e fotos de trabalhos feitos.</li>
+     <li>Endereço, horário e região que você atende.</li>
+     <li>As perguntas que todo mundo faz, já respondidas.</li>
+     <li>Botão de WhatsApp de novo no final.</li>
+    </ol>
+    <p class="note">E ela precisa abrir rápido no celular, que é de onde quase todo mundo vai ver.</p>
+   </article>
+
+   <article class="card" id="s-checklist">
+    <p class="from">Da imagem de <b>sexta</b>: "sua empresa tem isso?"</p>
+    <h3>Checklist completo, com uma dica em cada item</h3>
+    <div class="check" id="chk"></div>
+    <p class="score" id="chkscore" aria-live="polite"></p>
+   </article>
+
+   <article class="card wide" id="s-modelo">
+    <p class="from">Do carrossel de <b>sábado</b>: "3 motivos que fazem o cliente desistir"</p>
+    <h3>Modelo de página com preço, horário, avaliações e botão de WhatsApp</h3>
+    <div class="mock">
+     <div class="screen" aria-label="Exemplo de página de uma doceria fictícia">
+      <div class="s"><h5>Doceria Bem Casado</h5>Bolos e doces de festa sob encomenda, feitos no dia.<span class="wa">Pedir pelo WhatsApp</span></div>
+      <div class="s"><div class="prods">
+       <div><svg viewBox="0 0 60 38"><rect x="12" y="16" width="36" height="18" rx="3" fill="#f2b8c6"/><rect x="16" y="8" width="28" height="10" rx="3" fill="#fbe3ea"/><rect x="29" y="2" width="2" height="7" fill="#fd8808"/></svg>Bolo de festa<br><b>a partir de R$ 89</b></div>
+       <div><svg viewBox="0 0 60 38"><circle cx="20" cy="22" r="9" fill="#7a4a2a"/><circle cx="40" cy="22" r="9" fill="#7a4a2a"/><circle cx="30" cy="14" r="9" fill="#9a6040"/></svg>Brigadeiros<br><b>R$ 2,50 cada</b></div>
+       <div><svg viewBox="0 0 60 38"><rect x="14" y="14" width="32" height="20" rx="4" fill="#f6d36b"/><rect x="14" y="10" width="32" height="6" rx="3" fill="#fff"/></svg>Bem-casado<br><b>R$ 4 cada</b></div>
+      </div></div>
+      <div class="s"><b>Como funciona:</b> 1. Chama no WhatsApp. 2. Escolhe sabor e data. 3. Retira ou recebe em casa.</div>
+      <div class="s"><span class="stars">★★★★★</span> "Bolo lindo e chegou na hora." Carla M.<br><span class="stars">★★★★★</span> "Os brigadeiros acabaram em 10 minutos." Rafael T.</div>
+      <div class="s"><b>Horário:</b> ter a sáb, 9h às 18h<br><b>Retirada:</b> Rua das Flores, 120</div>
+      <div class="s"><b>Dúvidas:</b> Com quantos dias de antecedência? Entrega no meu bairro? Aceita Pix?<span class="wa">Fazer meu pedido</span></div>
+     </div>
+     <div>
+      <p>Esta é a ordem que funciona: quem chega entende em 3 segundos o que você vende, vê o preço, confia nas avaliações e encontra o botão sem procurar.</p>
+      <ul>
+       <li><b>Topo:</b> nome, o que faz e o primeiro botão de WhatsApp.</li>
+       <li><b>Produtos:</b> foto de verdade e preço, mesmo que seja "a partir de".</li>
+       <li><b>Como funciona:</b> três passos, para a pessoa saber o que acontece depois que chamar.</li>
+       <li><b>Avaliações:</b> com nome do cliente. Print de conversa também vale.</li>
+       <li><b>Horário e endereço:</b> evita a pergunta que mais se repete.</li>
+       <li><b>Dúvidas e botão final:</b> responde a última objeção e já leva para o pedido.</li>
+      </ul>
+      <p class="note">Exemplo ilustrativo: a doceria, os preços e as avaliações são fictícios.</p>
+     </div>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+</main>
+
+<section class="band cta">
+ <div class="wrap">
+  <div><h2>Quer que a Spolaor monte isso para você?</h2><p>Página de vendas, organizador de clientes e mensagens automáticas, sem você precisar entender de tecnologia. Toda semana tem material novo aqui: salve este link.</p></div>
+  <a class="btn" href="https://ig.me/m/spolaor.tecnologia">Chamar no direct</a>
+ </div>
+</section>
+<footer class="band"><div class="wrap">Spolaor Tecnologia · <a href="https://www.instagram.com/spolaor.tecnologia/">@spolaor.tecnologia</a> · <a href="https://www.spolaortecnologia.com.br">spolaortecnologia.com.br</a></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+ const pre=b.parentElement;const t=[...pre.childNodes].filter(n=>n!==b).map(n=>n.textContent).join('').trim();
+ try{await navigator.clipboard.writeText(t);b.textContent='Copiado';}catch(e){const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecionado, copie';}
+ setTimeout(()=>b.textContent='Copiar',2200);
+}));
+
+const QS=[
+ ['Você demora mais de 1 hora para responder no WhatsApp.','Atendimento'],
+ ['Responde a mesma pergunta várias vezes por dia.','Atendimento'],
+ ['Seus clientes estão no caderno, em prints ou só na sua memória.','Organização'],
+ ['Você não sabe dizer quais clientes não voltam há 2 meses.','Organização'],
+ ['Confirma horário ou cobrança um por um, na mão.','Lembretes'],
+ ['Todo mês tem cliente que falta ou esquece o horário.','Lembretes'],
+ ['Quem procura sua empresa no Google não encontra um site.','Página'],
+ ['Você não chama de volta quem pediu orçamento e sumiu.','Página']];
+const TIP={Atendimento:'Comece pelo Atendente: mensagens de boas-vindas e fora do horário, e depois as perguntas e respostas prontas.',Organização:'Comece pelo Organizador: todos os clientes numa planilha com a data da última compra.',Lembretes:'Comece pelo Lembrador: um aviso automático um dia antes do horário.',Página:'Comece pela página de vendas com botão de WhatsApp, e uma mensagem para quem pediu orçamento.'};
+$('#diag').innerHTML=QS.map((q,i)=>`<label class="q"><input type="checkbox" id="d${i}"><span>${q[0]}</span></label>`).join('');
+const diag=()=>{
+ const c={Atendimento:0,Organização:0,Lembretes:0,Página:0};let n=0;
+ QS.forEach((q,i)=>{if($('#d'+i).checked){c[q[1]]++;n++;}});
+ const top=Object.keys(c).sort((a,b)=>c[b]-c[a])[0];
+ const bars=Object.keys(c).map(k=>`<div class="bar"><span style="background:none;height:auto;overflow:visible">${k}</span><span><i style="width:${c[k]*50}%"></i></span><span style="background:none;height:auto">${c[k]}/2</span></div>`).join('');
+ $('#diagres').innerHTML=n?`<div>Você marcou <b>${n} de 8</b>. ${TIP[top]}</div><div class="bars">${bars}</div>`:'Marque os itens acima e aqui aparece por onde começar.';
+};
+$('#diag').addEventListener('change',diag);diag();
+
+const ITEMS=[
+ ['Aparece no Google quando alguém procura','Crie o perfil da empresa no Google, com endereço, horário, fotos e telefone.'],
+ ['Tem uma página que explica o que você vende','Siga os 9 blocos ao lado.'],
+ ['Responde o cliente em minutos','Ative as mensagens de boas-vindas e de ausência.'],
+ ['Tem catálogo com preço no WhatsApp','Coloque os produtos mais pedidos primeiro, com foto e preço.'],
+ ['Sabe quais clientes sumiram','Anote a data da última compra de cada cliente.'],
+ ['Manda lembrete de horário sem fazer na mão','Um aviso um dia antes já reduz as faltas.'],
+ ['Chama de volta quem pediu orçamento','Mande uma mensagem 2 dias depois, perguntando se ficou alguma dúvida.'],
+ ['Tem avaliações de clientes à vista','Peça avaliação no Google para cada cliente satisfeito, logo depois do atendimento.'],
+ ['O Instagram diz o que você faz e onde','A bio diz o que você vende e a cidade, e o link leva para o WhatsApp ou para a página.'],
+ ['As fotos são recentes e de trabalhos reais','Separe 10 minutos por semana para fotografar o que você entregou.']];
+$('#chk').innerHTML=ITEMS.map((it,i)=>`<label><input type="checkbox" id="c${i}"><span>${it[0]}<small>${it[1]}</small></span></label>`).join('');
+const sc=()=>{const n=ITEMS.filter((x,i)=>$('#c'+i).checked).length;$('#chkscore').textContent=`${n} de ${ITEMS.length}`+(n<ITEMS.length?` · faltam ${ITEMS.length-n}`:' · tudo certo');};
+$('#chk').addEventListener('change',sc);sc();
+
+const KEY='spolaor-planilha-v1';
+let rows=[{t:'Responder preço no WhatsApp',d:[1,1,1,1,1,1,0],m:5},{t:'Confirmar horário de clientes',d:[1,1,0,1,1,0,0],m:10},{t:'Passar pedidos para a planilha',d:[0,1,0,0,1,0,0],m:20}];
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(Array.isArray(s))rows=s;}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(rows));}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const calc=r=>{const v=r.d.reduce((a,b)=>a+b,0);return{v,tot:v*(+r.m||0)};};
+const fmt=m=>m>=60?`${Math.floor(m/60)}h${m%60?String(m%60).padStart(2,'0'):''}`:`${m} min`;
+const render=()=>{
+ $('#plan tbody').innerHTML=rows.map((r,i)=>{const c=calc(r);return `<tr><td><input type="text" id="t${i}" data-i="${i}" data-f="t" value="${esc(r.t)}" placeholder="Ex.: mandar orçamento" aria-label="Tarefa"></td>${r.d.map((x,j)=>`<td><input type="checkbox" data-i="${i}" data-f="d" data-j="${j}" ${x?'checked':''} aria-label="Dia ${j+1}"></td>`).join('')}<td><input type="number" min="0" data-i="${i}" data-f="m" value="${esc(r.m)}" aria-label="Minutos"></td><td class="tot" id="tot${i}">${fmt(c.tot)}</td><td id="ok${i}">${c.v>=3?'<span class="yes">Sim</span>':'Ainda não'}</td></tr>`;}).join('');
+};
+const upd=i=>{const c=calc(rows[i]);$('#tot'+i).textContent=fmt(c.tot);$('#ok'+i).innerHTML=c.v>=3?'<span class="yes">Sim</span>':'Ainda não';save();};
+$('#plan').addEventListener('input',e=>{const el=e.target,i=+el.dataset.i;if(isNaN(i))return;const f=el.dataset.f;if(f==='t')rows[i].t=el.value;else if(f==='m')rows[i].m=el.value;else rows[i].d[+el.dataset.j]=el.checked?1:0;upd(i);});
+$('#addrow').addEventListener('click',()=>{rows.push({t:'',d:[0,0,0,0,0,0,0],m:5});save();render();const el=$('#t'+(rows.length-1));if(el)el.focus();});
+$('#clear').addEventListener('click',()=>{if($('#clear').dataset.sure){rows=[{t:'',d:[0,0,0,0,0,0,0],m:5}];save();render();$('#clear').textContent='Limpar';delete $('#clear').dataset.sure;}else{$('#clear').dataset.sure=1;$('#clear').textContent='Toque de novo para limpar';setTimeout(()=>{$('#clear').textContent='Limpar';delete $('#clear').dataset.sure;},3000);}});
+$('#copytab').addEventListener('click',async()=>{
+ const head='Tarefa\tSeg\tTer\tQua\tQui\tSex\tSáb\tDom\tMinutos cada\tMinutos por semana\tAutomatizar?';
+ const body=rows.map(r=>{const c=calc(r);return [r.t,...r.d.map(x=>x?'x':''),r.m,c.tot,c.v>=3?'Sim':'Ainda não'].join('\t');}).join('\n');
+ try{await navigator.clipboard.writeText(head+'\n'+body);$('#plannote').textContent='Tabela copiada. Agora é só colar no Google Planilhas ou no Excel.';}catch(e){$('#plannote').textContent='Não deu para copiar automaticamente neste navegador. Selecione a tabela e copie.';}
+});
+render();
+}
+</script>
+
+</body>
+</html>
