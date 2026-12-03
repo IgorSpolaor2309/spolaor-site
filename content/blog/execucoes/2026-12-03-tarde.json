@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-03-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "desconto-no-pix-loja-virtual-como-mostrar",
   "inicio": "2026-12-03T18:09:15-03:00",
@@ -156,6 +156,10 @@
     "observacoes": "Subagente conferiu as afirmações contra o texto extraído das fontes e aprovou com correções. Corrigido: 'desaconselha' trocado por 'trata como infração' (art. 9º, IV); conclusão de que as normas seguem valendo trocada pela situação 'Não consta revogação expressa' com as páginas de dados da norma da Câmara como fontes (abertas e conferidas); removida a afirmação sem fonte de que circulam textos citando a MP; descrição do Ato Declaratório precisada; 'não foi convertida' trocado por 'perdeu a vigência sem virar lei'; exemplo passou a mostrar periodicidade e total do parcelado; ressalva de que a lei fala em instrumento de pagamento e não em Pix; ajustes de frequência e generalização sem base."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-03T21:14:50.513Z",
+    "url": "https://blog.spolaortecnologia.com.br/desconto-no-pix-loja-virtual-como-mostrar",
+    "commit": "15b208ec85fbd15344190a5a69d7bfb360355934",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
