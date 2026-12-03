@@ -257,8 +257,8 @@
       "id": "banner-de-cookies-site",
       "servico": "diagnostico-site",
       "pergunta": "Banner de cookies do site: como conferir se ele permite recusar os cookies não necessários (conferir no guia de cookies da ANPD)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "banner-de-cookies-do-site-como-conferir"
     },
     {
       "id": "origem-dos-contatos",
@@ -322,6 +322,13 @@
       "pergunta": "Atualizar o artigo do botão de agendar no Perfil da Empresa no Google: a ajuda oficial agora descreve uma chave para ocultar provedor terceirizado de agendamento ou reserva (conferir de novo na página 6218037 antes de editar)",
       "situacao": "usado",
       "slug": "botao-agendar-perfil-da-empresa-google"
+    },
+    {
+      "id": "desconto-por-forma-de-pagamento",
+      "servico": "lojas",
+      "pergunta": "Desconto no Pix na loja virtual: como mostrar o preço à vista, o parcelado e o desconto por forma de pagamento (conferir art. 5º-A da Lei 10.962/2004 e arts. 3º e 9º do Decreto 5.903/2006)",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }

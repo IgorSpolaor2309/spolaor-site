@@ -1,0 +1,165 @@
+{
+  "turno": "2026-12-03-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "banner-de-cookies-do-site-como-conferir",
+  "inicio": "2026-12-03T08:06:53-03:00",
+  "fim": "2026-12-03T08:11:57-03:00",
+  "motivo": "Dúvida prática e recorrente de quem tem site (o banner de cookies permite recusar?), ligada ao diagnóstico de site e a sites, sustentada pelo guia oficial da ANPD e pela LGPD, ambos abertos e lidos. O artigo de 26/11 sobre aviso de privacidade só tocava no banner; este traz os critérios do guia e um teste prático. Serviço principal diferente dos dois artigos anteriores (sistemas/automação e agendamento).",
+  "temas": [
+    {
+      "tema": "Banner de cookies: como conferir se o visitante consegue recusar (guia da ANPD)",
+      "notas": "utilidade 4, servico 4, busca 4, original 3",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; fonte oficial (PDF da ANPD) aberta e lida na íntegra; serviço diferente dos artigos anteriores."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013, Lei 10.962/2004, Decreto 5.903/2006)",
+      "notas": "utilidade 4, servico 4, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Textos legais abertos e lidos, mas o art. 2º do Decreto 7.962 e as regras de preço à vista já estão nos artigos de 23/11 e 24/11; repetiria ângulo. Fica na pauta só o ponto novo (art. 5º-A da Lei 10.962: desconto por forma de pagamento visível)."
+    },
+    {
+      "tema": "Janela gratuita de anúncio que leva ao WhatsApp",
+      "notas": "utilidade 4, servico 4, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Já explicada no artigo de 17/11 sobre cobrança da API; exigiria abrir a documentação da Meta para ângulo novo."
+    },
+    {
+      "tema": "Telefone e WhatsApp no site em texto clicável",
+      "notas": "utilidade 3, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Menor soma; sem fonte oficial levantada nesta execução."
+    }
+  ],
+  "pesquisas": [
+    "novidades dezembro 2026 Google Perfil da Empresa WhatsApp Business Instagram pequenas empresas mudança",
+    "Decreto 7.962/2013 informações obrigatórias site loja virtual CNPJ endereço",
+    "ANPD guia orientativo cookies banner rejeitar cookies não necessários",
+    "Decreto 5.903/2006 art. 2 art. 3 art. 9 preço à vista informação comércio eletrônico texto",
+    "Lei 10.962/2004 comércio eletrônico preço à vista junto à imagem do produto fonte não inferior a doze camara.leg.br",
+    "ANPD cookies 2026 fiscalização banner de cookies nova orientação (extended)"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "lida": true,
+      "como": "curl (link /@@display-file/file) + pdftotext",
+      "observacao": "PDF integral, versão 1.0, outubro de 2022; seções de categorias, consentimento, banners e exemplos lidas."
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Arts. 5º XII e 8º §§2º e 5º conferidos."
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Texto integral lido; tema descartado por sobreposição."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Usado só para confirmar ausência de alterações; curl falhou (resposta vazia). Não citado."
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2006/decreto-5903-20-setembro-2006-545543-normaatualizada-pe.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Tema descartado; não citado."
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2004/lei-10962-11-outubro-2004-534307-normaatualizada-pl.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Tema descartado; não citado."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "motivo": "curl: resposta vazia do servidor; texto lido na Câmara."
+    },
+    {
+      "url": "blogs sobre fiscalização da ANPD em 2026 (resultados de busca)",
+      "motivo": "Não abertos; afirmações sobre fiscalização e sanções não entraram no artigo."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "O guia recomenda botão para rejeitar todos os cookies não necessários, de fácil visualização, no primeiro e no segundo nível",
+      "fonte": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "trecho": "Disponibilizar botão que permita rejeitar todos os cookies não necessários, de fácil visualização, nos banners de primeiro e segundo nível."
+    },
+    {
+      "afirmacao": "Cookies baseados em consentimento desativados por padrão",
+      "fonte": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "trecho": "Desativar cookies baseados no consentimento por padrão."
+    },
+    {
+      "afirmacao": "Único botão sem opção de gerenciar é desaconselhado",
+      "fonte": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "trecho": "Utilizar um único botão no banner de primeiro nível, sem opção de gerenciamento no caso de utilizar a hipótese legal do consentimento (“concordo”, “aceito”, “ciente” etc.);"
+    },
+    {
+      "afirmacao": "Dar destaque só ao aceite é desaconselhado",
+      "fonte": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "trecho": "Dificultar a visualização ou compreensão dos botões de rejeitar cookies ou de configurar cookies, e conferir maior destaque apenas ao botão de aceite;"
+    },
+    {
+      "afirmacao": "Exemplos de cookies não necessários",
+      "fonte": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "trecho": "aqueles utilizados para rastrear comportamentos, medir o desempenho da página ou serviço, além de exibir anúncios ou outros conteúdos incorporados."
+    },
+    {
+      "afirmacao": "Consentimento não é a base apropriada para cookies estritamente necessários",
+      "fonte": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "trecho": "não é apropriado utilizar a hipótese legal do consentimento nas hipóteses de cookies estritamente necessários."
+    },
+    {
+      "afirmacao": "Consentimento tácito ao continuar navegando não é recomendável",
+      "fonte": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "trecho": "a pressuposição de que, ao continuar a navegação em uma página, o titular forneceria consentimento para o tratamento de seus dados pessoais."
+    },
+    {
+      "afirmacao": "Exemplo da escola com três opções de mesmo destaque",
+      "fonte": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "trecho": "contar com três opções, todas com o mesmo formato e destaque: “aceitar todos os cookies”; “rejeitar todos os cookies”; e “gerenciar cookies”."
+    },
+    {
+      "afirmacao": "Informação só no aviso de privacidade pode não ser suficiente",
+      "fonte": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "trecho": "disponibilizar informações sobre cookies somente por meio da Política de Privacidade pode não ser suficiente"
+    },
+    {
+      "afirmacao": "Boa prática registrar e documentar o consentimento",
+      "fonte": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "trecho": "é uma boa prática o registro e a documentação de todos os requisitos necessários para a comprovação de que o consentimento não possui vícios"
+    },
+    {
+      "afirmacao": "Definição de consentimento na LGPD",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+      "trecho": "XII - consentimento: manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada;"
+    },
+    {
+      "afirmacao": "Ônus da prova do consentimento é do controlador",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+      "trecho": "§ 2º Cabe ao controlador o ônus da prova de que o consentimento foi obtido em conformidade com o disposto nesta Lei."
+    },
+    {
+      "afirmacao": "Revogação a qualquer momento, por procedimento gratuito e facilitado",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+      "trecho": "§ 5º O consentimento pode ser revogado a qualquer momento mediante manifestação expressa do titular, por procedimento gratuito e facilitado"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu todas as afirmações e citações contra o texto extraído das fontes (e reabriu o PDF): nenhum problema importante. Ajustes menores aplicados: 'precisa' trocado por 'deveria' e sem 'mesma facilidade' (o guia é de boas práticas); ressalva de que o botão único é desaconselhado quando há cookies que dependem de consentimento; 'na maioria dos casos' trocado por 'muitas vezes'. Antes da revisão, removidos por falta de apoio no guia: exemplo do carrinho como cookie necessário e 'banner que some sozinho'. Afirmações sobre fiscalização/sanções da ANPD em 2026 não entraram (só em blogs)."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
