@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-04-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "whatsapp-business-no-celular-e-api-no-mesmo-numero",
   "inicio": "2026-12-04T08:06:30-03:00",
@@ -122,6 +122,10 @@
     "observacoes": "Subagente conferiu as afirmações contra o texto das fontes. Corrigido: contradição sobre envio em massa (ferramenta de marketing do app continua), generalização 'não são recursos da API' (reescrito como não suportados na Cloud API), condição de autorização do histórico e limite de 14 dias da mídia, conversas individuais fora da lista 'sem mudança', descrição sem prometer valores, 'caso prático' trocado por 'regra'. Antes da revisão, removida afirmação histórica sem fonte ('até pouco tempo era tudo ou nada') e a tradução não confirmada do caminho de desconexão."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-04T11:11:59.981Z",
+    "url": "https://blog.spolaortecnologia.com.br/whatsapp-business-no-celular-e-api-no-mesmo-numero",
+    "commit": "e40673995aba206a71f162d72f20799b86706aa8",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
