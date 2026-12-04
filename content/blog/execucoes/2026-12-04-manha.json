@@ -1,0 +1,127 @@
+{
+  "turno": "2026-12-04-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "whatsapp-business-no-celular-e-api-no-mesmo-numero",
+  "inicio": "2026-12-04T08:06:30-03:00",
+  "fim": "2026-12-04T08:10:54-03:00",
+  "motivo": "Dúvida real de quem já atende pelo app WhatsApp Business e quer ligar um sistema, CRM ou agente de IA sem trocar de número (item da pauta 'whatsapp-api-oficial', com ângulo da conexão do número do app à Cloud API). Sustentado pela documentação oficial da Meta aberta e lida. Serviço principal (atendimento) diferente dos artigos dos últimos turnos (lojas, diagnóstico de site, sistemas).",
+  "temas": [
+    {
+      "tema": "WhatsApp Business no celular e API no mesmo número: o que continua e o que muda",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; documentação oficial completa; não coberto pelos artigos existentes."
+    },
+    {
+      "tema": "Ofertas de terceiros no Perfil da Empresa no Google",
+      "notas": "utilidade 3, servico 3, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Busca indicou que o recurso existe só em algumas regiões e idiomas; não confirmado para o Brasil."
+    },
+    {
+      "tema": "Novidades do Perfil da Empresa em dezembro de 2026",
+      "notas": "utilidade 2, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Nada datado e oficial encontrado; só blogs de terceiros."
+    },
+    {
+      "tema": "Novas tabelas de preço da API do WhatsApp a partir de 1º/1/2027",
+      "notas": "utilidade 2, servico 4, busca 2, original 2",
+      "decisao": "descartado",
+      "motivo": "A página oficial não descreve mudança específica para o Brasil (cita USD, INR, IDR e Colômbia); o artigo de 17/11 já trata dos preços."
+    }
+  ],
+  "pesquisas": [
+    "Google Perfil da Empresa novidade dezembro 2026 pequenas empresas",
+    "WhatsApp Business app ou API oficial diferenças coexistência mesmo número",
+    "Perfil da Empresa Google ofertas de terceiros remover ajuda oficial",
+    "developers.facebook.com whatsapp cloud api onboarding business app users coexistence",
+    "faq.whatsapp.com conectar conta do WhatsApp Business à Plataforma do WhatsApp Business app provedor"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users",
+      "lida": true,
+      "como": "curl (versão .md da página) + extração de texto",
+      "observacao": "Fonte principal."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
+      "lida": true,
+      "como": "curl (versão .md da página) + extração de texto",
+      "observacao": "Janela de 24 h, 1.000 mensagens de serviço, categorias de modelo."
+    },
+    {
+      "url": "https://developers.facebook.com/resources/API-solutions-for-WhatsApp-Business-App-users.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Mensagens do app continuam gratuitas; modelos não saem pelo app."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Número do app pode ser conectado à Cloud API; app continua para conversas 1:1 e histórico sincronizado",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users",
+      "trecho": "They can still send messages on a one-to-one basis using the WhatsApp Business app, and WhatsApp keeps messaging history between both apps in sync."
+    },
+    {
+      "afirmacao": "Versão 2.24.17 ou superior; parceiro Solution Partner ou Tech Provider",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users",
+      "trecho": "The business customer must use WhatsApp Business app version 2.24.17 or higher. You must already be a Solution Partner or Tech Provider."
+    },
+    {
+      "afirmacao": "24 horas para sincronizar, senão refazer",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users",
+      "trecho": "you have 24 hours to synchronize their contacts and messaging history, otherwise they must be offboarded and complete the flow again"
+    },
+    {
+      "afirmacao": "Conversas dos últimos 6 meses; grupos não sincronizados; mídia só de 14 dias",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users",
+      "trecho": "All chat messages in the most recent 6 months can be synchronized. ... Group chats will not be synchronized. ... only for media messages sent within 14 days of onboarding"
+    },
+    {
+      "afirmacao": "Mensagens temporárias, visualização única, localização em tempo real e listas de transmissão desligadas",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users",
+      "trecho": "Broadcast lists will be disabled. Business will not be able to create new Broadcast lists. Existing Broadcast lists will become read-only."
+    },
+    {
+      "afirmacao": "Aparelhos vinculados desvinculados; Windows e WearOS sem suporte",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users",
+      "trecho": "All companion clients are supported, except for WhatsApp for Windows and WhatsApp for WearOS."
+    },
+    {
+      "afirmacao": "App grátis, API conforme tabela; app fora da janela de 24 h",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users",
+      "trecho": "messages sent by the business via the WhatsApp Business app will continue to be free, but messages sent via Cloud API will be subject to Cloud API pricing"
+    },
+    {
+      "afirmacao": "Mensagem recebida antes da conexão só com modelo",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users",
+      "trecho": "the business customer can only respond with a template message, since WhatsApp opened no customer service window"
+    },
+    {
+      "afirmacao": "Desconexão pelo app",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users",
+      "trecho": "navigating to the Settings > Account > Business Platform and clicking the Disconnect Account button"
+    },
+    {
+      "afirmacao": "1.000 mensagens de serviço grátis por mês por número; resposta livre só em 24 h",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
+      "trecho": "For each business phone number, Meta provides 1,000 free service messages per month"
+    },
+    {
+      "afirmacao": "Modelos não são enviados pela interface do app",
+      "fonte": "https://developers.facebook.com/resources/API-solutions-for-WhatsApp-Business-App-users.pdf",
+      "trecho": "sending template messages is not supported via WhatsApp Business App interface & only supported on the CloudAPI instance"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as afirmações contra o texto das fontes. Corrigido: contradição sobre envio em massa (ferramenta de marketing do app continua), generalização 'não são recursos da API' (reescrito como não suportados na Cloud API), condição de autorização do histórico e limite de 14 dias da mídia, conversas individuais fora da lista 'sem mudança', descrição sem prometer valores, 'caso prático' trocado por 'regra'. Antes da revisão, removida afirmação histórica sem fonte ('até pouco tempo era tudo ou nada') e a tradução não confirmada do caminho de desconexão."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

@@ -82,8 +82,8 @@
       "id": "whatsapp-api-oficial",
       "servico": "atendimento",
       "pergunta": "WhatsApp Business app ou API oficial: diferenças práticas para atendimento",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "whatsapp-business-no-celular-e-api-no-mesmo-numero"
     },
     {
       "id": "crm-planilha",
@@ -334,6 +334,13 @@
       "id": "frete-e-prazo-na-pagina-do-produto",
       "servico": "lojas",
       "pergunta": "Frete e prazo de entrega na loja virtual: o que mostrar antes do pagamento para o cliente não desistir no fim (conferir Decreto 7.962/2013 e CDC)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "listas-de-transmissao-whatsapp-alternativas",
+      "servico": "automacao",
+      "pergunta": "Listas de transmissão do WhatsApp Business: limites, quem recebe e o que usar quando o número for ligado a um sistema (conferir na ajuda oficial do WhatsApp)",
       "situacao": "ideia",
       "slug": null
     }
