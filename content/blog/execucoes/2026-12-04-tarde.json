@@ -1,0 +1,118 @@
+{
+  "turno": "2026-12-04-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "telefone-e-whatsapp-no-site-texto-clicavel",
+  "inicio": "2026-12-04T18:09:10-03:00",
+  "fim": "2026-12-04T18:35:00-03:00",
+  "motivo": "Nenhuma novidade surgida depois do turno da manhã corrige ou complementa o artigo sobre WhatsApp app e API no mesmo número (busca não trouxe nada oficial datado de dezembro de 2026), então não houve atualização. Escolhido item da pauta 'telefone-whatsapp-no-site-texto': dúvida prática de operação do site, ligada ao diagnóstico de site (serviço diferente do artigo da manhã, de atendimento), sustentada por fontes oficiais (W3C, Lei 13.146/2015, Google Ads, MDN, WhatsApp).",
+  "temas": [
+    {
+      "tema": "Telefone e WhatsApp no site em texto clicável, não em imagem",
+      "notas": "utilidade 4, servico 5, busca 3, original 4",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; ponto só citado de passagem em outros artigos; fontes oficiais abertas."
+    },
+    {
+      "tema": "Frete e prazo de entrega na página do produto",
+      "notas": "utilidade 4, servico 4, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Mesmo serviço (lojas) e mesmo decreto já tratados no artigo de ontem à tarde e no de arrependimento, que já falam do frete antes do pagamento."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação para serviço com hora marcada",
+      "notas": "utilidade 4, servico 4, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Já coberto em boa parte pelo artigo do sinal por Pix (regra de cancelamento, art. 51 do CDC); fontes encontradas sobre multa eram interpretativas."
+    },
+    {
+      "tema": "Listas de transmissão do WhatsApp Business ao ligar o número a um sistema",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Complementa o artigo da manhã (que já diz que as listas são desativadas) e repetiria o assunto do dia."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business novidade dezembro 2026",
+    "Decreto 7.962/2013 comércio eletrônico informações obrigatórias frete prazo entrega",
+    "cancelamento consulta agendada cobrança multa CDC Procon serviço hora marcada"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Critério 1.4.5 da WCAG 2.2."
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Comportamento do link tel:."
+    },
+    {
+      "url": "https://faq.whatsapp.com/5913398998672934/?locale=pt_BR",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Página depende de JavaScript; lida via WebFetch e reaberta pelo revisor."
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Art. 63 da Lei 13.146/2015 (norma atualizada)."
+    },
+    {
+      "url": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Verificação do número de telefone do anúncio."
+    },
+    {
+      "url": "https://developers.google.com/search/docs/appearance/google-images?hl=pt-br",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Procurada orientação sobre texto dentro de imagens; não encontrada na versão atual (pt-BR e en). Não usada."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+      "motivo": "Resposta vazia do servidor; usado o texto da Câmara."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "WCAG 1.4.5 pede texto em vez de imagem de texto quando é possível obter o mesmo efeito; pessoas não conseguem alterar texto em imagem; exceções incluem logotipo",
+      "fonte": "https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html",
+      "trecho": "If authors can use text to achieve the same visual effect, they should present the information as text rather than using an image."
+    },
+    {
+      "afirmacao": "Lei 13.146/2015, art. 63: acessibilidade obrigatória em sites de empresas com sede ou representação no País",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html",
+      "trecho": "Art. 63. É obrigatória a acessibilidade nos sítios da internet mantidos por empresas com sede ou representação comercial no País ou por órgãos de governo, para uso da pessoa com deficiência"
+    },
+    {
+      "afirmacao": "Google Ads: número precisa estar em texto no site; imagem não obedece; sugere E.164 no código",
+      "fonte": "https://support.google.com/adspolicy/answer/6368661?hl=pt-BR",
+      "trecho": "O número precisa ser um texto. Se for uma imagem, não obedecerá à política."
+    },
+    {
+      "afirmacao": "Link tel: disca no celular; outros comportamentos dependem do aparelho",
+      "fonte": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a",
+      "trecho": "tel: link behavior varies with device capabilities: Cellular devices autodial the number."
+    },
+    {
+      "afirmacao": "Link wa.me com número internacional, sem zeros, parênteses ou traços",
+      "fonte": "https://faq.whatsapp.com/5913398998672934/?locale=pt_BR",
+      "trecho": "Não é necessário adicionar zeros, parênteses nem travessões ao inserir o número de telefone em formato internacional."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu os 5 trechos (literais) e as afirmações contra o texto das fontes; sem problema grave. Corrigido: título da seção do Google Ads generalizava (há outra forma de verificação, agora citada); comportamento do tel: atribuído ao computador; exceções do critério 1.4.5; WCAG apresentada como interpretação (a lei não a cita) e mantido 'para uso da pessoa com deficiência'; número de exemplo trocado por formato genérico. Antes da revisão, removida afirmação sem fonte de que 'parte das pessoas desiste'."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

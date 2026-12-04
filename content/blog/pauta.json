@@ -299,8 +299,8 @@
       "id": "telefone-whatsapp-no-site-texto",
       "servico": "diagnostico-site",
       "pergunta": "Telefone e WhatsApp no site: por que deixar em texto clicável e não em imagem, e como conferir no celular",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "telefone-e-whatsapp-no-site-texto-clicavel"
     },
     {
       "id": "webhook-preferencias-marketing-whatsapp",
@@ -341,6 +341,13 @@
       "id": "listas-de-transmissao-whatsapp-alternativas",
       "servico": "automacao",
       "pergunta": "Listas de transmissão do WhatsApp Business: limites, quem recebe e o que usar quando o número for ligado a um sistema (conferir na ajuda oficial do WhatsApp)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "acessibilidade-site-pequena-empresa",
+      "servico": "diagnostico-site",
+      "pergunta": "Acessibilidade no site da pequena empresa: o que o art. 63 da Lei Brasileira de Inclusão pede e o que conferir primeiro (conferir na lei e na WCAG do W3C)",
       "situacao": "ideia",
       "slug": null
     }
