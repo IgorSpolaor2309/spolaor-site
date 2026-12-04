@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-04-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "telefone-e-whatsapp-no-site-texto-clicavel",
   "inicio": "2026-12-04T18:09:10-03:00",
@@ -113,6 +113,10 @@
     "observacoes": "Subagente conferiu os 5 trechos (literais) e as afirmações contra o texto das fontes; sem problema grave. Corrigido: título da seção do Google Ads generalizava (há outra forma de verificação, agora citada); comportamento do tel: atribuído ao computador; exceções do critério 1.4.5; WCAG apresentada como interpretação (a lei não a cita) e mantido 'para uso da pessoa com deficiência'; número de exemplo trocado por formato genérico. Antes da revisão, removida afirmação sem fonte de que 'parte das pessoas desiste'."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-04T21:14:14.354Z",
+    "url": "https://blog.spolaortecnologia.com.br/telefone-e-whatsapp-no-site-texto-clicavel",
+    "commit": "9ea6adb82687fbcfbb8045c6930de94aa007d88a",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
