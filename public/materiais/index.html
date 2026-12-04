@@ -196,10 +196,26 @@ footer{font-size:14px;color:var(--soft)}
    <h2>Materiais da semana</h2>
    <p>Procure pelo nome que aparece na legenda do post. Os mais novos ficam em cima.</p>
    <label class="search"><span>Buscar material</span><input type="search" id="busca" placeholder="Ex.: planilha, WhatsApp, checklist" autocomplete="off"></label>
-   <nav class="idx" aria-label="Materiais"><a href="#p-dia" data-dia="2026-12-09">Texto para a IA analisar seu dia</a><a href="#a-diagnostico" data-dia="2026-12-08">Diagnóstico dos 5 sinais</a><a href="#a-modelos" data-dia="2026-12-07">Mensagens prontas para o WhatsApp</a><a href="#a-whatsapp" data-dia="2026-12-06">Passo a passo do WhatsApp automático</a><a href="#p-roteiro" data-dia="2026-12-06">Roteiro do primeiro vídeo com IA</a><a href="#a-planilha" data-dia="2026-12-06">Planilha das tarefas repetidas</a><a href="#p-simular" data-dia="2026-12-05">Teste de atendente no ChatGPT</a><a href="#p-perguntas" data-dia="2026-12-05">Perguntas e respostas da atendente</a><a href="#s-modelo" data-dia="2026-12-05">Modelo de página de vendas</a><a href="#a-equipe" data-dia="2026-12-04">O que passar para a IA</a><a href="#p-regras" data-dia="2026-12-04">Regras da atendente de IA</a><a href="#s-checklist" data-dia="2026-12-04">Checklist completo da empresa</a><a href="#a-funcionarios" data-dia="2026-12-03">Lista dos 4 funcionários de IA</a><a href="#s-pagina" data-dia="2026-12-03">Checklist da página que vende</a></nav>
+   <nav class="idx" aria-label="Materiais"><a href="#r-avaliacao" data-dia="2026-12-09">Modelos de resposta para avaliações</a><a href="#p-dia" data-dia="2026-12-09">Texto para a IA analisar seu dia</a><a href="#r-vendas" data-dia="2026-12-09">Texto para a IA analisar suas vendas</a><a href="#r-prompt" data-dia="2026-12-08">Guia dos 4 pontos do pedido</a><a href="#a-diagnostico" data-dia="2026-12-08">Diagnóstico dos 5 sinais</a><a href="#r-orcamento" data-dia="2026-12-08">Modelo de orçamento com IA</a><a href="#r-tarefas" data-dia="2026-12-07">Lista do que automatizar primeiro</a><a href="#a-modelos" data-dia="2026-12-07">Mensagens prontas para o WhatsApp</a><a href="#r-gerente" data-dia="2026-12-07">Texto do resumo do dia</a><a href="#a-whatsapp" data-dia="2026-12-06">Passo a passo do WhatsApp automático</a><a href="#p-roteiro" data-dia="2026-12-06">Roteiro do primeiro vídeo com IA</a><a href="#a-planilha" data-dia="2026-12-06">Planilha das tarefas repetidas</a><a href="#p-simular" data-dia="2026-12-05">Teste de atendente no ChatGPT</a><a href="#p-perguntas" data-dia="2026-12-05">Perguntas e respostas da atendente</a><a href="#s-modelo" data-dia="2026-12-05">Modelo de página de vendas</a><a href="#a-equipe" data-dia="2026-12-04">O que passar para a IA</a><a href="#p-regras" data-dia="2026-12-04">Regras da atendente de IA</a><a href="#s-checklist" data-dia="2026-12-04">Checklist completo da empresa</a><a href="#a-funcionarios" data-dia="2026-12-03">Lista dos 4 funcionários de IA</a><a href="#s-pagina" data-dia="2026-12-03">Checklist da página que vende</a></nav>
   </div>
   <p class="empty" id="vazio" hidden>Nenhum material com esse nome. Tente outra palavra ou <a href="https://ig.me/m/spolaor.tecnologia">chame a gente no direct</a>.</p>
   <div class="list">
+   <article class="card" id="r-avaliacao" data-dia="2026-12-09">
+    <div class="meta"><span class="day">Qua 9/12</span><span class="kind k-reels">Reels</span><span class="new" hidden>Novo</span></div>
+    <h3>Modelos de resposta para avaliações</h3>
+    <p class="from">Material do Reels “Avaliação ruim no Google: e agora?”</p>
+    <div class="cbody">
+    <p>Troque o que está entre parênteses e responda em até um dia.</p>
+    <div class="msg"><i>Demora no atendimento</i>Oi, (nome). Você tem razão, a demora não é o que a gente quer entregar, e pedimos desculpas. Já ajustamos nosso atendimento. Se puder nos chamar no (contato), queremos resolver isso com você.</div>
+    <div class="msg"><i>Produto ou serviço com problema</i>Oi, (nome). Sentimos muito pelo problema com (produto ou serviço). Isso não é o padrão da (empresa). Chama a gente no (contato) que resolvemos com troca ou ajuste, do jeito que for melhor para você.</div>
+    <div class="msg"><i>Reclamação de preço</i>Oi, (nome). Obrigado pelo retorno. Nosso preço reflete (o que está incluso). Se quiser, podemos te mostrar opções que cabem melhor no que você precisa. É só chamar no (contato).</div>
+    <div class="msg"><i>Avaliação boa</i>Oi, (nome)! Que bom saber disso, obrigado por confiar na (empresa). Esperamos você de novo em breve!</div>
+    <pre class="prompt">Você responde avaliações do Google para a minha empresa. Escreva uma resposta curta, calma e educada para a avaliação abaixo: reconheça o problema, peça desculpas sem se justificar demais e convide o cliente para resolver por um canal direto. Não discuta com o cliente.
+
+Empresa: [...]
+Avaliação: [cole aqui]<button type="button" class="copy">Copiar</button></pre>
+    </div>
+   </article>
    <article class="card" id="p-dia" data-dia="2026-12-09">
     <div class="meta"><span class="day">Qua 9/12</span><span class="kind k-carrossel">Carrossel</span><span class="new" hidden>Novo</span></div>
     <h3>Texto para a IA analisar seu dia</h3>
@@ -216,6 +232,42 @@ Meu negócio: [...]
 Meu dia: [conte o que você faz de manhã, à tarde e à noite]<button type="button" class="copy">Copiar</button></pre>
     </div>
    </article>
+   <article class="card" id="r-vendas" data-dia="2026-12-09">
+    <div class="meta"><span class="day">Qua 9/12</span><span class="kind k-reels">Reels</span><span class="new" hidden>Novo</span></div>
+    <h3>Texto para a IA analisar suas vendas</h3>
+    <p class="from">Material do Reels “Mandei a planilha de vendas para a IA”</p>
+    <div class="cbody">
+    <p>Envie a planilha do mês junto com este texto.</p>
+    <pre class="prompt">Anexei a planilha de vendas do mês do meu negócio. Analise e me diga, em linguagem simples:
+
+1. O dia da semana que mais vende e o que menos vende.
+2. Os produtos que mais saem e os que pararam de sair.
+3. Os clientes que compravam e não voltam há mais de 60 dias.
+4. Três ações práticas para vender mais no próximo mês.
+
+O que eu não estou vendo nesses números?<button type="button" class="copy">Copiar</button></pre>
+    <p class="note">A planilha precisa ter pelo menos data, produto, valor e cliente. Tire dados sensíveis, como CPF, antes de enviar.</p>
+    </div>
+   </article>
+   <article class="card" id="r-prompt" data-dia="2026-12-08">
+    <div class="meta"><span class="day">Ter 8/12</span><span class="kind k-reels">Reels</span><span class="new" hidden>Novo</span></div>
+    <h3>Guia dos 4 pontos do pedido</h3>
+    <p class="from">Material do Reels “Por que a IA te dá resposta ruim”</p>
+    <div class="cbody">
+    <ol class="steps">
+     <li><b>Quem ela é.</b> Ex.: “Você é vendedor de uma loja de bairro.”</li>
+     <li><b>O que você quer.</b> Ex.: “Escreva uma mensagem para um cliente que sumiu.”</li>
+     <li><b>Para quem é.</b> Ex.: “O cliente comprou há três meses e não voltou.”</li>
+     <li><b>Em que formato.</b> Ex.: “Mensagem curta de WhatsApp, até três linhas, tom simpático.”</li>
+    </ol>
+    <p>Modelo pronto para copiar:</p>
+    <pre class="prompt">Você é [quem ela é].
+Quero que você [o que você quer].
+Isso é para [para quem é].
+Entregue em [formato: tamanho, tom, lista ou texto].<button type="button" class="copy">Copiar</button></pre>
+    <p class="note">Se a resposta vier ruim, não comece do zero: diga o que mudar, como “mais curto” ou “mais informal”.</p>
+    </div>
+   </article>
    <article class="card" id="a-diagnostico" data-dia="2026-12-08">
     <div class="meta"><span class="day">Ter 8/12</span><span class="kind k-carrossel">Carrossel</span><span class="new" hidden>Novo</span></div>
     <h3>Diagnóstico dos 5 sinais</h3>
@@ -224,6 +276,43 @@ Meu dia: [conte o que você faz de manhã, à tarde e à noite]<button type="but
     <p>Marque o que acontece no seu negócio hoje.</p>
     <div id="diag"></div>
     <div class="res" id="diagres" aria-live="polite"></div>
+    </div>
+   </article>
+   <article class="card" id="r-orcamento" data-dia="2026-12-08">
+    <div class="meta"><span class="day">Ter 8/12</span><span class="kind k-reels">Reels</span><span class="new" hidden>Novo</span></div>
+    <h3>Modelo de orçamento com IA</h3>
+    <p class="from">Material do Reels “Orçamento pronto em 30 segundos”</p>
+    <div class="cbody">
+    <p>Troque o que está entre colchetes pelos dados do seu negócio. Salve uma vez e use sempre.</p>
+    <pre class="prompt">Você monta orçamentos para a minha empresa. Siga sempre este padrão:
+
+- Cabeçalho com o nome da empresa e a data.
+- Itens em lista, cada um com quantidade, valor unitário e total.
+- Prazo de entrega ou de execução.
+- Forma de pagamento e validade do orçamento ([...] dias).
+- Uma frase final curta e educada, chamando para fechar.
+
+Minha tabela de preços: [cole aqui]
+Pedido do cliente: [cole a mensagem do cliente]
+
+Se faltar alguma informação, me pergunte antes de montar.<button type="button" class="copy">Copiar</button></pre>
+    <p class="note">Confira sempre os valores antes de mandar. A IA monta, quem aprova é você.</p>
+    </div>
+   </article>
+   <article class="card" id="r-tarefas" data-dia="2026-12-07">
+    <div class="meta"><span class="day">Seg 7/12</span><span class="kind k-reels">Reels</span><span class="new" hidden>Novo</span></div>
+    <h3>Lista do que automatizar primeiro</h3>
+    <p class="from">Material do Reels “3 coisas que você não devia mais fazer na mão”</p>
+    <div class="cbody">
+    <p>Comece pelo item que mais toma o seu tempo hoje.</p>
+    <ol class="steps">
+     <li><b>Confirmação de horário.</b> Lembrete automático um dia antes, com opção de confirmar ou remarcar. Agendas online e o próprio WhatsApp Business ajudam.</li>
+     <li><b>Pergunta de preço repetida.</b> Uma resposta rápida no WhatsApp (por exemplo /preco) ou uma página simples com preços e formas de pagamento.</li>
+     <li><b>Pedido do WhatsApp para a planilha.</b> Um formulário que o cliente preenche e que cai direto na planilha, sem copiar e colar.</li>
+     <li><b>Cobrança de quem esqueceu de pagar.</b> Lembrete automático no dia do vencimento, com o link ou a chave de pagamento.</li>
+     <li><b>Pedido de avaliação.</b> Mensagem automática depois do atendimento, pedindo uma avaliação no Google.</li>
+    </ol>
+    <p class="note">Anote quanto tempo cada tarefa toma por semana. A que mais toma é a primeira a automatizar.</p>
     </div>
    </article>
    <article class="card" id="a-modelos" data-dia="2026-12-07">
@@ -237,6 +326,26 @@ Meu dia: [conte o que você faz de manhã, à tarde e à noite]<button type="but
     <div class="msg"><i>Fora do horário</i>Oi! Agora estamos fora do horário, mas sua mensagem chegou. Amanhã a partir das (hora) a gente te responde. Enquanto isso, veja preços e horários aqui: (link).</div>
     <div class="msg"><i>Fim de semana</i>Oi! A gente descansa no fim de semana, mas segunda cedo sua mensagem é a primeira da fila. Se for urgente, escreva URGENTE que a gente dá um jeito.</div>
     <p class="note">Como colocar no WhatsApp está no material “Passo a passo do WhatsApp automático”.</p>
+    </div>
+   </article>
+   <article class="card" id="r-gerente" data-dia="2026-12-07">
+    <div class="meta"><span class="day">Seg 7/12</span><span class="kind k-reels">Reels</span><span class="new" hidden>Novo</span></div>
+    <h3>Texto do resumo do dia</h3>
+    <p class="from">Material do Reels “Dei o cargo de gerente para a IA por um dia”</p>
+    <div class="cbody">
+    <p>Cole no ChatGPT no fim do dia, junto com as mensagens, pedidos ou anotações do dia.</p>
+    <pre class="prompt">Você é o gerente do meu negócio por hoje. Vou colar abaixo as mensagens, pedidos e anotações do dia. Com base nisso, me entregue:
+
+1. O que é urgente e precisa de resposta amanhã cedo.
+2. A lista de quem pediu orçamento e ainda não fechou, com o que cada um pediu.
+3. Um resumo do dia em três linhas, sem enrolação.
+4. Uma sugestão do que eu devo fazer primeiro amanhã.
+
+Escreva em linguagem simples, como se fosse um bilhete para mim.
+
+Meu negócio: [...]
+O que aconteceu hoje: [cole aqui]<button type="button" class="copy">Copiar</button></pre>
+    <p class="note">Antes de colar, tire dados sensíveis de clientes, como CPF e número de cartão.</p>
     </div>
    </article>
    <article class="card" id="a-whatsapp" data-dia="2026-12-06">
