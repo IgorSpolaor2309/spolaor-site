@@ -348,13 +348,20 @@
       "id": "acessibilidade-site-pequena-empresa",
       "servico": "diagnostico-site",
       "pergunta": "Acessibilidade no site da pequena empresa: o que o art. 63 da Lei Brasileira de Inclusão pede e o que conferir primeiro (conferir na lei e na WCAG do W3C)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "acessibilidade-no-site-da-pequena-empresa"
     },
     {
       "id": "post-de-evento-perfil-google",
       "servico": "consultoria",
       "pergunta": "Posts de atualização e de evento no Perfil da Empresa no Google: quando usar, o que é recusado e como manter em dia (conferir na ajuda oficial 7342169)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "pl-981-acessibilidade-camara",
+      "servico": "sites",
+      "pergunta": "Acompanhar o PL 981/2022 (acessibilidade em sites e aplicativos) na Câmara e a regulamentação do art. 63 da LBI; se virar lei ou sair decreto, atualizar o artigo acessibilidade-no-site-da-pequena-empresa (conferir no site da Câmara/Planalto)",
       "situacao": "ideia",
       "slug": null
     }

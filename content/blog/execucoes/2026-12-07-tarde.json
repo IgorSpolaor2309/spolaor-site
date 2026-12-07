@@ -1,0 +1,123 @@
+{
+  "turno": "2026-12-07-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "acessibilidade-no-site-da-pequena-empresa",
+  "inicio": "2026-12-07T18:09:14-03:00",
+  "fim": "2026-12-07T18:14:05-03:00",
+  "motivo": "Não surgiu novidade que corrigisse ou complementasse o artigo da manhã (ofertas no Perfil da Empresa). Novidade relevante: em 02/12/2026 a CCT do Senado aprovou em decisão terminativa o PL 981/2022, que amplia a obrigação de acessibilidade em sites e aplicativos e prevê sanções. Usado o item da pauta 'acessibilidade-site-pequena-empresa' (serviço diagnóstico de site, diferente do artigo da manhã, consultoria), com fontes oficiais abertas: LBI (Câmara), Agência Senado, MPF (2025 e 2026) e WCAG 2.2 (W3C).",
+  "temas": [
+    {
+      "tema": "Acessibilidade no site: art. 63 da LBI, PL 981/2022 aprovado na CCT e o que conferir",
+      "notas": "utilidade 4, servico 5, busca 3, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fato recente (02/12/2026) com fonte oficial; nenhum artigo do blog trata do tema como um todo (o de telefone em texto só cita o art. 63)."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 5, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Arts. 2º, 4º e 5º já tratados em cliente-desistiu-da-compra-online, vender-pelo-whatsapp-ou-loja-virtual e novo-decreto-do-sac."
+    },
+    {
+      "tema": "Listas de transmissão do WhatsApp Business",
+      "notas": "utilidade 3, servico 3, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Busca de novo só trouxe blogs de fornecedores; página oficial do WhatsApp não localizada."
+    },
+    {
+      "tema": "Posts de evento/atualização no Perfil da Empresa",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Mesma área e mesma fonte (ajuda 7342169) do artigo da manhã."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business Google Perfil da Empresa Pix novidade dezembro 2026",
+    "Decreto 7.962/2013 informações obrigatórias loja virtual CNPJ endereço política de troca o que precisa ter no site",
+    "faq.whatsapp.com listas de transmissão WhatsApp Business como usar 256 contatos",
+    "Lei Brasileira de Inclusão art. 63 acessibilidade sítios da internet empresas sede representação comercial",
+    "regulamentação artigo 63 Lei Brasileira de Inclusão acessibilidade digital sites decreto portaria Secretaria de Governo Digital 2026 (extended)",
+    "Agência Senado aprova projeto acessibilidade aplicativos sites artigo 63 Estatuto da Pessoa com Deficiência dezembro 2026 (extended)"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Também lida a publicação original na Câmara; o site do Planalto não respondeu (empty reply)."
+    },
+    {
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/avanca-projeto-que-amplia-acessibilidade-em-sites-e-aplicativos",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-sp/noticias/mpf-exige-que-a-uniao-defina-regras-para-garantir-acessibilidade-em-sites-publicos-e-privados",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-sp/noticias/mpf-recomenda-regulamentacao-de-trecho-da-lei-brasileira-de-inclusao-sobre-acessibilidade-na-internet",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Critérios 1.1.1, 1.4.3, 1.4.4, 1.4.5, 2.1.1, 2.4.4, 2.4.7, 3.3.2."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+      "motivo": "Servidor não respondeu (curl 52); substituída pelo texto da Câmara."
+    },
+    {
+      "url": "https://www.conjur.com.br/2026-jul-08/uniao-deve-implementar-adaptacoes-de-acessibilidade-nos-sites-federais/",
+      "motivo": "Vista só na busca; não aberta e não usada (decisão judicial na ação do MPF não é citada no artigo)."
+    },
+    {
+      "url": "https://telesintese.com.br/senado-avanca-com-multa-de-ate-10-do-faturamento-por-falta-de-acessibilidade-digital/",
+      "motivo": "Vista só na busca; substituída pela Agência Senado."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Art. 63 da LBI obriga acessibilidade em sites de empresas com sede ou representação no País, conforme diretrizes internacionais; § 1º símbolo em destaque",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html",
+      "trecho": "Art. 63. É obrigatória a acessibilidade nos sítios da internet mantidos por empresas com sede ou representação comercial no País [...] § 1º Os sítios devem conter símbolo de acessibilidade em destaque."
+    },
+    {
+      "afirmacao": "Falta ato do Executivo que torne parâmetros obrigatórios; existe a ABNT NBR 17.225",
+      "fonte": "https://www.mpf.mp.br/o-mpf/unidades/pr-sp/noticias/mpf-recomenda-regulamentacao-de-trecho-da-lei-brasileira-de-inclusao-sobre-acessibilidade-na-internet",
+      "trecho": "O Brasil já possui diretrizes sobre o assunto, descritas na norma 17.225 da Associação Brasileira de Normas Técnicas (ABNT), porém ainda carece de um ato do Poder Executivo"
+    },
+    {
+      "afirmacao": "MPF ajuizou ação civil pública em junho de 2026 para regulamentar o art. 63",
+      "fonte": "https://www.mpf.mp.br/o-mpf/unidades/pr-sp/noticias/mpf-exige-que-a-uniao-defina-regras-para-garantir-acessibilidade-em-sites-publicos-e-privados",
+      "trecho": "O Ministério Público Federal (MPF) ajuizou uma ação civil pública para que o governo federal regulamente, em até 60 dias, o artigo 63 da Lei n.º 13.146/2015"
+    },
+    {
+      "afirmacao": "PL 981/2022 aprovado em decisão terminativa na CCT em 02/12/2026; sites e aplicativos; porte do provedor; sanções até 10% do faturamento; 180 dias; segue à Câmara salvo recurso",
+      "fonte": "https://www12.senado.leg.br/noticias/materias/2026/12/02/avanca-projeto-que-amplia-acessibilidade-em-sites-e-aplicativos",
+      "trecho": "multa de até 10% do faturamento do grupo econômico no Brasil no último exercício, suspensão temporária do funcionamento do site ou aplicativo e proibição de funcionamento no país."
+    },
+    {
+      "afirmacao": "WCAG 2.2: contraste 4,5:1 e 3:1; texto ampliável 200%; teclado; foco visível; rótulos; alternativa em texto; imagem de texto; propósito do link",
+      "fonte": "https://www.w3.org/TR/WCAG22/",
+      "trecho": "The visual presentation of text and images of text has a contrast ratio of at least 4.5:1 [...] text can be resized without assistive technology up to 200 percent without loss of content or functionality."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu todas as afirmações e os trechos contra o texto original: conferem. Apontou e foi corrigido: 'referência mais usada' sem fonte (trocado por 'uma referência'); símbolo no rodapé contradizia 'em destaque' (trocado por local visível); alcance dos serviços além de servicos.json (removido); frase sobre regulamentação não publicada reformulada com base no MPF; título/descrição agora dizem 'avançou no Senado' / 'aprovado em comissão'; ajustes menores (exceções do 1.4.5, 'em geral não exigem refazer')."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
