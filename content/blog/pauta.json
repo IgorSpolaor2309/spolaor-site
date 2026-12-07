@@ -208,8 +208,8 @@
       "id": "ofertas-terceiros-perfil-google",
       "servico": "consultoria",
       "pergunta": "Ofertas no Perfil da Empresa no Google: de onde vêm, como remover ofertas de terceiros sem contrato (conferir na ajuda oficial do Google)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "ofertas-no-perfil-da-empresa-no-google"
     },
     {
       "id": "arrependimento-processo-loja",
@@ -348,6 +348,13 @@
       "id": "acessibilidade-site-pequena-empresa",
       "servico": "diagnostico-site",
       "pergunta": "Acessibilidade no site da pequena empresa: o que o art. 63 da Lei Brasileira de Inclusão pede e o que conferir primeiro (conferir na lei e na WCAG do W3C)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "post-de-evento-perfil-google",
+      "servico": "consultoria",
+      "pergunta": "Posts de atualização e de evento no Perfil da Empresa no Google: quando usar, o que é recusado e como manter em dia (conferir na ajuda oficial 7342169)",
       "situacao": "ideia",
       "slug": null
     }

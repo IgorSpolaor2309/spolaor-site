@@ -1,0 +1,139 @@
+{
+  "turno": "2026-12-07-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "ofertas-no-perfil-da-empresa-no-google",
+  "inicio": "2026-12-07T08:06:35-03:00",
+  "fim": "2026-12-07T08:11:00-03:00",
+  "motivo": "Item da pauta 'ofertas-terceiros-perfil-google', adiado em turnos anteriores porque a página oficial do Google não tinha sido aberta. Nesta execução a página de ajuda 18888417 (pt-BR e en) abriu e foi lida, com as páginas de posts, de redes sociais e de entrega on-line. Serviço principal (consultoria) diferente do artigo anterior (diagnóstico de site). O artigo deixa explícito que o Google limita o recurso a regiões e idiomas específicos e que não há confirmação oficial para o Brasil.",
+  "temas": [
+    {
+      "tema": "Ofertas no Perfil da Empresa no Google: origem, post de oferta e remoção de oferta de terceiro",
+      "notas": "utilidade 3, servico 3, busca 3, original 4",
+      "decisao": "escolhido",
+      "motivo": "Página oficial nova (nov/2026) aberta e lida; nenhum artigo do blog trata de ofertas; inclui a parte que vale para qualquer empresa (post de oferta) e a ressalva regional."
+    },
+    {
+      "tema": "Orçamento aprovado pelo WhatsApp: validade e registro da aprovação",
+      "notas": "utilidade 4, servico 4, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "Art. 40 e art. 39, VI, do CDC já tratados no artigo orcamento-enviado-sem-resposta-como-organizar-o-retorno."
+    },
+    {
+      "tema": "Listas de transmissão do WhatsApp Business: limites e alternativas",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Busca só trouxe blogs de fornecedores; página oficial do WhatsApp não localizada."
+    },
+    {
+      "tema": "Loja virtual em plataforma pronta ou sob medida",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Sem fonte nova que sustente diferencial; fica na pauta."
+    }
+  ],
+  "pesquisas": [
+    "Perfil da Empresa Google WhatsApp Business novidade dezembro 2026 pequenas empresas",
+    "orçamento aprovado pelo WhatsApp validade CDC artigo 40 prazo 10 dias",
+    "Perfil da Empresa Google ofertas de terceiros remover \"ofertas\" ajuda support.google.com business",
+    "WhatsApp Business lista de transmissão limite contatos quem recebe faq.whatsapp.com",
+    "Google Business Profile offers third-party providers remove offers help page (extended)"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/18888417?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Versão em inglês (hl=en) também lida para conferir a tradução."
+    },
+    {
+      "url": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/business/answer/13580646?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/business/answer/10842217?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lida": true,
+      "como": "curl (--http1.1, após falha na 1ª tentativa) + extração de texto",
+      "observacao": "Arts. 30 e 35."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://bigdatauniversity.com.br/?p=143078",
+      "motivo": "Fonte secundária vista só na busca; substituída pela página oficial; não usada."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Ofertas vêm de parceiros terceirizados autorizados ou de promoções identificadas pelo Google (post de ofertas, redes sociais vinculadas)",
+      "fonte": "https://support.google.com/business/answer/18888417?hl=pt-BR",
+      "trecho": "As ofertas no Perfil da Empresa podem vir de duas fontes: Parceiros terceirizados autorizados [...] Promoções identificadas pelo Google"
+    },
+    {
+      "afirmacao": "O recurso só está disponível em regiões e idiomas específicos",
+      "fonte": "https://support.google.com/business/answer/18888417?hl=pt-BR",
+      "trecho": "Importante: esse recurso só está disponível em regiões e idiomas específicos, e nem todos os usuários podem aproveitar."
+    },
+    {
+      "afirmacao": "Provedor só envia oferta com contrato direto, assinado e válido",
+      "fonte": "https://support.google.com/business/answer/18888417?hl=pt-BR",
+      "trecho": "os provedores só podem enviar ofertas para empresas com que tenham um contrato direto, assinado e válido."
+    },
+    {
+      "afirmacao": "Pedido de remoção: Remover ofertas, Corrigir posts, link ao provedor, 5 dias úteis, formulário de violação",
+      "fonte": "https://support.google.com/business/answer/18888417?hl=pt-BR",
+      "trecho": "Quando uma empresa faz uma solicitação, os provedores precisam remover as ofertas de terceiros de um perfil em até 5 dias úteis."
+    },
+    {
+      "afirmacao": "Posts em destaque automáticos só em inglês, alimentos e bebidas com uma unidade, EUA/Reino Unido/Canadá/Austrália/Nova Zelândia",
+      "fonte": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "trecho": "No momento, esse recurso está disponível em inglês para empresas de alimentos e bebidas com uma única unidade nos EUA, no Reino Unido, no Canadá, na Austrália e na Nova Zelândia."
+    },
+    {
+      "afirmacao": "Post de oferta exige título, datas e horário e ganha botão Ver oferta",
+      "fonte": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "trecho": "É necessário ter um título, datas e horário. Isso inclui automaticamente um botão \"Ver oferta\" no post."
+    },
+    {
+      "afirmacao": "Posts com mais de 6 meses são arquivados salvo período definido; post com telefone pode ser rejeitado",
+      "fonte": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "trecho": "os posts com mais de 6 meses são arquivados, a menos que um período seja definido."
+    },
+    {
+      "afirmacao": "Promoções de redes vinculadas também podem aparecer, só em regiões e idiomas específicos",
+      "fonte": "https://support.google.com/business/answer/13580646?hl=pt-BR",
+      "trecho": "As postagens sobre eventos, promoções ou ofertas especiais do Perfil da Empresa ou dos seus perfis de mídias sociais vinculados também podem aparecer."
+    },
+    {
+      "afirmacao": "Oferta suficientemente precisa obriga o fornecedor (CDC art. 30) e opções do consumidor se recusada (art. 35)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Art. 35. Se o fornecedor de produtos ou serviços recusar cumprimento à oferta, apresentação ou publicidade, o consumidor poderá, alternativamente e à sua livre escolha"
+    },
+    {
+      "afirmacao": "Provedor de pedido de comida pode ser ocultado em Entrega de comida",
+      "fonte": "https://support.google.com/business/answer/10842217?hl=pt-BR",
+      "trecho": "Dica: para ocultar completamente um provedor do seu Perfil da Empresa, desative as opções Exibir para retirada e Exibir para entrega."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu os 5 trechos (literais) e as afirmações contra o texto das fontes; veredito 'aprovado com correções'. Corrigidos: exemplo da clínica contradizia a regra de datas obrigatórias do post de oferta (refeito com data longa e condições ausentes); afirmação sem fonte de que editar posts exige acesso de proprietário/administrador virou recomendação genérica; passo a passo de remoção restrito ao caso de provedor sem contrato, como na fonte; exemplos de oferta deslocados e atribuídos a restaurantes; ressalva 'também podem aparecer' restaurada; abertura esclarece que o pedido vai ao provedor via link do suporte; caminho de editar/excluir corrigido; art. 35 com 'monetariamente atualizada'."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
