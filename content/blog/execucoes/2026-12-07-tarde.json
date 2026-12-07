@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-07-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "acessibilidade-no-site-da-pequena-empresa",
   "inicio": "2026-12-07T18:09:14-03:00",
@@ -118,6 +118,10 @@
     "observacoes": "Subagente conferiu todas as afirmações e os trechos contra o texto original: conferem. Apontou e foi corrigido: 'referência mais usada' sem fonte (trocado por 'uma referência'); símbolo no rodapé contradizia 'em destaque' (trocado por local visível); alcance dos serviços além de servicos.json (removido); frase sobre regulamentação não publicada reformulada com base no MPF; título/descrição agora dizem 'avançou no Senado' / 'aprovado em comissão'; ajustes menores (exceções do 1.4.5, 'em geral não exigem refazer')."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-07T21:15:08.037Z",
+    "url": "https://blog.spolaortecnologia.com.br/acessibilidade-no-site-da-pequena-empresa",
+    "commit": "63c80e8102eee461a456c48fa0755707a034042e",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
