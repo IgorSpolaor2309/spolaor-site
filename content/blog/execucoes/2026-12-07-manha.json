@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-07-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "ofertas-no-perfil-da-empresa-no-google",
   "inicio": "2026-12-07T08:06:35-03:00",
@@ -134,6 +134,10 @@
     "observacoes": "Subagente conferiu os 5 trechos (literais) e as afirmações contra o texto das fontes; veredito 'aprovado com correções'. Corrigidos: exemplo da clínica contradizia a regra de datas obrigatórias do post de oferta (refeito com data longa e condições ausentes); afirmação sem fonte de que editar posts exige acesso de proprietário/administrador virou recomendação genérica; passo a passo de remoção restrito ao caso de provedor sem contrato, como na fonte; exemplos de oferta deslocados e atribuídos a restaurantes; ressalva 'também podem aparecer' restaurada; abertura esclarece que o pedido vai ao provedor via link do suporte; caminho de editar/excluir corrigido; art. 35 com 'monetariamente atualizada'."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-07T11:12:57.511Z",
+    "url": "https://blog.spolaortecnologia.com.br/ofertas-no-perfil-da-empresa-no-google",
+    "commit": "bbce0b32dbd0a3056a135d93309097659b8584cd",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
