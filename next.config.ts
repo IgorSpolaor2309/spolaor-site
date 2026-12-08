@@ -8,7 +8,13 @@ const nextConfig: NextConfig = {
   // Área privada (/leads): nunca indexada nem guardada em cache compartilhado.
   // Página de materiais do Instagram (link fixo das respostas do direct). O arquivo é trocado toda semana.
   async rewrites() {
-    return [{ source: "/materiais", destination: "/materiais/index.html" }];
+    return [
+      { source: "/materiais", destination: "/materiais/index.html" },
+      // Oferta de fim de ano (funil com vídeo): /vsl = landing page, /vsl/vendas e /vsl/site.
+      { source: "/vsl", destination: "/vsl/landing/index.html" },
+      { source: "/vsl/vendas", destination: "/vsl/vendas/index.html" },
+      { source: "/vsl/site", destination: "/vsl/site/index.html" },
+    ];
   },
   async headers() {
     return [

@@ -1,0 +1,181 @@
+/*
+ * Oferta de fim de ano - Spolaor Tecnologia
+ * Estrutura adaptada de product-sales-template (blinds123), licença MIT.
+ * Ver ../AVISOS-DE-TERCEIROS.md
+ *
+ * VOICE: oferta direta, sem enfeite; parece anúncio de loja, não "site de IA"
+ * IDEA: topo azul-marinho em bloco cheio com o vídeo, como um cartaz de promoção
+ * PICTURE: o vídeo, na primeira tela, sem precisar rolar
+ * COLOUR and TYPE: marinho #0b1d3f, laranja #fd8808 no botão, vermelho no preço riscado, verde no mensal; Inter
+ * LAYOUT: faixa com contagem, título curto, faixa de preço, vídeo, botão; o resto embaixo em fundo branco
+ */
+
+:root {
+    --marinho: #0b1d3f;
+    --marinho-2: #061226;
+    --azul: #007ce2;
+    --ciano: #00dbfb;
+    --laranja: #fd8808;
+    --vermelho: #ff4d4d;
+    --verde: #2ee06e;
+    --verde-escuro: #0f9d48;
+    --texto: #191919;
+    --texto-2: #4a5a78;
+    --borda: #dfe5ee;
+    --verde-wpp: #25d366;
+    --largura: 720px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--texto);
+    background: #fff;
+    line-height: 1.55;
+    padding-top: 40px; /* altura da faixa fixa */
+    overflow-x: clip;
+}
+
+.container { max-width: var(--largura); margin: 0 auto; padding: 0 16px; }
+
+/* Faixa fixa com contagem: uma linha só, fina */
+.faixa {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: 40px;
+    background: var(--laranja); color: #fff;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 0 10px; font-size: 13px; font-weight: 700; white-space: nowrap;
+}
+.faixa .contagem { display: flex; gap: 4px; font-variant-numeric: tabular-nums; }
+.faixa .contagem div { background: var(--marinho); border-radius: 4px; padding: 2px 6px; line-height: 1.3; }
+.faixa .contagem b { font-size: 14px; }
+.faixa .contagem small { font-size: 10px; font-weight: 600; margin-left: 1px; }
+.faixa.encerrada { background: var(--texto-2); }
+
+/* Topo em bloco cheio azul-marinho */
+.hero { background: var(--marinho); color: #fff; padding-bottom: 22px; text-align: center; }
+.topo { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 0 4px; }
+.topo img { width: 26px; height: 26px; background: #fff; border-radius: 4px; padding: 2px; }
+.topo span { font-weight: 700; font-size: 13px; opacity: .9; }
+.titulo {
+    font-size: clamp(22px, 5.5vw, 36px); font-weight: 800; line-height: 1.12;
+    margin: 4px auto 10px; max-width: 620px; text-wrap: balance;
+}
+.titulo em { font-style: normal; color: var(--ciano); }
+
+/* Letreiro fino rodando sem parar, em cima do vídeo */
+.letreiro {
+    position: relative; overflow: hidden; background: #000; color: #fff;
+    margin: 0 auto 10px; max-width: 480px; height: 32px; border-radius: 4px;
+}
+.letreiro .trilho {
+    position: absolute; top: 0; left: 0; height: 100%;
+    display: flex; align-items: center; flex-wrap: nowrap; width: max-content;
+    animation: rodar 18s linear infinite; will-change: transform;
+}
+.letreiro .item { flex: none; padding: 0 24px; font-size: 14px; font-weight: 700; white-space: nowrap; line-height: 32px; }
+.letreiro s { color: var(--vermelho); text-decoration-thickness: 2px; }
+.letreiro b { color: #fff; }
+.letreiro strong { color: var(--verde); font-weight: 800; }
+.letreiro strong small { font-size: 11px; font-weight: 700; }
+@keyframes rodar { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+    .letreiro .trilho { animation: none; position: static; justify-content: center; width: 100%; }
+    .letreiro .item:not(:first-child) { display: none; }
+}
+.condicoes { font-size: 12px; opacity: .85; margin: -4px auto 10px; max-width: 480px; }
+.condicoes a { color: var(--ciano); }
+
+/* Vídeo: cabe na primeira tela */
+.video {
+    position: relative; margin: 0 auto 12px;
+    aspect-ratio: 9 / 16; height: min(calc(100svh - 250px), 620px); max-width: 100%;
+    background: var(--marinho-2); border: 2px solid rgba(255,255,255,.18); border-radius: 8px; overflow: hidden;
+}
+.video video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.video .tocar {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 10px;
+    background: rgba(6, 18, 38, .45); color: #fff; border: 0; cursor: pointer;
+    font: inherit; font-weight: 700; font-size: 15px;
+}
+.video .tocar .icone {
+    width: 68px; height: 68px; border-radius: 50%; background: var(--laranja);
+    display: flex; align-items: center; justify-content: center; font-size: 26px;
+}
+.video .aviso-sem-video {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    padding: 24px; text-align: center; color: #fff; font-weight: 600; opacity: .8;
+}
+.video .barra { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: rgba(255,255,255,.2); }
+.video .barra i { display: block; height: 100%; width: 0; background: var(--laranja); }
+
+/* Botão e aceite */
+.cta { margin: 0 auto; max-width: 480px; }
+.cta[hidden], .espera[hidden] { display: none; }
+.botao {
+    display: block; width: 100%; text-decoration: none; text-align: center;
+    background: var(--laranja); color: #fff; border: 0; border-radius: 8px;
+    padding: 15px 14px; font: inherit; font-size: 18px; font-weight: 800; cursor: pointer;
+}
+.botao small { display: block; font-size: 12px; font-weight: 600; opacity: .95; }
+.botao.desligado { background: #6b7891; pointer-events: none; }
+.link-vista { display: inline-block; margin-top: 12px; color: #fff; font-size: 14px; font-weight: 600; text-decoration: underline; }
+.link-vista.desligado { opacity: .5; pointer-events: none; }
+.aceite { display: flex; gap: 8px; align-items: flex-start; text-align: left; font-size: 13px; margin: 0 0 10px; opacity: .95; }
+.aceite input { margin-top: 2px; width: 20px; height: 20px; flex-shrink: 0; accent-color: var(--laranja); }
+.aceite a { color: var(--ciano); }
+.espera { font-size: 13px; opacity: .85; }
+
+/* Seções brancas */
+section.bloco { padding: 26px 0; border-top: 1px solid var(--borda); }
+section.bloco.intro { border-top: 0; }
+section.bloco h2 { font-size: 22px; font-weight: 800; color: var(--marinho); margin-bottom: 12px; }
+.subtitulo { font-size: 17px; color: var(--texto-2); }
+.lista { list-style: none; }
+.lista li { padding: 6px 0 6px 26px; position: relative; }
+.lista li::before { content: '✓'; position: absolute; left: 0; top: 6px; color: var(--verde-escuro); font-weight: 800; }
+.passos { list-style: none; counter-reset: p; }
+.passos li { counter-increment: p; padding: 6px 0 6px 34px; position: relative; }
+.passos li::before {
+    content: counter(p); position: absolute; left: 0; top: 6px; width: 24px; height: 24px;
+    border-radius: 4px; background: var(--marinho); color: #fff; font-weight: 800; font-size: 13px;
+    display: flex; align-items: center; justify-content: center;
+}
+.projeto { color: var(--texto); }
+.projeto b { color: var(--azul); }
+.garantia { border-left: 4px solid var(--laranja); padding: 4px 0 4px 12px; }
+
+/* Perguntas (acordeão do modelo original) */
+.faq-item { border-bottom: 1px solid var(--borda); }
+.faq-question {
+    display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    padding: 14px 0; cursor: pointer; background: none; width: 100%;
+    border: 0; font: inherit; font-weight: 700; text-align: left; color: var(--texto); min-height: 44px;
+}
+.faq-toggle { color: var(--laranja); font-size: 22px; line-height: 1; }
+.faq-answer { display: none; padding: 0 0 14px; color: var(--texto-2); }
+.faq-item.active .faq-answer { display: block; }
+
+.regras { font-size: 14px; color: var(--texto-2); }
+.regras li { margin: 0 0 6px 18px; }
+
+footer { padding: 24px 16px 90px; text-align: center; font-size: 13px; color: var(--texto-2); border-top: 1px solid var(--borda); }
+
+.whatsapp {
+    position: fixed; right: 14px; bottom: 14px; z-index: 40;
+    background: var(--verde-wpp); color: #fff; text-decoration: none; font-weight: 700;
+    border-radius: 24px; padding: 11px 16px; box-shadow: 0 4px 12px rgba(0,0,0,.2); font-size: 14px;
+}
+
+.pendente { background: #fff3c4; outline: 1px dashed #c9a400; padding: 0 4px; border-radius: 4px; }
+
+@media (max-width: 400px) {
+    .faixa #faixa-texto { display: none; }
+    .faixa::before { content: 'Acaba em'; }
+}
+@media (max-width: 400px) {
+    .faixa.encerrada::before { content: none; }
+    .faixa.encerrada #faixa-texto { display: inline; }
+}
