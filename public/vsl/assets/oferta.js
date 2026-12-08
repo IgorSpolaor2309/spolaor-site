@@ -121,4 +121,12 @@
             item.querySelector('.faq-toggle').textContent = aberto ? '−' : '+';
         });
     });
+    /* ---------- Botão de contato flutuante: só depois do topo, para não cobrir o botão de comprar ---------- */
+    var flutuante = document.querySelector('.whatsapp');
+    var topo = document.querySelector('.hero');
+    if (flutuante && topo) {
+        var ver = function () { flutuante.classList.toggle('visivel', topo.getBoundingClientRect().bottom < 0); };
+        window.addEventListener('scroll', ver, { passive: true });
+        ver();
+    }
 })();

@@ -167,7 +167,9 @@ footer { padding: 24px 16px 90px; text-align: center; font-size: 13px; color: va
     position: fixed; right: 14px; bottom: 14px; z-index: 40;
     background: var(--verde-wpp); color: #fff; text-decoration: none; font-weight: 700;
     border-radius: 24px; padding: 11px 16px; box-shadow: 0 4px 12px rgba(0,0,0,.2); font-size: 14px;
+    opacity: 0; pointer-events: none; transition: opacity .2s;
 }
+.whatsapp.visivel { opacity: 1; pointer-events: auto; }
 
 .pendente { background: #fff3c4; outline: 1px dashed #c9a400; padding: 0 4px; border-radius: 4px; }
 
