@@ -278,8 +278,8 @@
       "id": "validade-e-aprovacao-do-orcamento",
       "servico": "sistemas",
       "pergunta": "Orçamento aprovado pelo WhatsApp vale? Como registrar a aprovação do cliente e as mudanças depois dela (conferir art. 40 e art. 39, VI, do CDC)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "orcamento-aprovado-pelo-whatsapp-vale"
     },
     {
       "id": "pagina-agendamento-google-agenda",
@@ -369,6 +369,13 @@
       "id": "politica-de-troca-produto-com-defeito",
       "servico": "lojas",
       "pergunta": "Produto chegou com defeito: prazos de reclamação (art. 26 do CDC), prazo de 30 dias para sanar o vício (art. 18) e como a loja organiza a troca (conferir no CDC)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "servico-extra-assistencia-tecnica",
+      "servico": "automacao",
+      "pergunta": "Ordem de serviço na assistência técnica: como registrar entrada do equipamento, diagnóstico, orçamento e retirada (conferir CDC arts. 39 VI e 40 e prazos aplicáveis)",
       "situacao": "ideia",
       "slug": null
     }

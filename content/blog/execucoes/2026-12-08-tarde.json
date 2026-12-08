@@ -1,0 +1,122 @@
+{
+  "turno": "2026-12-08-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "orcamento-aprovado-pelo-whatsapp-vale",
+  "inicio": "2026-12-08T18:09:07-03:00",
+  "fim": "2026-12-08T18:12:51-03:00",
+  "motivo": "Não surgiu novidade depois do turno da manhã que corrija ou complemente o artigo de pedido atrasado (a busca de novidades só trouxe material de 2023-2024). Para não repetir o serviço lojas, escolhido o item 'validade-e-aprovacao-do-orcamento' (sistemas), com ângulo novo em relação ao artigo de orçamento sem resposta: como registrar a aprovação por mensagem e tratar serviço extra (CDC art. 39 VI e 40; CC arts. 107, 212 e 225).",
+  "temas": [
+    {
+      "tema": "Orçamento aprovado pelo WhatsApp vale? Registro da aprovação e mudanças depois dela",
+      "notas": "utilidade 5, servico 4, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes legais oficiais abertas; o artigo de orçamento sem resposta trata só de validade e retorno, não de aprovação, prova e serviço extra."
+    },
+    {
+      "tema": "Posts de atualização e evento no Perfil da Empresa no Google",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Ajuda oficial 7342169 e política 7213077 abertas, mas o artigo de ofertas de 07/12 já usa os mesmos pontos (telefone no post, arquivamento em 6 meses, programação); pouco acréscimo e mesmo serviço (consultoria) de um dia antes."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação para serviço com hora marcada",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "O artigo sinal-por-pix-horario-marcado já cobre regra de cancelamento, arts. 46, 49 e 51 do CDC e arras do Código Civil; seria repetição."
+    },
+    {
+      "tema": "Atualização do artigo da manhã (pedido atrasado)",
+      "notas": "utilidade 3, servico 5, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade encontrada que corrija ou complemente o texto; mesmo serviço da manhã."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business Google Perfil da Empresa Pix novidade dezembro 2026 pequenas empresas",
+    "política de cancelamento remarcação serviço agendado cobrar taxa falta cliente CDC Procon"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lida": true,
+      "como": "WebFetch (curl devolveu resposta vazia)",
+      "observacao": "Arts. 39 VI e 40 conferidos sem nota de alteração (também pelo revisor)."
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-publicacaooriginal-1-pl.html",
+      "lida": true,
+      "como": "curl + extração de texto (python3)",
+      "observacao": "Texto integral usado para copiar os trechos literais; igual ao compilado nos artigos usados."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "lida": true,
+      "como": "WebFetch (curl devolveu resposta vazia)",
+      "observacao": "Arts. 107, 212 e 225 sem nota de alteração."
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html",
+      "lida": true,
+      "como": "curl + extração de texto (python3)",
+      "observacao": "Texto integral usado para copiar os trechos literais."
+    },
+    {
+      "url": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python3); conferida também a versão em inglês",
+      "observacao": "Tema descartado; não usada."
+    },
+    {
+      "url": "https://support.google.com/business/answer/7213077?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python3)",
+      "observacao": "Tema descartado; não usada."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "É prática abusiva executar serviço sem orçamento prévio e autorização expressa, ressalvadas práticas anteriores",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "VI - executar serviços sem a prévia elaboração de orçamento e autorização expressa do consumidor, ressalvadas as decorrentes de práticas anteriores entre as partes;"
+    },
+    {
+      "afirmacao": "O orçamento discrimina mão de obra, materiais e equipamentos, pagamento e datas",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "orçamento prévio discriminando o valor da mão-de-obra, dos materiais e equipamentos a serem empregados, as condições de pagamento, bem como as datas de início e término dos serviços."
+    },
+    {
+      "afirmacao": "Orçamento aprovado obriga e só muda por livre negociação",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "§ 2º Uma vez aprovado pelo consumidor, o orçamento obriga os contraentes e somente pode ser alterado mediante livre negociação das partes."
+    },
+    {
+      "afirmacao": "Consumidor não responde por acréscimos de serviços de terceiros não previstos",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "§ 3º O consumidor não responde por quaisquer ônus ou acréscimos decorrentes da contratação de serviços de terceiros não previstos no orçamento prévio."
+    },
+    {
+      "afirmacao": "Declaração de vontade não depende de forma especial salvo exigência legal",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "trecho": "Art. 107. A validade da declaração de vontade não dependerá de forma especial, senão quando a lei expressamente a exigir."
+    },
+    {
+      "afirmacao": "Meios de prova incluem documento e testemunha",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "trecho": "o fato jurídico pode ser provado mediante: I - confissão; II - documento; III - testemunha; IV - presunção; V - perícia."
+    },
+    {
+      "afirmacao": "Reproduções eletrônicas fazem prova plena se não impugnada a exatidão",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "trecho": "quaisquer outras reproduções mecânicas ou eletrônicas de fatos ou de coisas fazem prova plena destes, se a parte, contra quem forem exibidos, não lhes impugnar a exatidão."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu citações e trechos contra o texto original (Câmara) e reabriu os compilados do Planalto: tudo literal e sem alteração. Apontou e foi corrigido: (1) § 3º do art. 40 colocado como se cobrisse o serviço extra do próprio fornecedor; reescrito como 'situação vizinha' de serviço de terceiros; (2) definição de 'expressa' marcada como leitura nossa; (3) acrescentado 'equipamentos' na enumeração do art. 40; (4) ressalva de relação de consumo B2B tornada mais precisa. Sem preço, cliente ou promessa inventados; links internos e de serviço corretos."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
