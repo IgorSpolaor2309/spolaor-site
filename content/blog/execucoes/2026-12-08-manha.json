@@ -1,0 +1,120 @@
+{
+  "turno": "2026-12-08-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "pedido-atrasado-loja-virtual-prazo-de-entrega",
+  "inicio": "2026-12-08T08:06:38-03:00",
+  "fim": "2026-12-08T08:11:14-03:00",
+  "motivo": "Pesquisa de novidades (WhatsApp Business, Perfil da Empresa, Pix) só trouxe material de 2023-2024, sem mudança recente confirmada. O último artigo foi de diagnóstico de site/sites; escolhido o item 'frete-e-prazo-na-pagina-do-produto' (lojas) com ângulo ainda não coberto: prazo de entrega como parte da oferta e o que fazer quando o pedido atrasa (Decreto 7.962 art. 2º e 6º; CDC arts. 30, 35 e 39 XII; guia do Procon-JF).",
+  "temas": [
+    {
+      "tema": "Pedido atrasado na loja virtual: como informar prazo e frete e o que o cliente pode exigir",
+      "notas": "utilidade 5, servico 5, busca 4, original 3",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais abertas; nenhum artigo trata de atraso de entrega (o de arrependimento e o de vender pelo WhatsApp só citam o art. 2º de passagem)."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação para serviço com hora marcada",
+      "notas": "utilidade 4, servico 5, busca 4, original 3",
+      "decisao": "adiado",
+      "motivo": "Base legal menos direta; exige mais pesquisa de fontes."
+    },
+    {
+      "tema": "Listas de transmissão do WhatsApp Business",
+      "notas": "utilidade 3, servico 3, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Página oficial ainda não localizada (mesmo motivo do turno anterior)."
+    },
+    {
+      "tema": "Orçamento aprovado pelo WhatsApp vale?",
+      "notas": "utilidade 4, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Pontuação menor; fica para outro turno."
+    }
+  ],
+  "pesquisas": [
+    "novidades dezembro 2026 WhatsApp Business Google Perfil da Empresa Pix regras pequenas empresas",
+    "loja virtual obrigação informar frete prazo de entrega antes da compra Decreto 7.962 CDC"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html",
+      "lida": true,
+      "como": "curl + extração de texto (python3)",
+      "observacao": "Texto integral do decreto."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "lida": true,
+      "como": "WebFetch (curl devolveu resposta vazia)",
+      "observacao": "Conferido que não há notas de alteração ou revogação nos arts. 2º e 6º."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lida": true,
+      "como": "WebFetch (curl devolveu resposta vazia)",
+      "observacao": "Arts. 30, 31, 35 e 39 XII lidos em citações curtas."
+    },
+    {
+      "url": "https://www.pjf.mg.gov.br/administracao_indireta/procon/material_grafico/cartilhas/arquivos/guia-comercio-eletronico.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Guia do Procon de Juiz de Fora (posterior a 2022, cita o Decreto 11.034/2022)."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "O site deve informar em destaque as condições integrais da oferta, incluindo forma e prazo da entrega, e as despesas de entrega discriminadas no preço",
+      "fonte": "https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html",
+      "trecho": "IV - discriminação, no preço, de quaisquer despesas adicionais ou acessórias, tais como as de entrega ou seguros; V - condições integrais da oferta, incluídas modalidades de pagamento, disponibilidade, forma e prazo da execução do serviço ou da entrega ou disponibilização do produto"
+    },
+    {
+      "afirmacao": "Restrições à oferta devem ser informadas de forma clara e ostensiva",
+      "fonte": "https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html",
+      "trecho": "VI - informações claras e ostensivas a respeito de quaisquer restrições à fruição da oferta."
+    },
+    {
+      "afirmacao": "Sumário do contrato e ferramentas de correção de erros antes de finalizar",
+      "fonte": "https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html",
+      "trecho": "I - apresentar sumário do contrato antes da contratação ... II - fornecer ferramentas eficazes ao consumidor para identificação e correção imediata de erros"
+    },
+    {
+      "afirmacao": "Compras on-line devem cumprir as condições da oferta, observados prazos",
+      "fonte": "https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html",
+      "trecho": "Art. 6º As contratações no comércio eletrônico deverão observar o cumprimento das condições da oferta, com a entrega dos produtos e serviços contratados, observados prazos, quantidade, qualidade e adequação."
+    },
+    {
+      "afirmacao": "Informação suficientemente precisa obriga o fornecedor e integra o contrato",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação"
+    },
+    {
+      "afirmacao": "É prática abusiva deixar de estipular prazo",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "XII - deixar de estipular prazo para o cumprimento de sua obrigação ou deixar a fixação de seu termo"
+    },
+    {
+      "afirmacao": "Lei não fixa prazo máximo de entrega; fornecedor deve informar a previsão",
+      "fonte": "https://www.pjf.mg.gov.br/administracao_indireta/procon/material_grafico/cartilhas/arquivos/guia-comercio-eletronico.pdf",
+      "trecho": "Não há no Código de Defesa do Consumidor (CDC) um prazo máximo para a entrega do produto, mas o fornecedor é obrigado a informar a previsão de entrega."
+    },
+    {
+      "afirmacao": "Art. 35: cliente escolhe entre cumprimento, equivalente ou rescisão com restituição",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "o consumidor poderá, alternativamente e à sua livre escolha ... III - rescindir o contrato, com direito à restituição de quantia eventualmente antecipada,"
+    },
+    {
+      "afirmacao": "Procon-JF trata atraso como descumprimento de oferta e restituição inclui o frete",
+      "fonte": "https://www.pjf.mg.gov.br/administracao_indireta/procon/material_grafico/cartilhas/arquivos/guia-comercio-eletronico.pdf",
+      "trecho": "No caso de atraso no prazo será considerado descumprimento de oferta ... Desistir da compra e ser restituído integralmente do valor pago, acrescido de correção monetária, incluindo o frete."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as afirmações e os trechos contra os textos originais (reabriu CDC e decreto no Planalto). Apontou: (1) art. 35 apresentado como se falasse em atraso; corrigido atribuindo ao Procon-JF o enquadramento do atraso como descumprimento de oferta e usando o termo da lei ('recusar cumprimento'); (2) exemplo de regiões sem entrega marcado como leitura nossa; (3) 'precisa aparecer' ajustado para 'deve aparecer' com remissão ao decreto; (4) chamadas comerciais no limite: removida a chamada final de contato."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

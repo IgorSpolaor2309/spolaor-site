@@ -334,8 +334,8 @@
       "id": "frete-e-prazo-na-pagina-do-produto",
       "servico": "lojas",
       "pergunta": "Frete e prazo de entrega na loja virtual: o que mostrar antes do pagamento para o cliente não desistir no fim (conferir Decreto 7.962/2013 e CDC)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "pedido-atrasado-loja-virtual-prazo-de-entrega"
     },
     {
       "id": "listas-de-transmissao-whatsapp-alternativas",
@@ -362,6 +362,13 @@
       "id": "pl-981-acessibilidade-camara",
       "servico": "sites",
       "pergunta": "Acompanhar o PL 981/2022 (acessibilidade em sites e aplicativos) na Câmara e a regulamentação do art. 63 da LBI; se virar lei ou sair decreto, atualizar o artigo acessibilidade-no-site-da-pequena-empresa (conferir no site da Câmara/Planalto)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "politica-de-troca-produto-com-defeito",
+      "servico": "lojas",
+      "pergunta": "Produto chegou com defeito: prazos de reclamação (art. 26 do CDC), prazo de 30 dias para sanar o vício (art. 18) e como a loja organiza a troca (conferir no CDC)",
       "situacao": "ideia",
       "slug": null
     }
