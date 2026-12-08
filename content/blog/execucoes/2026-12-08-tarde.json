@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-08-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "orcamento-aprovado-pelo-whatsapp-vale",
   "inicio": "2026-12-08T18:09:07-03:00",
@@ -117,6 +117,10 @@
     "observacoes": "Subagente conferiu citações e trechos contra o texto original (Câmara) e reabriu os compilados do Planalto: tudo literal e sem alteração. Apontou e foi corrigido: (1) § 3º do art. 40 colocado como se cobrisse o serviço extra do próprio fornecedor; reescrito como 'situação vizinha' de serviço de terceiros; (2) definição de 'expressa' marcada como leitura nossa; (3) acrescentado 'equipamentos' na enumeração do art. 40; (4) ressalva de relação de consumo B2B tornada mais precisa. Sem preço, cliente ou promessa inventados; links internos e de serviço corretos."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-08T21:13:51.813Z",
+    "url": "https://blog.spolaortecnologia.com.br/orcamento-aprovado-pelo-whatsapp-vale",
+    "commit": "b5a849d96ce2204e98bcf6296a95c4a016a182e1",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
