@@ -120,12 +120,16 @@ body {
     padding: 15px 14px; font: inherit; font-size: 18px; font-weight: 800; cursor: pointer;
 }
 .botao small { display: block; font-size: 12px; font-weight: 600; opacity: .95; }
-.botao.desligado { background: #6b7891; pointer-events: none; }
 .link-vista { display: inline-block; margin-top: 12px; color: #fff; font-size: 14px; font-weight: 600; text-decoration: underline; }
-.link-vista.desligado { opacity: .5; pointer-events: none; }
 .aceite { display: flex; gap: 8px; align-items: flex-start; text-align: left; font-size: 13px; margin: 0 0 10px; opacity: .95; }
 .aceite input { margin-top: 2px; width: 20px; height: 20px; flex-shrink: 0; accent-color: var(--laranja); }
 .aceite a { color: var(--ciano); }
+.aceite { border: 2px solid transparent; border-radius: 6px; padding: 6px; margin-left: -8px; margin-right: -8px; }
+.aceite.alerta { border-color: var(--vermelho); background: rgba(255, 77, 77, .12); animation: tremer .45s; }
+.aceite.alerta input { outline: 2px solid var(--vermelho); outline-offset: 2px; }
+.aviso-aceite { color: var(--vermelho); font-weight: 800; font-size: 14px; text-align: left; margin: -6px 0 10px; }
+@keyframes tremer { 0%,100% { transform: translateX(0); } 20%,60% { transform: translateX(-7px); } 40%,80% { transform: translateX(7px); } }
+@media (prefers-reduced-motion: reduce) { .aceite.alerta { animation: none; } }
 .espera { font-size: 13px; opacity: .85; }
 
 /* Seções brancas */

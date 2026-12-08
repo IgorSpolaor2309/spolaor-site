@@ -87,29 +87,41 @@
         video.addEventListener('ended', mostrarCompra);
     }
 
-    /* ---------- Aceite das regras antes de pagar ---------- */
+    /* ---------- Aceite das regras antes de pagar ----------
+       O botão fica sempre clicável. Sem a caixinha marcada, o clique não segue:
+       a caixinha treme, ganha borda vermelha, a tela vai até ela e aparece o aviso. */
     var aceite = document.getElementById('aceite');
-    var compras = document.querySelectorAll('[data-link]');
-    function ligar() {
-        compras.forEach(function (el) {
-            var ok = aceite.checked;
-            el.classList.toggle('desligado', !ok);
-            el.setAttribute('aria-disabled', ok ? 'false' : 'true');
-        });
+    var rotulo = aceite.closest('.aceite');
+    var aviso = document.createElement('p');
+    aviso.className = 'aviso-aceite';
+    aviso.textContent = 'Marque aqui para continuar';
+    aviso.hidden = true;
+    aviso.setAttribute('role', 'alert');
+    rotulo.insertAdjacentElement('afterend', aviso);
+
+    function alertar() {
+        rotulo.classList.remove('alerta');
+        void rotulo.offsetWidth; // reinicia o tremor a cada clique
+        rotulo.classList.add('alerta');
+        aviso.hidden = false;
+        rotulo.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        try { aceite.focus({ preventScroll: true }); } catch (e) {}
     }
-    compras.forEach(function (el) {
-        var link = el.dataset.link || '';
-        if (link.indexOf('COLE_') === 0) {
-            el.href = '#';
-            el.title = 'Link de pagamento ainda não colado';
-        } else {
-            el.href = link;
-            el.target = '_blank';
-            el.rel = 'noopener';
-        }
+    aceite.addEventListener('change', function () {
+        if (aceite.checked) { rotulo.classList.remove('alerta'); aviso.hidden = true; }
     });
-    aceite.addEventListener('change', ligar);
-    ligar();
+
+    document.querySelectorAll('[data-link]').forEach(function (el) {
+        var link = el.dataset.link || '';
+        var semLink = link.indexOf('COLE_') === 0;
+        el.href = semLink ? '#' : link;
+        if (semLink) { el.title = 'Link de pagamento ainda não colado'; }
+        else { el.target = '_blank'; el.rel = 'noopener'; }
+        el.addEventListener('click', function (ev) {
+            if (!aceite.checked) { ev.preventDefault(); alertar(); return; }
+            if (semLink) ev.preventDefault();
+        });
+    });
 
     /* ---------- Perguntas frequentes (acordeão do modelo original) ---------- */
     document.querySelectorAll('.faq-item').forEach(function (item) {
