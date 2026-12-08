@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-08-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "pedido-atrasado-loja-virtual-prazo-de-entrega",
   "inicio": "2026-12-08T08:06:38-03:00",
@@ -115,6 +115,10 @@
     "observacoes": "Subagente conferiu as afirmações e os trechos contra os textos originais (reabriu CDC e decreto no Planalto). Apontou: (1) art. 35 apresentado como se falasse em atraso; corrigido atribuindo ao Procon-JF o enquadramento do atraso como descumprimento de oferta e usando o termo da lei ('recusar cumprimento'); (2) exemplo de regiões sem entrega marcado como leitura nossa; (3) 'precisa aparecer' ajustado para 'deve aparecer' com remissão ao decreto; (4) chamadas comerciais no limite: removida a chamada final de contato."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-08T11:12:14.510Z",
+    "url": "https://blog.spolaortecnologia.com.br/pedido-atrasado-loja-virtual-prazo-de-entrega",
+    "commit": "598975af6b6c3993796a43e5680f61f86c23acdd",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
