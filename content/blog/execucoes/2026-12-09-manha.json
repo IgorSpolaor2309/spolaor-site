@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-09-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "produto-com-defeito-loja-virtual-o-que-fazer",
   "inicio": "2026-12-09T08:06:31-03:00",
@@ -131,6 +131,10 @@
     "observacoes": "Subagente revisor conferiu artigos, citações e trechos contra o texto do Planalto: todos literais. Apontou 8 ajustes (2 médios): prazo de arrependimento conta do recebimento, não da compra; início dos 30 dias do art. 18 não definido na lei (agora dito como recomendação); 'obsta a decadência' em vez de 'suspende'; garantia contratual não só do fabricante; descrição do serviço de lojas alinhada a servicos.json; 'exige' no decreto; redação do §3º mais fiel; recomendações marcadas como tal. Todos corrigidos."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-09T11:11:39.473Z",
+    "url": "https://blog.spolaortecnologia.com.br/produto-com-defeito-loja-virtual-o-que-fazer",
+    "commit": "a585a4c6eb41b6c5af5986fdec8876abc809e6f7",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
