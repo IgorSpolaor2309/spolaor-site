@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-09-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "aba-atualizacoes-perfil-da-empresa-google",
   "inicio": "2026-12-09T18:09:17-03:00",
@@ -132,6 +132,10 @@
     "observacoes": "Subagente revisor conferiu as afirmações e as citações contra o texto extraído das fontes (pt-BR e en): todas confirmadas, sem problema de gravidade alta. Apontou 2 médios e 7 baixos, todos corrigidos: a fonte não diz que o post sai do ar na data de término (recomendação reescrita: editar ou excluir quando vencer); 'afetam com frequência' e 'deve contar com mais posts recusados' eram generalizações (removidas); ressalva regional do chat (fonte 15013580 acrescentada); descrição completa dos posts em destaque; dicas citadas com fidelidade; ausência de frequência dita como 'páginas consultadas não indicam'; recomendação de verificação marcada como recomendação; regra dos hotéis acrescentada; frase truncada corrigida."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-09T21:14:05.984Z",
+    "url": "https://blog.spolaortecnologia.com.br/aba-atualizacoes-perfil-da-empresa-google",
+    "commit": "4573ad1801718ac97ff53caa7be8ab0a642610b6",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
