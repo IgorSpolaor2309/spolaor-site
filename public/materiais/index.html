@@ -142,6 +142,10 @@ footer{font-size:14px;color:var(--soft)}
 @media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.phone{display:none}.mock{grid-template-columns:minmax(0,1fr)}.screen{max-width:320px}}
 @media(max-width:720px){.grid,.two,.four{grid-template-columns:minmax(0,1fr)}.cta .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.doors{grid-template-columns:minmax(0,1fr)}.door{display:flex;align-items:baseline;gap:12px;padding:14px}.door small{margin:0}.khead{grid-template-columns:minmax(0,1fr)}.week{display:none}table{font-size:13px}th,td{padding:6px 3px}}
+.calc{display:grid;gap:12px;margin:4px 0 8px}
+.calc label{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.calc input{width:6.5em;font:16px Inter,sans-serif;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink);text-align:right}
+.big{font:800 clamp(30px,5vw,44px)/1.1 Sora,sans-serif;color:var(--cyan);display:block;margin:4px 0}
 </style>
 </head>
 <body>
@@ -196,10 +200,59 @@ footer{font-size:14px;color:var(--soft)}
    <h2>Materiais da semana</h2>
    <p>Procure pelo nome que aparece na legenda do post. Os mais novos ficam em cima.</p>
    <label class="search"><span>Buscar material</span><input type="search" id="busca" placeholder="Ex.: planilha, WhatsApp, checklist" autocomplete="off"></label>
-   <nav class="idx" aria-label="Materiais"><a href="#p-roteiro" data-dia="2026-12-13">Roteiro do primeiro vídeo com IA</a><a href="#r-avaliacao" data-dia="2026-12-12">Modelos de resposta para avaliações</a><a href="#r-vendas" data-dia="2026-12-11">Texto para a IA analisar suas vendas</a><a href="#r-prompt" data-dia="2026-12-10">Guia dos 4 pontos do pedido</a><a href="#p-dia" data-dia="2026-12-09">Texto para a IA analisar seu dia</a><a href="#r-orcamento" data-dia="2026-12-09">Modelo de orçamento com IA</a><a href="#a-diagnostico" data-dia="2026-12-08">Diagnóstico dos 5 sinais</a><a href="#r-tarefas" data-dia="2026-12-08">Lista do que automatizar primeiro</a><a href="#a-modelos" data-dia="2026-12-07">Mensagens prontas para o WhatsApp</a><a href="#r-gerente" data-dia="2026-12-07">Texto do resumo do dia</a><a href="#a-whatsapp" data-dia="2026-12-06">Passo a passo do WhatsApp automático</a><a href="#a-planilha" data-dia="2026-12-06">Planilha das tarefas repetidas</a><a href="#p-simular" data-dia="2026-12-05">Teste de atendente no ChatGPT</a><a href="#p-perguntas" data-dia="2026-12-05">Perguntas e respostas da atendente</a><a href="#s-modelo" data-dia="2026-12-05">Modelo de página de vendas</a><a href="#a-equipe" data-dia="2026-12-04">O que passar para a IA</a><a href="#p-regras" data-dia="2026-12-04">Regras da atendente de IA</a><a href="#s-checklist" data-dia="2026-12-04">Checklist completo da empresa</a><a href="#a-funcionarios" data-dia="2026-12-03">Lista dos 4 funcionários de IA</a><a href="#s-pagina" data-dia="2026-12-03">Checklist da página que vende</a></nav>
+   <nav class="idx" aria-label="Materiais"><a href="#a-dezembro" data-dia="2026-12-15">Kit de dezembro</a><a href="#a-conta" data-dia="2026-12-14">Calculadora do cliente perdido</a><a href="#a-teste" data-dia="2026-12-13">Ficha do teste do cliente oculto</a><a href="#p-roteiro" data-dia="2026-12-13">Roteiro do primeiro vídeo com IA</a><a href="#a-desistiu" data-dia="2026-12-12">Lista: por que o cliente desiste</a><a href="#r-avaliacao" data-dia="2026-12-12">Modelos de resposta para avaliações</a><a href="#r-vendas" data-dia="2026-12-11">Texto para a IA analisar suas vendas</a><a href="#r-prompt" data-dia="2026-12-10">Guia dos 4 pontos do pedido</a><a href="#p-dia" data-dia="2026-12-09">Texto para a IA analisar seu dia</a><a href="#r-orcamento" data-dia="2026-12-09">Modelo de orçamento com IA</a><a href="#a-diagnostico" data-dia="2026-12-08">Diagnóstico dos 8 sinais</a><a href="#r-tarefas" data-dia="2026-12-08">Lista do que automatizar primeiro</a><a href="#a-modelos" data-dia="2026-12-07">Mensagens prontas para o WhatsApp</a><a href="#r-gerente" data-dia="2026-12-07">Texto do resumo do dia</a><a href="#a-whatsapp" data-dia="2026-12-06">Passo a passo do WhatsApp automático</a><a href="#a-planilha" data-dia="2026-12-06">Planilha das tarefas repetidas</a><a href="#p-simular" data-dia="2026-12-05">Teste de atendente no ChatGPT</a><a href="#p-perguntas" data-dia="2026-12-05">Perguntas e respostas da atendente</a><a href="#s-modelo" data-dia="2026-12-05">Modelo de página de vendas</a><a href="#a-equipe" data-dia="2026-12-04">O que passar para a IA</a><a href="#p-regras" data-dia="2026-12-04">Regras da atendente de IA</a><a href="#s-checklist" data-dia="2026-12-04">Checklist completo da empresa</a><a href="#a-funcionarios" data-dia="2026-12-03">Lista dos 4 funcionários de IA</a><a href="#s-pagina" data-dia="2026-12-03">Checklist da página que vende</a></nav>
   </div>
   <p class="empty" id="vazio" hidden>Nenhum material com esse nome. Tente outra palavra ou <a href="https://ig.me/m/spolaor.tecnologia">chame a gente no direct</a>.</p>
   <div class="list">
+   <article class="card" id="a-dezembro" data-dia="2026-12-15">
+    <div class="meta"><span class="day">Ter 15/12</span><span class="kind k-carrossel">Carrossel</span><span class="new" hidden>Novo</span></div>
+    <h3>Kit de dezembro: checklist + respostas prontas para as 5 perguntas do mês</h3>
+    <p class="from">Material do carrossel “Dezembro: o mês em que você mais vende e mais perde cliente”</p>
+    <div class="cbody">
+    <p><b>Checklist para fazer hoje</b></p>
+    <ol class="steps">
+     <li><b>Horário de fim de ano à vista.</b> Coloque no Google, na bio do Instagram e na mensagem de ausência do WhatsApp se você abre dia 24 e dia 31, e até que horas.</li>
+     <li><b>Data limite de encomenda.</b> Decida até que dia você aceita pedido para entregar antes do Natal e avise em todo lugar.</li>
+     <li><b>Encomendas num lugar só.</b> Uma planilha ou caderno único com nome, pedido, valor, data de entrega e se já pagou. Nada só no áudio.</li>
+     <li><b>Respostas prontas no celular.</b> Salve as 5 respostas abaixo como respostas rápidas no WhatsApp Business.</li>
+     <li><b>Uma pessoa no celular.</b> Nos dias de pico, combine quem atende o balcão e quem responde o WhatsApp.</li>
+    </ol>
+    <p><b>As 5 respostas prontas</b> (troque o que está entre colchetes)</p>
+    <pre class="prompt">Entregamos até dia 24 sim! Os pedidos para o Natal vão até [dia], e a entrega é até [horário] do dia 24. Quer que eu já separe o seu?<button type="button" class="copy">Copiar</button></pre>
+    <pre class="prompt">No fim de ano funcionamos assim: dia 24 das [horário] às [horário] e dia 31 das [horário] às [horário]. Nos dias 25 e 1º estaremos fechados.<button type="button" class="copy">Copiar</button></pre>
+    <pre class="prompt">Ainda temos sim! Hoje temos [produtos]. Quer que eu separe para você retirar até [horário]?<button type="button" class="copy">Copiar</button></pre>
+    <pre class="prompt">Parcelamos sim! No cartão em até [número]x [sem juros / com juros], e no Pix tem [desconto, se tiver]. Quer o link de pagamento?<button type="button" class="copy">Copiar</button></pre>
+    <pre class="prompt">Embrulhamos para presente sim, [sem custo / por R$ ...]. É só me avisar o nome de quem vai receber que eu coloco um cartãozinho.<button type="button" class="copy">Copiar</button></pre>
+    <p class="note">Para salvar no WhatsApp Business: Ferramentas comerciais, Respostas rápidas, e dê um atalho para cada uma, como /natal ou /horario.</p>
+    </div>
+   </article>
+   <article class="card" id="a-conta" data-dia="2026-12-14">
+    <div class="meta"><span class="day">Seg 14/12</span><span class="kind k-carrossel">Carrossel</span><span class="new" hidden>Novo</span></div>
+    <h3>Calculadora do cliente perdido</h3>
+    <p class="from">Material do carrossel “Quanto você perde por mês sem perceber?”</p>
+    <div class="cbody">
+    <p>Preencha com os seus números. A conta é feita aqui no seu celular e nada é enviado para ninguém.</p>
+    <div class="calc">
+     <label>Mensagens sem resposta por dia <input type="number" min="0" id="cp-msg" value="2" inputmode="decimal"></label>
+     <label>Quantas delas virariam venda <input type="number" min="0" id="cp-venda" value="1" inputmode="decimal"></label>
+     <label>Valor de cada venda (R$) <input type="number" min="0" id="cp-valor" value="80" inputmode="decimal"></label>
+     <label>Dias de trabalho no mês <input type="number" min="0" id="cp-dias" value="30" inputmode="decimal"></label>
+    </div>
+    <div class="res" id="cpres" aria-live="polite"></div>
+    <p class="note">É uma estimativa. Para ter o número real, conte por uma semana as mensagens que ficaram sem resposta ou foram respondidas no dia seguinte.</p>
+    </div>
+   </article>
+   <article class="card" id="a-teste" data-dia="2026-12-13">
+    <div class="meta"><span class="day">Dom 13/12</span><span class="kind k-carrossel">Carrossel</span><span class="new" hidden>Novo</span></div>
+    <h3>Ficha do teste do cliente oculto</h3>
+    <p class="from">Material do carrossel “Teste de 10 minutos: descubra se você está perdendo clientes”</p>
+    <div class="cbody">
+    <p>Faça os 4 passos como se fosse um cliente que não te conhece. Marque o que deu errado.</p>
+    <div id="cofic"></div>
+    <div class="res" id="cores" aria-live="polite"></div>
+    <p class="note">Repita o teste daqui a um mês para ver se melhorou.</p>
+    </div>
+   </article>
    <article class="card" id="p-roteiro" data-dia="2026-12-13">
     <div class="meta"><span class="day">Dom 13/12</span><span class="kind k-reels">Reels</span><span class="new" hidden>Novo</span></div>
     <h3>Roteiro do primeiro vídeo com IA</h3>
@@ -214,6 +267,26 @@ Escreva 3 ideias de vídeo de 20 a 30 segundos que façam a pessoa se identifica
 - uma legenda curta que termina com uma pergunta.
 
 Use linguagem simples, do dia a dia brasileiro. Tem que dar para gravar só com o celular.<button type="button" class="copy">Copiar</button></pre>
+    </div>
+   </article>
+   <article class="card" id="a-desistiu" data-dia="2026-12-12">
+    <div class="meta"><span class="day">Sáb 12/12</span><span class="kind k-carrossel">Carrossel</span><span class="new" hidden>Novo</span></div>
+    <h3>Lista: por que o cliente desiste (e como resolver)</h3>
+    <p class="from">Material do carrossel “O que o seu cliente pensa e nunca te fala”</p>
+    <div class="cbody">
+    <p>O cliente não reclama, ele só vai para outro lugar. Veja os motivos mais comuns e o que fazer em cada um.</p>
+    <ol class="steps">
+     <li><b>Demorou para responder.</b> Ative a mensagem de boas-vindas e a de ausência no WhatsApp Business, com o horário em que você volta a responder.</li>
+     <li><b>Não achou o preço.</b> Coloque preço, ou pelo menos um “a partir de”, no catálogo do WhatsApp e nos destaques do Instagram.</li>
+     <li><b>Teve que ligar para marcar.</b> Mande os horários livres por mensagem ou use uma agenda online com link.</li>
+     <li><b>Ficou difícil pagar.</b> Deixe a chave Pix e o link de pagamento salvos como resposta rápida.</li>
+     <li><b>Pediu orçamento e ninguém chamou de volta.</b> Anote quem pediu e mande uma mensagem 2 dias depois.</li>
+     <li><b>Não te achou no Google.</b> Crie ou atualize o perfil da empresa no Google, com endereço, horário e telefone certos.</li>
+    </ol>
+    <p><b>Mensagens prontas</b> (troque o que está entre colchetes)</p>
+    <pre class="prompt">Oi, [nome]! Obrigado pela mensagem. Agora estamos fora do horário, mas amanhã a partir das [horário] a gente te responde. Se quiser, já pode mandar o que precisa.<button type="button" class="copy">Copiar</button></pre>
+    <pre class="prompt">Para pagar é só usar a chave Pix [chave]. Quando fizer, me manda o comprovante por aqui que eu já confirmo.<button type="button" class="copy">Copiar</button></pre>
+    <pre class="prompt">Oi, [nome]! Passando para saber se ficou alguma dúvida sobre o orçamento de [serviço]. Se quiser, consigo [condição, se tiver] até [dia].<button type="button" class="copy">Copiar</button></pre>
     </div>
    </article>
    <article class="card" id="r-avaliacao" data-dia="2026-12-12">
@@ -307,8 +380,8 @@ Se faltar alguma informação, me pergunte antes de montar.<button type="button"
    </article>
    <article class="card" id="a-diagnostico" data-dia="2026-12-08">
     <div class="meta"><span class="day">Ter 8/12</span><span class="kind k-carrossel">Carrossel</span><span class="new" hidden>Novo</span></div>
-    <h3>Diagnóstico dos 5 sinais</h3>
-    <p class="from">Material do carrossel “5 sinais de que você está perdendo clientes”</p>
+    <h3>Diagnóstico dos 8 sinais</h3>
+    <p class="from">Material dos carrosséis “5 sinais de que sua empresa está perdendo clientes” e “Mais 3 sinais”</p>
     <div class="cbody">
     <p>Marque o que acontece no seu negócio hoje.</p>
     <div id="diag"></div>
@@ -559,23 +632,42 @@ document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()
 
 const QS=[
  ['Você demora mais de 1 hora para responder no WhatsApp.','Atendimento'],
- ['Responde a mesma pergunta várias vezes por dia.','Atendimento'],
  ['Seus clientes estão no caderno, em prints ou só na sua memória.','Organização'],
- ['Você não sabe dizer quais clientes não voltam há 2 meses.','Organização'],
- ['Confirma horário ou cobrança um por um, na mão.','Lembretes'],
- ['Todo mês tem cliente que falta ou esquece o horário.','Lembretes'],
- ['Quem procura sua empresa no Google não encontra um site.','Página'],
- ['Você não chama de volta quem pediu orçamento e sumiu.','Página']];
-const TIP={Atendimento:'Comece pelo Atendente: mensagens de boas-vindas e fora do horário, e depois as perguntas e respostas prontas.',Organização:'Comece pelo Organizador: todos os clientes numa planilha com a data da última compra.',Lembretes:'Comece pelo Lembrador: um aviso automático um dia antes do horário.',Página:'Comece pela página de vendas com botão de WhatsApp, e uma mensagem para quem pediu orçamento.'};
+ ['Quem procura sua empresa no Google não encontra um site.','Google'],
+ ['Você nunca chama de volta quem pediu orçamento e sumiu.','Retorno'],
+ ['Você confirma horário e cobra cliente tudo na mão.','Lembretes'],
+ ['O cliente pergunta o preço e você responde “chama no privado” ou “depende”.','Atendimento'],
+ ['Quem comprou uma vez nunca mais ouviu falar de você.','Retorno'],
+ ['Você não sabe de onde veio o seu último cliente.','Organização']];
+const TIP={Atendimento:'Comece pelo atendimento: mensagens de boas-vindas e fora do horário, e respostas prontas com preço.',Organização:'Comece pela organização: todos os clientes numa planilha com a data da última compra e de onde cada um veio.',Google:'Comece pelo Google: perfil da empresa com endereço, horário e telefone, e uma página simples com botão de WhatsApp.',Retorno:'Comece pelo retorno: uma mensagem 2 dias depois do orçamento e outra para quem não compra há 2 meses.',Lembretes:'Comece pelos lembretes: um aviso automático um dia antes do horário e no dia do vencimento.'};
+const CATS=Object.keys(TIP),TOT={};QS.forEach(q=>TOT[q[1]]=(TOT[q[1]]||0)+1);
 $('#diag').innerHTML=QS.map((q,i)=>`<label class="q"><input type="checkbox" id="d${i}"><span>${q[0]}</span></label>`).join('');
 const diag=()=>{
- const c={Atendimento:0,Organização:0,Lembretes:0,Página:0};let n=0;
+ const c={};CATS.forEach(k=>c[k]=0);let n=0;
  QS.forEach((q,i)=>{if($('#d'+i).checked){c[q[1]]++;n++;}});
- const top=Object.keys(c).sort((a,b)=>c[b]-c[a])[0];
- const bars=Object.keys(c).map(k=>`<div class="bar"><span style="background:none;height:auto;overflow:visible">${k}</span><span><i style="width:${c[k]*50}%"></i></span><span style="background:none;height:auto">${c[k]}/2</span></div>`).join('');
+ const top=CATS.slice().sort((a,b)=>c[b]/TOT[b]-c[a]/TOT[a])[0];
+ const bars=CATS.map(k=>`<div class="bar"><span style="background:none;height:auto;overflow:visible">${k}</span><span><i style="width:${Math.round(c[k]/TOT[k]*100)}%"></i></span><span style="background:none;height:auto">${c[k]}/${TOT[k]}</span></div>`).join('');
  $('#diagres').innerHTML=n?`<div>Você marcou <b>${n} de 8</b>. ${TIP[top]}</div><div class="bars">${bars}</div>`:'Marque os itens acima e aqui aparece por onde começar.';
 };
 $('#diag').addEventListener('change',diag);diag();
+
+const CO=[
+ ['Passo 1: mandei mensagem às 21h de outro número','Demorou mais de 1 hora ou só respondeu no outro dia.','Ative a mensagem de ausência com o horário em que você volta, e responda o primeiro que chegar de manhã.'],
+ ['Passo 2: procurei o nome da empresa no Google','Não apareceu, ou o endereço, o horário ou o telefone estavam errados.','Crie ou corrija o perfil da empresa no Google. Leva uns 15 minutos.'],
+ ['Passo 3: cliquei no link da bio do Instagram','Precisei de mais de 3 cliques para comprar ou marcar, ou o link não funcionou.','Faça o link da bio levar direto para o WhatsApp com uma mensagem pronta, ou para uma página com botão.'],
+ ['Passo 4: perguntei o preço do mais vendido','Veio um “depende” ou “chama no privado”, sem nenhum valor.','Dê sempre um valor ou um “a partir de”, e explique do que depende.']];
+$('#cofic').innerHTML=CO.map((q,i)=>`<label class="q"><input type="checkbox" id="co${i}"><span><b>${q[0]}</b><br>${q[1]}</span></label>`).join('');
+const cof=()=>{const er=CO.filter((q,i)=>$('#co'+i).checked);
+ $('#cores').innerHTML=er.length?`<div>Deu errado em <b>${er.length} de 4</b> passos. O que fazer:</div><ul>${er.map(q=>`<li>${q[2]}</li>`).join('')}</ul>`:'Marque os passos que deram errado e aqui aparece o que fazer em cada um.';};
+$('#cofic').addEventListener('change',cof);cof();
+
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+const cpc=()=>{const g=id=>Math.max(0,parseFloat(String($(id).value).replace(',','.'))||0);
+ const msg=g('#cp-msg'),ven=Math.min(g('#cp-venda'),msg),val=g('#cp-valor'),dias=g('#cp-dias');
+ const mes=ven*val*dias;
+ $('#cpres').innerHTML=`<div>${ven} venda(s) por dia x ${brl(val)} x ${dias} dias</div><span class="big">${brl(mes)}</span><div>por mês que não aparecem no extrato. Em um ano: <b>${brl(mes*12)}</b>.</div>`;};
+['#cp-msg','#cp-venda','#cp-valor','#cp-dias'].forEach(id=>$(id).addEventListener('input',cpc));cpc();
+
 
 const ITEMS=[
  ['Aparece no Google quando alguém procura','Crie o perfil da empresa no Google, com endereço, horário, fotos e telefone.'],
