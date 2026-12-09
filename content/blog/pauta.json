@@ -369,13 +369,20 @@
       "id": "politica-de-troca-produto-com-defeito",
       "servico": "lojas",
       "pergunta": "Produto chegou com defeito: prazos de reclamação (art. 26 do CDC), prazo de 30 dias para sanar o vício (art. 18) e como a loja organiza a troca (conferir no CDC)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "produto-com-defeito-loja-virtual-o-que-fazer"
     },
     {
       "id": "servico-extra-assistencia-tecnica",
       "servico": "automacao",
       "pergunta": "Ordem de serviço na assistência técnica: como registrar entrada do equipamento, diagnóstico, orçamento e retirada (conferir CDC arts. 39 VI e 40 e prazos aplicáveis)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "transmissoes-whatsapp-business-limite",
+      "servico": "atendimento",
+      "pergunta": "Transmissões no WhatsApp Business: limite mensal e cobrança por mensagem extra (só publicar com a página oficial da Central de Ajuda do WhatsApp aberta; em 09/12/2026 só havia blogs de terceiros com números divergentes)",
       "situacao": "ideia",
       "slug": null
     }

@@ -1,0 +1,136 @@
+{
+  "turno": "2026-12-09-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "produto-com-defeito-loja-virtual-o-que-fazer",
+  "inicio": "2026-12-09T08:06:31-03:00",
+  "fim": "2026-12-09T08:10:32-03:00",
+  "motivo": "Item da pauta 'politica-de-troca-produto-com-defeito' (lojas): dúvida duradoura de operação, com fonte oficial (CDC e Decreto 7.962 no Planalto) aberta e lida. Complementa sem repetir os artigos de arrependimento (art. 49) e de pedido atrasado. O artigo anterior foi de sistemas; lojas não repete o serviço principal do turno anterior.",
+  "temas": [
+    {
+      "tema": "Produto com defeito na loja virtual: prazos do art. 26, 30 dias do art. 18 e organização da troca",
+      "notas": "utilidade 5, servico 4, busca 5, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes legais oficiais abertas; ângulo (vício do produto) ainda não coberto no blog."
+    },
+    {
+      "tema": "Limite mensal e cobrança de transmissões no WhatsApp Business",
+      "notas": "utilidade 5, servico 4, busca 5, original 4",
+      "decisao": "descartado",
+      "motivo": "Números (limite mensal, mensagens gratuitas, preço) só apareceram em blogs de terceiros que divergem entre si; a página da Central de Ajuda do WhatsApp tentada retornou 'Page not found'. Sem fonte oficial, o artigo não se sustenta."
+    },
+    {
+      "tema": "Business AI / agente de IA do WhatsApp Business no Brasil",
+      "notas": "utilidade 4, servico 4, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto pelo artigo agente-de-ia-da-meta-no-whatsapp-business."
+    },
+    {
+      "tema": "Minha empresa precisa de site se já vende pelo Instagram?",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Sem fonte oficial nova que acrescente; fica para outro turno."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business Google Perfil da Empresa Instagram novidade dezembro 2026 pequenas empresas",
+    "produto com defeito prazo 30 dias troca loja virtual art 18 CDC dúvida lojista",
+    "WhatsApp Business listas de transmissão limite 256 contatos salvo número ajuda oficial faq.whatsapp.com",
+    "site.faq.whatsapp.com transmissão WhatsApp Business limite mensal mensagens transmissão 2026 (extended)",
+    "\"faq.whatsapp.com\" transmissões WhatsApp Business limite mensal mensagens de transmissão (extended)"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lida": true,
+      "como": "curl --http1.1 + extração de texto (curl padrão devolveu resposta vazia); conferido também por WebFetch",
+      "observacao": "Arts. 18, 23, 24, 26, 49, 50 e 51 lidos; sem nota de alteração nesses artigos."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "lida": true,
+      "como": "curl --http1.1 + extração de texto",
+      "observacao": "Art. 4º, V, VI e parágrafo único."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://faq.whatsapp.com/1074963279877108",
+      "motivo": "retornou 'Page not found'; tema de transmissões descartado"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Cliente tem 30 dias (não duráveis) ou 90 dias (duráveis) para reclamar de defeito aparente",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em: I - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis; II - noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
+    },
+    {
+      "afirmacao": "A contagem começa na entrega efetiva",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
+    },
+    {
+      "afirmacao": "Vício oculto: prazo começa quando o defeito ficar evidenciado",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
+    },
+    {
+      "afirmacao": "Reclamação comprovada obsta a decadência até resposta negativa inequívoca",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "a reclamação comprovadamente formulada pelo consumidor perante o fornecedor de produtos e serviços até a resposta negativa correspondente, que deve ser transmitida de forma inequívoca"
+    },
+    {
+      "afirmacao": "Fornecedores respondem solidariamente; 30 dias para sanar; depois troca, restituição corrigida ou abatimento à escolha do cliente",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha: I - a substituição do produto"
+    },
+    {
+      "afirmacao": "Prazo convencionado entre 7 e 180 dias",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Poderão as partes convencionar a redução ou ampliação do prazo previsto no parágrafo anterior, não podendo ser inferior a sete nem superior a cento e oitenta dias."
+    },
+    {
+      "afirmacao": "Uso imediato das alternativas em caso de extensão do vício ou produto essencial",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "O consumidor poderá fazer uso imediato das alternativas do § 1° deste artigo sempre que, em razão da extensão do vício, a substituição das partes viciadas puder comprometer a qualidade"
+    },
+    {
+      "afirmacao": "Garantia legal independe de termo; vedada exoneração",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "A garantia legal de adequação do produto ou serviço independe de termo expresso, vedada a exoneração contratual do fornecedor."
+    },
+    {
+      "afirmacao": "Ignorância do fornecedor não o exime",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "A ignorância do fornecedor sobre os vícios de qualidade por inadequação dos produtos e serviços não o exime de responsabilidade."
+    },
+    {
+      "afirmacao": "Garantia contratual é complementar à legal",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "A garantia contratual é complementar à legal e será conferida mediante termo escrito."
+    },
+    {
+      "afirmacao": "Nulas cláusulas que atenuem responsabilidade por vícios",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços"
+    },
+    {
+      "afirmacao": "Arrependimento: 7 dias a contar do recebimento",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço"
+    },
+    {
+      "afirmacao": "Loja deve manter atendimento eletrônico para reclamações, confirmar recebimento e responder em até 5 dias",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "trecho": "A manifestação do fornecedor às demandas previstas no inciso V do caput será encaminhada em até cinco dias ao consumidor."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente revisor conferiu artigos, citações e trechos contra o texto do Planalto: todos literais. Apontou 8 ajustes (2 médios): prazo de arrependimento conta do recebimento, não da compra; início dos 30 dias do art. 18 não definido na lei (agora dito como recomendação); 'obsta a decadência' em vez de 'suspende'; garantia contratual não só do fabricante; descrição do serviço de lojas alinhada a servicos.json; 'exige' no decreto; redação do §3º mais fiel; recomendações marcadas como tal. Todos corrigidos."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
