@@ -355,8 +355,8 @@
       "id": "post-de-evento-perfil-google",
       "servico": "consultoria",
       "pergunta": "Posts de atualização e de evento no Perfil da Empresa no Google: quando usar, o que é recusado e como manter em dia (conferir na ajuda oficial 7342169)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "aba-atualizacoes-perfil-da-empresa-google"
     },
     {
       "id": "pl-981-acessibilidade-camara",
@@ -383,6 +383,13 @@
       "id": "transmissoes-whatsapp-business-limite",
       "servico": "atendimento",
       "pergunta": "Transmissões no WhatsApp Business: limite mensal e cobrança por mensagem extra (só publicar com a página oficial da Central de Ajuda do WhatsApp aberta; em 09/12/2026 só havia blogs de terceiros com números divergentes)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "cobranca-de-falta-horario-marcado",
+      "servico": "agendamento",
+      "pergunta": "Cobrar pela falta em horário marcado: o que dizem o CDC, o Idec e, para consultas médicas, os pareceres do CFM (ler os pareceres e o despacho 1012/2026 no site do CFM antes de escrever; não repetir o artigo de sinal por Pix)",
       "situacao": "ideia",
       "slug": null
     }

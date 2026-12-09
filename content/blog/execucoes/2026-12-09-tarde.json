@@ -1,0 +1,137 @@
+{
+  "turno": "2026-12-09-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "aba-atualizacoes-perfil-da-empresa-google",
+  "inicio": "2026-12-09T18:09:17-03:00",
+  "fim": "2026-12-09T18:13:03-03:00",
+  "motivo": "Não surgiu novidade depois do turno da manhã que corrija ou complemente o artigo de produto com defeito (buscas de novidades e de Procon/defeito só trouxeram material antigo ou já coberto). Para não repetir lojas, escolhido o item da pauta 'post-de-evento-perfil-google' (consultoria), ampliado para a aba Atualizações como um todo: posts da empresa (tipos, status, motivos de recusa) e atualizações com foto dos clientes, que o blog ainda não tratava. Todas as regras vêm de páginas oficiais da Ajuda do Perfil da Empresa abertas nesta execução.",
+  "temas": [
+    {
+      "tema": "Aba Atualizações do Perfil da Empresa: posts da empresa e fotos de clientes",
+      "notas": "utilidade 5, servico 3, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais do Google abertas (pt-BR e en); ângulo não coberto (o artigo de ofertas trata só do post de oferta)."
+    },
+    {
+      "tema": "Atualizar o artigo da manhã (produto com defeito)",
+      "notas": "utilidade 3, servico 4, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade posterior que corrija ou complemente o artigo."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação para horário marcado",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Sobrepõe-se muito ao artigo sinal-por-pix-horario-marcado; o ângulo novo (cobrança de falta) depende de entendimentos divergentes (Idec, pareceres do CFM) que exigiriam leitura aprofundada das fontes."
+    },
+    {
+      "tema": "Ordem de serviço na assistência técnica",
+      "notas": "utilidade 4, servico 4, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Sobreposição com o artigo orcamento-aprovado-pelo-whatsapp-vale (art. 40 do CDC)."
+    }
+  ],
+  "pesquisas": [
+    "Google Perfil da Empresa WhatsApp Business Pix novidade dezembro 2026",
+    "Procon produto com defeito compra online troca dezembro 2026",
+    "política de cancelamento horário marcado salão clínica cobrar falta CDC"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (também a versão hl=en)",
+      "observacao": "Criar e gerenciar posts."
+    },
+    {
+      "url": "https://support.google.com/business/answer/7213077?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (também a versão hl=en)",
+      "observacao": "Política de conteúdo de posts."
+    },
+    {
+      "url": "https://support.google.com/business/answer/9867764?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (também a versão hl=en)",
+      "observacao": "Atualizações com foto dos clientes."
+    },
+    {
+      "url": "https://support.google.com/business/answer/15013580?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Opções de chat; usada para a ressalva regional."
+    },
+    {
+      "url": "https://support.google.com/business/answer/16394780?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Perfil da marca; lida, não usada no artigo."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Posts aparecem no celular nas guias Atualizações ou Visão geral e, no computador, na seção Do proprietário",
+      "fonte": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "trecho": "Nas guias \"Atualizações\" ou \"Visão geral\" do Perfil da Empresa em dispositivos móveis na Pesquisa e no Maps. Em computadores, na seção \"Do proprietário\""
+    },
+    {
+      "afirmacao": "Posts em destaque só estão disponíveis em inglês para alimentos e bebidas com uma unidade em EUA, Reino Unido, Canadá, Austrália e Nova Zelândia",
+      "fonte": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "trecho": "No momento, esse recurso está disponível em inglês para empresas de alimentos e bebidas com uma única unidade nos EUA, no Reino Unido, no Canadá, na Austrália e na Nova Zelândia."
+    },
+    {
+      "afirmacao": "Botão de ação do post de atualização precisa levar a site onde se conclui a ação",
+      "fonte": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "trecho": "O botão precisa direcionar os clientes para um site em que eles possam concluir a ação"
+    },
+    {
+      "afirmacao": "Evento sem horário aparece com 24 horas",
+      "fonte": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "trecho": "Se você não informar um horário de início ou término, o evento vai aparecer com a duração de 24 horas nas datas escolhidas."
+    },
+    {
+      "afirmacao": "Posts com mais de 6 meses são arquivados salvo período definido",
+      "fonte": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "trecho": "os posts com mais de 6 meses são arquivados, a menos que um período seja definido."
+    },
+    {
+      "afirmacao": "Status Ativo, Pendente (inclusive perfil não verificado) e Não aprovado",
+      "fonte": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "trecho": "Pendente: o post não aparece na Pesquisa nem no Maps. Ele está no estágio de upload, de processamento ou seu perfil não foi verificado."
+    },
+    {
+      "afirmacao": "Google pode remover posts com telefone, e-mail ou rede social não verificados; alternativa é o botão Ligar agora",
+      "fonte": "https://support.google.com/business/answer/7213077?hl=pt-BR",
+      "trecho": "podemos remover posts com dados de contato não verificados. Isso inclui números de telefone, endereços de e-mail e identificadores de redes sociais. Se preferir, inclua um botão Ligar agora no post."
+    },
+    {
+      "afirmacao": "Setores regulamentados podem usar posts sem conteúdo sobre os produtos",
+      "fonte": "https://support.google.com/business/answer/7342169?hl=pt-BR",
+      "trecho": "você poderá usar posts se oferecer produtos ou serviços de um setor regulamentado, mas não poderá incluir conteúdo sobre os produtos."
+    },
+    {
+      "afirmacao": "Hotéis não podem criar posts de oferta",
+      "fonte": "https://support.google.com/business/answer/7213077?hl=pt-BR",
+      "trecho": "Os hotéis não podem criar posts de \"oferta\"."
+    },
+    {
+      "afirmacao": "Clientes postam várias atualizações com foto (uma avaliação só) e não é possível impedir; ver, responder e denunciar só no app Maps",
+      "fonte": "https://support.google.com/business/answer/9867764?hl=pt-BR",
+      "trecho": "Os clientes podem escrever apenas uma avaliação para sua empresa, mas podem postar várias atualizações com foto. Dica: não é possível impedir que os clientes postem atualizações com fotos"
+    },
+    {
+      "afirmacao": "Opções de chat só em algumas regiões, para perfis reivindicados e verificados",
+      "fonte": "https://support.google.com/business/answer/15013580?hl=pt-BR",
+      "trecho": "por enquanto, as opções de chat estão disponíveis apenas em algumas regiões"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente revisor conferiu as afirmações e as citações contra o texto extraído das fontes (pt-BR e en): todas confirmadas, sem problema de gravidade alta. Apontou 2 médios e 7 baixos, todos corrigidos: a fonte não diz que o post sai do ar na data de término (recomendação reescrita: editar ou excluir quando vencer); 'afetam com frequência' e 'deve contar com mais posts recusados' eram generalizações (removidas); ressalva regional do chat (fonte 15013580 acrescentada); descrição completa dos posts em destaque; dicas citadas com fidelidade; ausência de frequência dita como 'páginas consultadas não indicam'; recomendação de verificação marcada como recomendação; regra dos hotéis acrescentada; frase truncada corrigida."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
