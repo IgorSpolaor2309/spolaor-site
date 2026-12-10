@@ -399,6 +399,20 @@
       "pergunta": "Baixa de boletos e vendas no cartão: como conferir quem pagou fora do Pix (arquivo de retorno do banco, relatórios da maquininha), conferindo em fonte oficial ou documentação do banco antes de escrever",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "dono-do-codigo-e-conteudo-do-site",
+      "servico": "sites",
+      "pergunta": "Quem é dono do site contratado: código feito sob encomenda (Lei 9.609, art. 4º), textos e fotos (Lei 9.610, arts. 49 e 50) e licenças de terceiros",
+      "situacao": "usado",
+      "slug": "quem-e-dono-do-site-codigo-textos-e-fotos"
+    },
+    {
+      "id": "agenda-pix-2027-forum-pix",
+      "servico": "automacao",
+      "pergunta": "Agenda do Pix para 2027 (Fórum Pix de 26/11/2026): o que muda para quem recebe por Pix Automático ou por cobrança; só escrever com a apresentação oficial do Banco Central aberta e quando houver data e regra publicadas",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }

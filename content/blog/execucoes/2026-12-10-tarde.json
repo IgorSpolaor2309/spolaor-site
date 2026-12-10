@@ -1,0 +1,114 @@
+{
+  "turno": "2026-12-10-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "quem-e-dono-do-site-codigo-textos-e-fotos",
+  "inicio": "2026-12-10T18:09:09-03:00",
+  "fim": "2026-12-10T18:12:39-03:00",
+  "motivo": "A manhã publicou sobre Pix (automação) e não surgiu novidade que corrija ou complemente aquele artigo, por isso não houve atualização. Escolhido um assunto duradouro de contratação, do serviço de sites/sistemas: quem fica com o código, os textos e as fotos de um site encomendado. O blog só tocava no tema numa linha do artigo sobre domínio. As fontes são as duas leis, abertas e lidas no site do Planalto.",
+  "temas": [
+    {
+      "tema": "Quem é dono do site contratado: código, textos, fotos e licenças",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Dúvida real de contratação, sustentada pelo texto das Leis 9.609 e 9.610 lido na íntegra nos artigos usados; serviço diferente do turno da manhã."
+    },
+    {
+      "tema": "Política de cancelamento e multa para serviço com hora marcada",
+      "notas": "utilidade 4, servico 4, busca 4, original 2",
+      "decisao": "descartado",
+      "motivo": "Muita sobreposição com sinal-por-pix-horario-marcado, que já trata a regra de cancelamento e o CDC."
+    },
+    {
+      "tema": "Agenda do Pix para 2027 (Fórum Pix de 26/11/2026)",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Mudanças só previstas para 2027, sem regra nem data publicadas; ficou como ideia na pauta."
+    },
+    {
+      "tema": "Atualizar como-saber-quem-pagou-o-pix",
+      "notas": "utilidade 2, servico 4, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade surgida depois da manhã corrige ou complementa o artigo."
+    }
+  ],
+  "pesquisas": [
+    "Pix novidade Banco Central dezembro 2026",
+    "WhatsApp Business Instagram Google Perfil da Empresa mudança dezembro 2026 pequenas empresas",
+    "política de cancelamento agendamento salão clínica CDC multa cliente desistiu horário"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9609.htm",
+      "lida": true,
+      "como": "curl --http1.1 + extração de texto (python3)",
+      "observacao": "Lidos os arts. 1º, 2º, 4º e 9º. A primeira tentativa com curl voltou vazia; a segunda abriu."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "lida": true,
+      "como": "curl --http1.1 + extração de texto (python3)",
+      "observacao": "Lidos os arts. 4º, 7º, 8º, 22, 24, 28, 29, 49, 50 e 79. A primeira tentativa com curl voltou vazia; a segunda abriu."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "O software é protegido pelo regime das obras literárias da lei de direitos autorais.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9609.htm",
+      "trecho": "Art. 2º O regime de proteção à propriedade intelectual de programa de computador é o conferido às obras literárias pela legislação de direitos autorais e conexos vigentes no País"
+    },
+    {
+      "afirmacao": "Salvo estipulação em contrário, os direitos sobre programa desenvolvido sob contrato pertencem ao contratante de serviços (art. 4º, citado na íntegra).",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9609.htm",
+      "trecho": "Art. 4º Salvo estipulação em contrário, pertencerão exclusivamente ao empregador, contratante de serviços ou órgão público, os direitos relativos ao programa de computador"
+    },
+    {
+      "afirmacao": "O programador mantém o direito de reivindicar a autoria e de se opor a alterações não autorizadas que prejudiquem sua honra ou reputação.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9609.htm",
+      "trecho": "ressalvado, a qualquer tempo, o direito do autor de reivindicar a paternidade do programa de computador e o direito do autor de opor-se a alterações não-autorizadas"
+    },
+    {
+      "afirmacao": "O uso de programa de computador no País é objeto de contrato de licença.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9609.htm",
+      "trecho": "Art. 9º O uso de programa de computador no País será objeto de contrato de licença."
+    },
+    {
+      "afirmacao": "Pertencem ao autor os direitos morais e patrimoniais sobre a obra que criou.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "trecho": "Art. 22. Pertencem ao autor os direitos morais e patrimoniais sobre a obra que criou."
+    },
+    {
+      "afirmacao": "Textos, fotografias, desenhos e ilustrações são obras protegidas.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "trecho": "VII - as obras fotográficas e as produzidas por qualquer processo análogo ao da fotografia; VIII - as obras de desenho, pintura, gravura"
+    },
+    {
+      "afirmacao": "A cessão dos direitos de autor se faz sempre por escrito e presume-se onerosa.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "trecho": "Art. 50. A cessão total ou parcial dos direitos de autor, que se fará sempre por escrito, presume-se onerosa."
+    },
+    {
+      "afirmacao": "A transmissão total e definitiva só se admite com contrato escrito; sem especificação da modalidade, o contrato se limita à indispensável à sua finalidade.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "trecho": "II - somente se admitirá transmissão total e definitiva dos direitos mediante estipulação contratual escrita"
+    },
+    {
+      "afirmacao": "Negócios sobre direitos autorais se interpretam restritivamente.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "trecho": "Art. 4º Interpretam-se restritivamente os negócios jurídicos sobre os direitos autorais."
+    },
+    {
+      "afirmacao": "A fotografia usada por terceiros indica o nome do autor.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "trecho": "§ 1º A fotografia, quando utilizada por terceiros, indicará de forma legível o nome do seu autor."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as afirmações e as citações literais contra o texto das leis: todas exatas, nada bloqueante. Corrigido: (1) 'só passam por escrito' trocado por 'a lei exige contrato escrito para cedê-los', já que o art. 49 admite outros meios; (2) incluída a terceira hipótese do art. 4º da Lei 9.609; (3) paráfrase do art. 2º, § 1º, completada e a frase sobre manutenção marcada como leitura nossa; (4) observação de que o logotipo também envolve registro de marca. Título de seção mudado de 'layout' para 'ilustrações' para não ir além do art. 7º."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
