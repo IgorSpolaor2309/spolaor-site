@@ -138,8 +138,8 @@
       "id": "conciliacao-recebimentos",
       "servico": "automacao",
       "pergunta": "Como conferir quem pagou quando os clientes pagam por Pix, boleto e cartão: organizar a baixa dos recebimentos",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "como-saber-quem-pagou-o-pix"
     },
     {
       "id": "janela-gratuita-anuncio-whatsapp",
@@ -390,6 +390,13 @@
       "id": "cobranca-de-falta-horario-marcado",
       "servico": "agendamento",
       "pergunta": "Cobrar pela falta em horário marcado: o que dizem o CDC, o Idec e, para consultas médicas, os pareceres do CFM (ler os pareceres e o despacho 1012/2026 no site do CFM antes de escrever; não repetir o artigo de sinal por Pix)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "boleto-cartao-baixa-recebimentos",
+      "servico": "automacao",
+      "pergunta": "Baixa de boletos e vendas no cartão: como conferir quem pagou fora do Pix (arquivo de retorno do banco, relatórios da maquininha), conferindo em fonte oficial ou documentação do banco antes de escrever",
       "situacao": "ideia",
       "slug": null
     }

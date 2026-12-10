@@ -1,0 +1,148 @@
+{
+  "turno": "2026-12-10-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "como-saber-quem-pagou-o-pix",
+  "inicio": "2026-12-10T08:06:36-03:00",
+  "fim": "2026-12-10T08:10:38-03:00",
+  "motivo": "Item da pauta 'conciliacao-recebimentos' (automação), com o recorte do Pix: como identificar quem pagou usando o identificador da transação (txid), com base no Manual de Padrões para Iniciação do Pix do Banco Central, aberto e lido. É uma dúvida de operação, e o blog só tocava no tema de passagem (no artigo sobre sinal por Pix). O turno anterior foi de consultoria, e não houve artigo de automação como serviço principal nos turnos recentes.",
+  "temas": [
+    {
+      "tema": "Como saber quem pagou o Pix: QR fixo, QR por venda e baixa automática (txid)",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fonte oficial do Banco Central lida na íntegra nos trechos usados; o ângulo ainda não foi tratado no blog."
+    },
+    {
+      "tema": "Atendimento com IA no WhatsApp: limites e passagem para uma pessoa",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "descartado",
+      "motivo": "Muita sobreposição com o artigo novo-decreto-do-sac-vale-para-minha-empresa, que já traz o checklist de passagem para atendimento humano; as fontes encontradas são páginas comerciais de fornecedores."
+    },
+    {
+      "tema": "Novidades de dezembro/2026 no WhatsApp Business ou no Perfil da Empresa",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "As buscas não trouxeram novidade datada das últimas semanas com fonte oficial; o que apareceu (Business AI, Gemini) já está coberto no blog."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962)",
+      "notas": "utilidade 4, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "O serviço de lojas foi tratado há dois turnos; ficou para outro dia."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business novidade dezembro 2026 pequenas empresas",
+    "Google Perfil da Empresa novidade dezembro 2026",
+    "atendimento com IA no WhatsApp quando transferir para humano empresa pequena",
+    "Banco Central Manual de Padrões para Iniciação do Pix txid QR Code dinâmico estático conciliação",
+    "bcb.gov.br Pix perguntas frequentes QR Code estático dinâmico empresa identificar pagamento",
+    "comprovante de Pix falso golpe lojista conferir extrato Febraban Banco Central orientação"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Versão 2.10.0 (o PDF tem link para a 2.11.0-rc1, não usada). Lidas as seções 2.4, 2.6.2, 2.6.4, 2.7, 2.7.4, 3.1, Anexo I itens 3, 4, 5.1-5.3 e casos de uso 6.1.1-6.2.4."
+    },
+    {
+      "url": "https://blog.nubank.com.br/comprovante-de-pix-falso-como-identificar-esse-golpe/",
+      "lida": true,
+      "como": "curl + extração de texto (python3)",
+      "observacao": "Post do blog do Nubank, publicado em 26/09/2022 e atualizado em 18/01/2025."
+    },
+    {
+      "url": "https://blog.itau.com.br/artigos/como-evitar-cair-no-golpe-do-pix-falso",
+      "lida": true,
+      "como": "curl + extração de texto (python3); no WebFetch voltou 403",
+      "observacao": "Lida, mas não citada no artigo: o texto do Nubank já sustenta a recomendação usada."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "O QR Code estático tem cinco configurações: a chave, obrigatória, e quatro opcionais (txid, texto livre, valor e fss).",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "São apenas cinco opções para configuração. A primeira configuração é obrigatória, o usuário que gera o QR Code estático precisa informar uma chave válida"
+    },
+    {
+      "afirmacao": "Com um QR fixo igual para todos (e sem valor definido), a conciliação é limitada e só pode ser feita de forma simplificada, sem tratar transações em paralelo.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "Como todas as transações terão o mesmo txid, a capacidade de conciliação posterior é limitada"
+    },
+    {
+      "afirmacao": "Um QR fixo por produto (preço fixo), com txid próprio, permite algum controle posterior das vendas por produto.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "Um eventual uso do txid como identificação do produto permite algum nível de controle posterior"
+    },
+    {
+      "afirmacao": "O QR estático gerado na venda, com txid único, é indicado para pequenos negócios que precisam conciliar.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "cenários diversos, em especial envolvendo negócios de pequeno porte, mas que exigem um processo de conciliação dos recebimentos"
+    },
+    {
+      "afirmacao": "O txid do QR estático é retransmitido intacto e permite correlacionar a transferência.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "deve ser retransmitido intacto pelo PSP do pagador ao gerar a ordem de pagamento"
+    },
+    {
+      "afirmacao": "Em QR estático, quem garante que o txid não se repita é o próprio recebedor.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "a consistência dos pagamentos realizados por meio de QR Codes estáticos fica totalmente a cargo do usuário recebedor"
+    },
+    {
+      "afirmacao": "Na cobrança da API Pix, o txid não se repete para o mesmo CPF/CNPJ, nem depois de a cobrança ser cancelada ou baixada.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "O txId deve ser sempre único, não podendo ser repetido, ainda que a cobrança original tenha sido cancelada ou baixada."
+    },
+    {
+      "afirmacao": "O QR dinâmico é gerado pela API Pix, exceto quando é gerado pelo app do banco.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "O QR Code dinâmico no Pix deve ser gerado pelo usuário recebedor por meio da API Pix, exceto no fluxo de geração de QR dinâmico via app mobile do PSP"
+    },
+    {
+      "afirmacao": "O txid serve para associar o Pix à cobrança correspondente.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "possibilitando associar a transação Pix à cobrança correlata"
+    },
+    {
+      "afirmacao": "O QR dinâmico é indicado para volumes médios e altos e para comércio on-line; também é usado em cobranças com vencimento, como mensalidades.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "Comerciantes com volumes de vendas médios ou altos. Comércios online."
+    },
+    {
+      "afirmacao": "O webhook avisa apenas os Pix associados a um txid.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "Somente Pix associados a um txid serão informados via a funcionalidade webhook."
+    },
+    {
+      "afirmacao": "QR dinâmico impresso para caixas que não têm tela para exibir QR Code.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "estabelecimentos comerciais cujos caixas são conectados ao sistema de automação comercial, mas não dispõem de dispositivo para exibição de QR Codes"
+    },
+    {
+      "afirmacao": "O banco que oferece integração automatizada com o Pix deve fazê-la pela API Pix.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "O PSP Recebedor que quiser disponibilizar a seus clientes uma solução de integração automatizada com o arranjo Pix deve fazê-lo por meio da API Pix"
+    },
+    {
+      "afirmacao": "Nos casos de uso, o recebedor confirma o crédito no app do banco ou consultando a API.",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+      "trecho": "confirmação da efetivação do crédito pelo usuário recebedor por meio do App provido pelo PSP Recebedor"
+    },
+    {
+      "afirmacao": "O Nubank recomenda não concluir a venda, em caso de suspeita, antes de conferir o extrato; o comprovante de Pix agendado não garante o pagamento.",
+      "fonte": "https://blog.nubank.com.br/comprovante-de-pix-falso-como-identificar-esse-golpe/",
+      "trecho": "não conclua a venda ou entregue o produto até certificar o seu saldo e extrato e identificar que o valor realmente foi depositado em sua conta."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Um subagente revisor conferiu as afirmações, as citações e os trechos contra o texto extraído das fontes: tudo literal e confirmado, nenhum problema de gravidade alta. Ele apontou 1 ponto médio e 5 baixos. Foram corrigidos: a recomendação do Nubank, que é condicional ('se suspeitar do comprovante'), e a frase sem fonte 'regra de sempre'; o QR por produto, agora descrito 'para produtos padronizados' e como 'algum controle posterior'; a citação do caso 6.1.1, agora restrita ao QR sem valor; a unicidade do txid, que vale 'para o mesmo CNPJ ou CPF'; a frase sobre tarifas, que não tinha fonte e foi removida. Mantidas as três chamadas para a Spolaor, porque estão reunidas num só parágrafo final."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
