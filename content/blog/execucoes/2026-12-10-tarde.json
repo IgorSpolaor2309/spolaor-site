@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-10-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "quem-e-dono-do-site-codigo-textos-e-fotos",
   "inicio": "2026-12-10T18:09:09-03:00",
@@ -109,6 +109,10 @@
     "observacoes": "Subagente conferiu as afirmações e as citações literais contra o texto das leis: todas exatas, nada bloqueante. Corrigido: (1) 'só passam por escrito' trocado por 'a lei exige contrato escrito para cedê-los', já que o art. 49 admite outros meios; (2) incluída a terceira hipótese do art. 4º da Lei 9.609; (3) paráfrase do art. 2º, § 1º, completada e a frase sobre manutenção marcada como leitura nossa; (4) observação de que o logotipo também envolve registro de marca. Título de seção mudado de 'layout' para 'ilustrações' para não ir além do art. 7º."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-10T21:13:41.508Z",
+    "url": "https://blog.spolaortecnologia.com.br/quem-e-dono-do-site-codigo-textos-e-fotos",
+    "commit": "6751dc94bd81bec7cb7dedeae75e186279b8e01a",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
