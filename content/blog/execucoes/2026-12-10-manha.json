@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-10-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "como-saber-quem-pagou-o-pix",
   "inicio": "2026-12-10T08:06:36-03:00",
@@ -143,6 +143,10 @@
     "observacoes": "Um subagente revisor conferiu as afirmações, as citações e os trechos contra o texto extraído das fontes: tudo literal e confirmado, nenhum problema de gravidade alta. Ele apontou 1 ponto médio e 5 baixos. Foram corrigidos: a recomendação do Nubank, que é condicional ('se suspeitar do comprovante'), e a frase sem fonte 'regra de sempre'; o QR por produto, agora descrito 'para produtos padronizados' e como 'algum controle posterior'; a citação do caso 6.1.1, agora restrita ao QR sem valor; a unicidade do txid, que vale 'para o mesmo CNPJ ou CPF'; a frase sobre tarifas, que não tinha fonte e foi removida. Mantidas as três chamadas para a Spolaor, porque estão reunidas num só parágrafo final."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-10T11:13:21.549Z",
+    "url": "https://blog.spolaortecnologia.com.br/como-saber-quem-pagou-o-pix",
+    "commit": "0a92006943ed8c12717ecc7f4a422f3f68c68749",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
