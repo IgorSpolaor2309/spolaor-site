@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-11-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "empresa-precisa-de-site-se-vende-pelo-instagram",
   "inicio": "2026-12-11T18:09:17-03:00",
@@ -120,6 +120,10 @@
     "observacoes": "Subagente conferiu as 5 afirmações e os trechos contra o texto extraído: todos conferem. Apontou 1 ponto médio (item sobre Google Ads na seção 'Onde o perfil não entra' sem fonte; movido para os sinais como recomendação) e 5 baixos (condição 'acumulando advertências', prazo de nova análise no resumo, Search Central como inferência, frase sobre o app, link do Registro.br): todos corrigidos."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-11T21:14:53.292Z",
+    "url": "https://blog.spolaortecnologia.com.br/empresa-precisa-de-site-se-vende-pelo-instagram",
+    "commit": "aa9a99a067c97ca1ab1e3f4028e301ce54e4a5fb",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
