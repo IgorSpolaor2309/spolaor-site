@@ -5,8 +5,8 @@
       "id": "site-ou-instagram",
       "servico": "sites",
       "pergunta": "Minha empresa precisa de site se já vende pelo Instagram?",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "empresa-precisa-de-site-se-vende-pelo-instagram"
     },
     {
       "id": "orcamento-de-site",
@@ -425,6 +425,13 @@
       "id": "mensagens-programadas-chegam-ao-business",
       "servico": "agendamento",
       "pergunta": "Acompanhar a ajuda oficial 26520821867570209: se as mensagens programadas chegarem ao WhatsApp Business, atualizar o artigo mensagem-programada-whatsapp-lembrete-de-horario",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "conta-instagram-desativada-empresa",
+      "servico": "consultoria",
+      "pergunta": "Conta do Instagram da empresa desativada ou invadida: o que fazer, onde pedir nova análise e como reduzir o risco (conferir na Central de Ajuda do Instagram e na Central de Transparência da Meta)",
       "situacao": "ideia",
       "slug": null
     }

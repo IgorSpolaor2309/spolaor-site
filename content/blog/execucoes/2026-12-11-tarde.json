@@ -1,0 +1,125 @@
+{
+  "turno": "2026-12-11-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "empresa-precisa-de-site-se-vende-pelo-instagram",
+  "inicio": "2026-12-11T18:09:17-03:00",
+  "fim": "2026-12-11T18:13:51-03:00",
+  "motivo": "Não surgiu novidade depois do turno da manhã que corrigisse ou complementasse o artigo das mensagens programadas (buscas não trouxeram anúncio oficial novo de WhatsApp, Google ou Pix em dezembro), então não houve atualização. Escolhida dúvida duradoura de contratação da pauta (site-ou-instagram), com fontes oficiais da Meta e do Google; serviço principal (sites) diferente do artigo da manhã (agendamento).",
+  "temas": [
+    {
+      "tema": "Minha empresa precisa de site se já vende pelo Instagram?",
+      "notas": "utilidade 5, servico 5, busca 5, original 4",
+      "decisao": "escolhido",
+      "motivo": "Pergunta frequente de contratação; ângulo com regras oficiais (desativação de contas da Meta, links do Perfil da Empresa no Google que não aceitam rede social, limite de links da bio)."
+    },
+    {
+      "tema": "Atualização do artigo da manhã (mensagens programadas no WhatsApp Business)",
+      "notas": "utilidade 3, servico 4, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade oficial encontrada depois da manhã; nada a corrigir."
+    },
+    {
+      "tema": "Política de cancelamento e cobrança de falta em horário marcado",
+      "notas": "utilidade 4, servico 4, busca 4, original 3",
+      "decisao": "descartado",
+      "motivo": "Mesmo serviço do artigo da manhã (agendamento) e a busca não trouxe fonte oficial específica sobre cobrança de falta."
+    },
+    {
+      "tema": "Novas regras do Pix em dezembro de 2026",
+      "notas": "utilidade 2, servico 3, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma norma de dezembro encontrada; as de 2026 já foram cobertas ou não afetam diretamente os clientes."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business novidade dezembro 2026",
+    "Perfil da Empresa Google novidade dezembro 2026 pequenas empresas",
+    "política de cancelamento horário marcado cobrança falta CDC Procon",
+    "Banco Central Pix resolução BCB dezembro 2026 nova regra",
+    "site ou Instagram pequena empresa precisa de site se já vende pelo Instagram",
+    "help.instagram.com adicionar links bio até 5 links",
+    "Termos de Uso do Instagram desativar conta remover conteúdo violar",
+    "help.instagram.com \"add links\" bio profile Instagram help center",
+    "support.google.com business adicionar site Perfil da Empresa links redes sociais"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://transparency.meta.com/pt-br/enforcement/taking-action/disabling-accounts/",
+      "lida": true,
+      "como": "Playwright (página renderizada)",
+      "observacao": "Atualizada em 17/07/2025."
+    },
+    {
+      "url": "https://help.instagram.com/362497417173378/?cms_platform=android-app&locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (página renderizada)",
+      "observacao": "Versão para computador (sem cms_platform) também aberta: informa que o recurso não está disponível em computadores."
+    },
+    {
+      "url": "https://support.google.com/business/answer/13769188?hl=pt-BR",
+      "lida": true,
+      "como": "Playwright (página renderizada)",
+      "observacao": ""
+    },
+    {
+      "url": "https://developers.google.com/search/docs/appearance/establish-business-details?hl=pt-br",
+      "lida": true,
+      "como": "Playwright (página renderizada)",
+      "observacao": ""
+    },
+    {
+      "url": "https://help.instagram.com/368191326593075?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (página renderizada)",
+      "observacao": ""
+    },
+    {
+      "url": "https://help.instagram.com/581066165581870?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (página renderizada)",
+      "observacao": "Termos de Uso; a versão exibida citava lei da Califórnia e arbitragem (provavelmente versão dos EUA pela localização da sessão). Não citada para evitar descrever termos que podem diferir no Brasil."
+    },
+    {
+      "url": "https://about.instagram.com/pt-br/blog/announcements/account-disable-policy-changes-on-instagram",
+      "lida": true,
+      "como": "Playwright (página renderizada)",
+      "observacao": "Anúncio de 2019; não citado por ser antigo (substituído pela página de transparência de 2025)."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Após 5 advertências, a conta pode ter restrição de 30 dias na criação de conteúdo ou ser removida; ao ser desativada, a pessoa vê aviso ao entrar e é informada se pode pedir nova análise",
+      "fonte": "https://transparency.meta.com/pt-br/enforcement/taking-action/disabling-accounts/",
+      "trecho": "Após 5 advertências, você poderá receber restrições adicionais de 30 dias na criação de conteúdo, ou poderemos remover sua conta, dependendo da gravidade e frequência das violações."
+    },
+    {
+      "afirmacao": "Até cinco sites no perfil do Instagram, visíveis a qualquer pessoa; não disponível no computador",
+      "fonte": "https://help.instagram.com/362497417173378/?cms_platform=android-app&locale=pt_BR",
+      "trecho": "Você pode adicionar até cinco sites ao seu perfil do Instagram. Observação: qualquer pessoa, dentro ou fora do Instagram, pode ver seus sites."
+    },
+    {
+      "afirmacao": "Links de empresa no Perfil da Empresa precisam levar a página dedicada e não podem ser rede social, mensagens, app store ou encurtador",
+      "fonte": "https://support.google.com/business/answer/13769188?hl=pt-BR",
+      "trecho": "Os links de empresas locais não podem ser: Sites de redes sociais Links de mensagens Links da app store Encurtadores de links"
+    },
+    {
+      "afirmacao": "Primeira etapa para estabelecer o site como presença oficial é verificar a propriedade no Search Console",
+      "fonte": "https://developers.google.com/search/docs/appearance/establish-business-details?hl=pt-br",
+      "trecho": "A primeira etapa para estabelecer seu site como uma presença oficial é verificar a propriedade no Search Console."
+    },
+    {
+      "afirmacao": "Conta invadida ou sem acesso: acessar www.instagram.com/hacked",
+      "fonte": "https://help.instagram.com/368191326593075?locale=pt_BR",
+      "trecho": "Se alguém obtiver acesso à sua conta ou você não conseguir entrar nela, acesse www.instagram.com/hacked para protegê-la."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as 5 afirmações e os trechos contra o texto extraído: todos conferem. Apontou 1 ponto médio (item sobre Google Ads na seção 'Onde o perfil não entra' sem fonte; movido para os sinais como recomendação) e 5 baixos (condição 'acumulando advertências', prazo de nova análise no resumo, Search Central como inferência, frase sobre o app, link do Registro.br): todos corrigidos."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
