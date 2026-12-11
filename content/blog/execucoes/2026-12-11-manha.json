@@ -1,0 +1,142 @@
+{
+  "turno": "2026-12-11-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "mensagem-programada-whatsapp-lembrete-de-horario",
+  "inicio": "2026-12-11T08:06:28-03:00",
+  "fim": "2026-12-11T08:11:24-03:00",
+  "motivo": "Recurso novo (mensagens programadas, anunciado em 25/11/2026) que donos de negócio com hora marcada tendem a ver como solução para lembretes; a ajuda oficial mostra que ele não está no WhatsApp Business, e o artigo explica o que o Business oferece e onde isso para. Serviço principal (agendamento) diferente dos dois turnos anteriores (automação/sistemas e sites/sistemas).",
+  "temas": [
+    {
+      "tema": "Mensagem programada no WhatsApp como lembrete de horário marcado",
+      "notas": "utilidade 4, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Novidade recente com fonte oficial aberta; ângulo próprio (indisponível no Business e limites do envio programado de marketing); liga ao agendamento online."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962, art. 2º)",
+      "notas": "utilidade 4, servico 4, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto em vender-pelo-whatsapp-ou-loja-virtual-quando-mudar e novo-decreto-do-sac-vale-para-minha-empresa."
+    },
+    {
+      "tema": "Atendimento com IA no WhatsApp: o que resolve e quando passar para uma pessoa",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Muita sobreposição com o artigo do decreto do SAC e o do agente de IA da Meta."
+    },
+    {
+      "tema": "Novidades de Pix/ANPD de dezembro de 2026",
+      "notas": "utilidade 2, servico 3, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Buscas não encontraram norma ou anúncio oficial novo do mês."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business novidade dezembro 2026 empresas Brasil",
+    "Google Perfil da Empresa novidade dezembro 2026",
+    "informações obrigatórias loja virtual Decreto 7.962 CNPJ endereço site comércio eletrônico",
+    "ANPD resolução dezembro 2026 agentes de tratamento pequeno porte",
+    "Banco Central Pix novidade dezembro 2026 empresas recebedores",
+    "WhatsApp Business app agendamento de horários recurso \"agendar\" clientes 2026",
+    "faq.whatsapp.com agendar mensagem programar envio WhatsApp Business",
+    "blog.whatsapp.com scheduled messages"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://blog.whatsapp.com/say-it-at-the-right-time-with-scheduled-messages?lang=pt_br",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Anúncio oficial datado de 25/11/2026."
+    },
+    {
+      "url": "https://faq.whatsapp.com/26520821867570209/?cms_platform=android&locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (página renderizada) e WebFetch",
+      "observacao": "Texto em inglês mesmo com locale pt_BR; diz que o recurso não está disponível no WhatsApp Business."
+    },
+    {
+      "url": "https://faq.whatsapp.com/652901706468344/?cms_platform=android&locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (página renderizada)",
+      "observacao": ""
+    },
+    {
+      "url": "https://faq.whatsapp.com/1711086883148106/?cms_platform=android&locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (página renderizada)",
+      "observacao": ""
+    },
+    {
+      "url": "https://paraibabusiness.com.br/whatsapp-amplia-agendamento-de-mensagens-no-brasil-com-prazo-maximo-de-duas-semanas/",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Matéria de 19/11/2026 sem fonte oficial; usada só para achar o tema, não citada."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://tecnoblog.net/noticias/e-oficial-whatsapp-agora-permite-agendar-mensagens/",
+      "motivo": "HTTP 403; não usada"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Mensagens programadas anunciadas em 25/11/2026, envio de 10 minutos a 14 dias, conversas individuais e em grupo",
+      "fonte": "https://blog.whatsapp.com/say-it-at-the-right-time-with-scheduled-messages?lang=pt_br",
+      "trecho": "Você pode escrever a mensagem quando pensar nela e programar o envio para daqui 10 minutos ou até 14 dias, tanto nas conversas individuais quanto nas conversas em grupo."
+    },
+    {
+      "afirmacao": "Enviada mesmo com telefone desligado; texto, fotos e vídeos; implantação global nas próximas semanas",
+      "fonte": "https://blog.whatsapp.com/say-it-at-the-right-time-with-scheduled-messages?lang=pt_br",
+      "trecho": "As mensagens programadas funcionam com texto, fotos e vídeos e serão implementadas globalmente nas próximas semanas."
+    },
+    {
+      "afirmacao": "Recurso não disponível no WhatsApp Business",
+      "fonte": "https://faq.whatsapp.com/26520821867570209/?cms_platform=android&locale=pt_BR",
+      "trecho": "This feature is currently not available for WhatsApp Business."
+    },
+    {
+      "afirmacao": "Em grupos, só quem estava no grupo recebe; limite de duas semanas",
+      "fonte": "https://faq.whatsapp.com/26520821867570209/?cms_platform=android&locale=pt_BR",
+      "trecho": "In groups, scheduled messages only go to members in the group at the time you drafted your message."
+    },
+    {
+      "afirmacao": "Mensagens de marketing podem ser lembretes de compromissos",
+      "fonte": "https://faq.whatsapp.com/652901706468344/?cms_platform=android&locale=pt_BR",
+      "trecho": "enviar lembretes de compromissos e mensagens de aniversário."
+    },
+    {
+      "afirmacao": "Envio programado exige aparelho conectado, com novas tentativas",
+      "fonte": "https://faq.whatsapp.com/652901706468344/?cms_platform=android&locale=pt_BR",
+      "trecho": "seu dispositivo deve estar conectado à internet no momento em que sua mensagem está programada para ser enviada."
+    },
+    {
+      "afirmacao": "Atraso de processamento pode chegar a três horas",
+      "fonte": "https://faq.whatsapp.com/652901706468344/?cms_platform=android&locale=pt_BR",
+      "trecho": "Geralmente, esses atrasos correspondem a alguns segundos, mas podem chegar a até três horas."
+    },
+    {
+      "afirmacao": "Mensagem de marketing deve ter ao menos uma foto",
+      "fonte": "https://faq.whatsapp.com/652901706468344/?cms_platform=android&locale=pt_BR",
+      "trecho": "Todas as mensagens de marketing devem conter pelo menos uma foto."
+    },
+    {
+      "afirmacao": "Transmissão comercial programada gera cobrança; Meta Verified dá mensagens gratuitas; lançada em alguns países",
+      "fonte": "https://faq.whatsapp.com/1711086883148106/?cms_platform=android&locale=pt_BR",
+      "trecho": "você pode enviar ou programar o envio da lista de transmissão comercial, o que acarretará cobranças."
+    },
+    {
+      "afirmacao": "Mensagens podem ser analisadas pela Meta e empresa precisa de consentimento e atender pedido de parar",
+      "fonte": "https://faq.whatsapp.com/1711086883148106/?cms_platform=android&locale=pt_BR",
+      "trecho": "A empresa também deve respeitar e cumprir todas as solicitações dos clientes para interromper ou desativar o recebimento de alguns ou todos os tipos de mensagens do WhatsApp enviadas pela empresa."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as afirmações contra o texto extraído das fontes. Apontou: citação do blog alterada (corrigida para o texto original), atribuição ao artigo de faltas além do que ele diz (reescrita: lembrete sozinho nem sempre reduziu faltas e a revisão apontou a ligação com confirmação), erro de redação 'programar uma conversa' (corrigido), citação inglesa truncada (completada), contradição 'não pede confirmação' (trocado por 'não registra'), generalização sobre a Central de Ajuda (limitada às páginas consultadas) e sugeriu incluir a exigência de foto nas mensagens de marketing (incluída). Sem erro de alta gravidade."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

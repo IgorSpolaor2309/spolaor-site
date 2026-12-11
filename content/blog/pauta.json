@@ -413,6 +413,20 @@
       "pergunta": "Agenda do Pix para 2027 (Fórum Pix de 26/11/2026): o que muda para quem recebe por Pix Automático ou por cobrança; só escrever com a apresentação oficial do Banco Central aberta e quando houver data e regra publicadas",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "mensagem-programada-whatsapp-lembrete",
+      "servico": "agendamento",
+      "pergunta": "Mensagens programadas do WhatsApp (25/11/2026) servem como lembrete de horário marcado? Disponibilidade no WhatsApp Business e limites",
+      "situacao": "usado",
+      "slug": "mensagem-programada-whatsapp-lembrete-de-horario"
+    },
+    {
+      "id": "mensagens-programadas-chegam-ao-business",
+      "servico": "agendamento",
+      "pergunta": "Acompanhar a ajuda oficial 26520821867570209: se as mensagens programadas chegarem ao WhatsApp Business, atualizar o artigo mensagem-programada-whatsapp-lembrete-de-horario",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }
