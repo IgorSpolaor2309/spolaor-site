@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-11-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "mensagem-programada-whatsapp-lembrete-de-horario",
   "inicio": "2026-12-11T08:06:28-03:00",
@@ -137,6 +137,10 @@
     "observacoes": "Subagente conferiu as afirmações contra o texto extraído das fontes. Apontou: citação do blog alterada (corrigida para o texto original), atribuição ao artigo de faltas além do que ele diz (reescrita: lembrete sozinho nem sempre reduziu faltas e a revisão apontou a ligação com confirmação), erro de redação 'programar uma conversa' (corrigido), citação inglesa truncada (completada), contradição 'não pede confirmação' (trocado por 'não registra'), generalização sobre a Central de Ajuda (limitada às páginas consultadas) e sugeriu incluir a exigência de foto nas mensagens de marketing (incluída). Sem erro de alta gravidade."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-11T11:12:04.481Z",
+    "url": "https://blog.spolaortecnologia.com.br/mensagem-programada-whatsapp-lembrete-de-horario",
+    "commit": "efab678d89c500fefbf900c9d0b6ffff86201d73",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
