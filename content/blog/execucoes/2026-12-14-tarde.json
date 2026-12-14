@@ -1,0 +1,142 @@
+{
+  "turno": "2026-12-14-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "ordem-de-servico-assistencia-tecnica-o-que-registrar",
+  "inicio": "2026-12-14T18:09:17-03:00",
+  "fim": "2026-12-14T18:13:36-03:00",
+  "motivo": "Turno da manhã (whatsapp-api-cobranca-em-reais-migracao) conferido: nenhuma novidade depois dele que o corrija ou complemente (a busca não trouxe caminho oficial de migração para BRL das contas em coexistência), por isso não houve atualização. Escolhida dúvida de operação da pauta (ordem de serviço na assistência técnica), sustentada no texto do CDC no Planalto e na orientação do Procon da Assembleia de MG; serviço principal (automação/sistemas) diferente do artigo da manhã (atendimento). Ângulo distinto do artigo de orçamento aprovado pelo WhatsApp: ciclo completo da ordem, peças (arts. 21 e 70), garantia do serviço (arts. 20, 24, 26, 50) e aparelho não retirado.",
+  "temas": [
+    {
+      "tema": "Ordem de serviço na assistência técnica: o que registrar da entrada à retirada",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Item da pauta com base legal aberta e lida (CDC, Procon ALMG); serviço diferente do artigo da manhã."
+    },
+    {
+      "tema": "Atualizar o artigo da manhã com o caminho de migração para BRL das contas em coexistência",
+      "notas": "utilidade 4, servico 4, busca 2, original 3",
+      "decisao": "descartado",
+      "motivo": "Nenhuma fonte oficial nova; a documentação da Meta segue dizendo só que essas contas não são elegíveis à API de migração."
+    },
+    {
+      "tema": "Perguntas e respostas no Perfil da Empresa substituídas por respostas de IA",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Busca só trouxe fontes de terceiros; nenhuma página oficial do Google sobre o fim do recurso foi encontrada."
+    },
+    {
+      "tema": "Política de cancelamento para serviço com hora marcada",
+      "notas": "utilidade 4, servico 4, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Sobreposição grande com sinal-por-pix-horario-marcado, que já trata da regra de cancelamento."
+    },
+    {
+      "tema": "Cliente cancelou o Pix Automático: como acompanhar",
+      "notas": "utilidade 3, servico 4, busca 2, original 2",
+      "decisao": "descartado",
+      "motivo": "O artigo pix-automatico-mensalidade-o-que-pedir-ao-banco já trata de cancelamento e acompanhamento."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business API coexistence BRL currency migration December 2026",
+    "novidade dezembro 2026 Pix Google Perfil da Empresa Instagram pequenas empresas regra nova (extended)",
+    "cancelamento consulta horário marcado política de cancelamento CDC multa cláusula abusiva Procon",
+    "support.google.com business profile \"Questions and answers\" Ask Maps discontinued",
+    "Procon orientação assistência técnica conserto orçamento ordem de serviço garantia 90 dias peças originais"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lida": true,
+      "como": "Playwright (texto da página renderizada); curl devolveu resposta vazia; WebFetch só resumiu",
+      "observacao": "Lidos arts. 18 §1º, 20, 21, 24, 26, 39 VI, 40, 50, 70 e 74."
+    },
+    {
+      "url": "https://www.almg.gov.br/servicos/procon/dicas/dica/Assistencia-tecnica/",
+      "lida": true,
+      "como": "Playwright (texto da página renderizada)",
+      "observacao": "Orientações do Procon Assembleia (ALMG) sobre assistência técnica."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Orçamento prévio com mão de obra, materiais, pagamento e datas; validade de 10 dias; aprovado só muda por negociação (art. 40)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "O fornecedor de serviço será obrigado a entregar ao consumidor orçamento prévio discriminando o valor da mão-de-obra, dos materiais e equipamentos a serem empregados, as condições de pagamento, bem como as datas de início e término dos serviços."
+    },
+    {
+      "afirmacao": "Proibido executar serviço sem orçamento e autorização expressa (art. 39, VI)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "VI - executar serviços sem a prévia elaboração de orçamento e autorização expressa do consumidor, ressalvadas as decorrentes de práticas anteriores entre as partes;"
+    },
+    {
+      "afirmacao": "Reparo com peças originais adequadas e novas ou com especificações do fabricante (art. 21)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "considerar-se-á implícita a obrigação do fornecedor de empregar componentes de reposição originais adequados e novos, ou que mantenham as especificações técnicas do fabricante"
+    },
+    {
+      "afirmacao": "Peça usada sem autorização é crime, detenção de 3 meses a 1 ano e multa (art. 70)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Art. 70. Empregar na reparação de produtos, peça ou componentes de reposição usados, sem autorização do consumidor: Pena Detenção de três meses a um ano e multa."
+    },
+    {
+      "afirmacao": "90/30 dias para reclamar, contados do término do serviço (art. 26)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "II - noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis. § 1° Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
+    },
+    {
+      "afirmacao": "Reexecução, restituição ou abatimento (art. 20)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "I - a reexecução dos serviços, sem custo adicional e quando cabível; II - a restituição imediata da quantia paga, monetariamente atualizada"
+    },
+    {
+      "afirmacao": "Garantia legal independe de termo e não pode ser afastada (art. 24)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "A garantia legal de adequação do produto ou serviço independe de termo expresso, vedada a exoneração contratual do fornecedor."
+    },
+    {
+      "afirmacao": "Garantia contratual complementar, por termo escrito (art. 50)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "A garantia contratual é complementar à legal e será conferida mediante termo escrito."
+    },
+    {
+      "afirmacao": "Prazo máximo de 30 dias para sanar vício do produto (art. 18 §1º)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "§ 1° Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha"
+    },
+    {
+      "afirmacao": "Procon orienta exigir OS com a data de entrada",
+      "fonte": "https://www.almg.gov.br/servicos/procon/dicas/dica/Assistencia-tecnica/",
+      "trecho": "Ao deixar o produto para conserto, exija uma ordem de serviço comprovando a data em que o produto foi deixado na assistência técnica."
+    },
+    {
+      "afirmacao": "Cobrança do orçamento só com aviso prévio; nada na garantia legal",
+      "fonte": "https://www.almg.gov.br/servicos/procon/dicas/dica/Assistencia-tecnica/",
+      "trecho": "A elaboração do orçamento só pode ser cobrada, se você for comunicado (a) previamente e de forma precisa. No entanto, se o produto estiver dentro do prazo de garantia legal (90 dias), não pode haver nenhuma cobrança."
+    },
+    {
+      "afirmacao": "Peça original e nova, salvo autorização para usada ou recondicionada",
+      "fonte": "https://www.almg.gov.br/servicos/procon/dicas/dica/Assistencia-tecnica/",
+      "trecho": "a substituição deverá ser feita por peça original e nova, salvo se você autorizar previamente a troca por peça usada ou recondicionada."
+    },
+    {
+      "afirmacao": "Testar na presença do técnico e exigir nota fiscal",
+      "fonte": "https://www.almg.gov.br/servicos/procon/dicas/dica/Assistencia-tecnica/",
+      "trecho": "Não se esqueça de testar o produto na presença do técnico."
+    },
+    {
+      "afirmacao": "Não se desfazer do produto sem autorização judicial; armazenagem só se prevista",
+      "fonte": "https://www.almg.gov.br/servicos/procon/dicas/dica/Assistencia-tecnica/",
+      "trecho": "o fornecedor não pode se desfazer do produto, seja por meio de venda ou doação, se não houver autorização judicial."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as afirmações contra o texto extraído do CDC e da página do Procon ALMG: todas conferem; links internos e posicionamento ok. Veredito 'aprovado com correções'. Corrigido: 'o cliente vai pedir' -> 'pode pedir'; art. 50 completado com os ônus a cargo do consumidor e frase sobre termo de garantia atenuada; acrescentada a regra de peça não original (especificações do fabricante) e de peça usada (autorização prévia); 'prazo máximo de 30 dias'."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

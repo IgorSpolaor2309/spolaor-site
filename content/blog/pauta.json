@@ -376,8 +376,8 @@
       "id": "servico-extra-assistencia-tecnica",
       "servico": "automacao",
       "pergunta": "Ordem de serviço na assistência técnica: como registrar entrada do equipamento, diagnóstico, orçamento e retirada (conferir CDC arts. 39 VI e 40 e prazos aplicáveis)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "ordem-de-servico-assistencia-tecnica-o-que-registrar"
     },
     {
       "id": "transmissoes-whatsapp-business-limite",
@@ -453,6 +453,13 @@
       "id": "perguntas-respostas-perfil-google",
       "servico": "consultoria",
       "pergunta": "Perguntas e respostas sumiram do Perfil da Empresa no Google: o que entrou no lugar e de onde vêm as respostas (só com a página oficial da Ajuda do Perfil da Empresa aberta)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "aparelho-nao-retirado-assistencia",
+      "servico": "automacao",
+      "pergunta": "Aparelho pronto e não retirado na assistência técnica: avisos, armazenagem e o que diz a lei do seu estado (conferir em lei estadual e em orientação oficial do Procon antes de escrever; não repetir o artigo de ordem de serviço)",
       "situacao": "ideia",
       "slug": null
     }
