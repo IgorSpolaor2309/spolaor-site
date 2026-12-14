@@ -1,0 +1,127 @@
+{
+  "turno": "2026-12-14-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "whatsapp-api-cobranca-em-reais-migracao",
+  "inicio": "2026-12-14T08:06:30-03:00",
+  "fim": "2026-12-14T08:14:03-03:00",
+  "motivo": "Mudança com prazo que afeta clientes de atendimento com IA e automação no WhatsApp: a Meta fatura a API em reais no Brasil e deixa de entregar mensagens de contas não-BRL de clientes qualificados a partir de 01/07/2027. Confirmado na página oficial de preços, na Central de Ajuda para Empresas e na documentação da API de migração de moeda. Assunto diferente do artigo de cobrança por mensagem (aquele trata do custo das mensagens; este, da moeda, da entidade que fatura e da migração das contas), por isso artigo novo e não atualização. Serviço principal (atendimento) diferente do artigo anterior (sites).",
+  "temas": [
+    {
+      "tema": "API do WhatsApp cobrada em reais: prazo de 30/06/2027",
+      "notas": "utilidade 4, servico 4, busca 3, original 4",
+      "decisao": "escolhido",
+      "motivo": "Prazo oficial com consequência concreta (mensagens não entregues); nenhum artigo do blog trata da moeda de cobrança; fontes oficiais abertas e lidas."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 5, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "O decreto já é tratado em cinco artigos publicados (arrependimento, defeito, atraso, SAC, WhatsApp ou loja)."
+    },
+    {
+      "tema": "Sistema pronto ou sob medida: perguntas antes de contratar",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Sobreposição com a seção de checklist de contratação do artigo planilha-de-clientes-ou-crm-quando-trocar; fica para outro turno com ângulo próprio."
+    },
+    {
+      "tema": "Fim das Perguntas e respostas no Perfil da Empresa no Google",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Só fontes de terceiros na busca; página oficial do Google não aberta; mudança de 2025; muitos artigos recentes sobre o Perfil da Empresa."
+    },
+    {
+      "tema": "Atualizar whatsapp-api-cobranca-mensagens-de-servico com as tabelas de 2027",
+      "notas": "utilidade 3, servico 4, busca 2, original 2",
+      "decisao": "descartado",
+      "motivo": "Tarifas em BRL para o Brasil não mudam em 01/01/2027; o fato novo relevante (migração para BRL) tem valor próprio e virou artigo novo."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business Google Perfil da Empresa Pix novidade dezembro 2026 pequenas empresas",
+    "loja virtual informações obrigatórias site decreto 7.962 CNPJ endereço o que precisa constar",
+    "sistema pronto ou sob medida contratar SaaS exportar dados contrato LGPD operador ANPD guia agentes de tratamento",
+    "Google Perfil da Empresa novo recurso novembro dezembro 2026 support.google.com business (extended)",
+    "Google Business Profile Questions and Answers discontinued AI answers support.google.com",
+    "WhatsApp Business Platform pricing update January 2027 developers.facebook.com changes (extended)",
+    "ANPD resolução dezembro 2026 nova regra empresas LGPD (extended)",
+    "WhatsApp API cobrança em reais BRL Facebook Brasil boleto migração conta 30 de junho de 2027"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
+      "lida": true,
+      "como": "WebFetch e Playwright (página renderizada, pt-BR e en-US)",
+      "observacao": "Seções Localização da cobrança para o Brasil, tabelas de 01/01/2027 e calendário de preços."
+    },
+    {
+      "url": "https://www.facebook.com/business/help/4344414845795884",
+      "lida": true,
+      "como": "Playwright (página renderizada, pt-BR)",
+      "observacao": "Artigo para empresas com endereço no Brasil e linha de crédito."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/change-billing-currency",
+      "lida": true,
+      "como": "Playwright (página renderizada, pt-BR traduzida por IA e en-US original)",
+      "observacao": "Atualizada em 26/11/2026; trecho citado da versão em inglês."
+    },
+    {
+      "url": "https://scontent.xx.fbcdn.net (planilhas oficiais de tarifas em BRL de 01/10/2026 e 01/01/2027, linkadas na página de preços)",
+      "lida": true,
+      "como": "curl + openpyxl",
+      "observacao": "Linhas do Brasil comparadas: valores iguais. Não listada como fonte do artigo (URL temporária); citada pela página de preços."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Clientes qualificados devem migrar para BRL até 30/06/2027; a partir de 01/07/2027 mensagens de contas não-BRL não são entregues",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
+      "trecho": "os clientes qualificados precisam migrar todas as contas de mensagens do portfólio empresarial para BRL até 30 de junho de 2027 para evitar interrupções, já que a partir de 1º de julho de 2027, a Meta não entregará mais mensagens de contas que não sejam de BRL"
+    },
+    {
+      "afirmacao": "Clientes qualificados são provedores de soluções e empresas integradas diretamente com país Vendido para = Brasil; contas BRL faturadas pelo Facebook Brasil",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
+      "trecho": "Only Solution Providers and directly-integrated businesses whose Sold-To country is Brazil in Billing Hub (eligible customers) can create new Messaging accounts in BRL"
+    },
+    {
+      "afirmacao": "Fatura paga por boleto; atraso com multa de 10% e juros de 1% ao mês (linha de crédito)",
+      "fonte": "https://www.facebook.com/business/help/4344414845795884",
+      "trecho": "Todas as faturas emitidas pelo Facebook Brasil devem ser pagas localmente usando o boleto bancário emitido com a fatura. Em caso de atraso no pagamento do boleto, será cobrada uma multa de 10% e juros de 1% ao mês."
+    },
+    {
+      "afirmacao": "Clientes existentes em USD seguem faturados pela Meta Platforms Inc.; novas contas só em BRL desde 01/07/2026",
+      "fonte": "https://www.facebook.com/business/help/4344414845795884",
+      "trecho": "os clientes existentes do WhatsApp no Brasil cujas contas não sejam em BRL (USD) continuarão a ser faturados pela Meta Platforms Inc. A partir de 1º de julho de 2026, esses clientes apenas poderão criar novas contas do WhatsApp Business em moeda BRL."
+    },
+    {
+      "afirmacao": "Na migração o número não muda; coexistência não é elegível pela API",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/change-billing-currency",
+      "trecho": "Your business phone numbers stay where they are. ... Coexistence and Authorized Agents Messaging accounts are not eligible for migration via this API."
+    },
+    {
+      "afirmacao": "Modelos migram com os Flows usados; formatos desatualizados podem não migrar; IDs mudam; histórico fica na conta antiga; cartão adicionado manualmente",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/change-billing-currency",
+      "trecho": "Templates with outdated formats may not migrate. Note that template IDs on the new Messaging account will differ from the original Messaging account."
+    },
+    {
+      "afirmacao": "Mudanças de 01/01/2027 descritas para USD, INR, IDR e Colômbia; tarifas BRL para o Brasil iguais (R$ 0,3217 marketing; R$ 0,035 utilidade/autenticação/serviço)",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
+      "trecho": "as tabelas de tarifas em USD, INR e IDR serão atualizadas conforme a seguir ... Colômbia: taxas de serviço, autenticação e utilidade mais altas; planilhas BRL: Brazil 0.3217 / 0.035 em 01/10/2026 e em 01/01/2027"
+    },
+    {
+      "afirmacao": "Meta só atualiza preços no 1º dia de cada trimestre, com aviso prévio",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
+      "trecho": "A Meta atualizará os preços apenas no 1º dia de cada trimestre, ou seja, até quatro vezes por ano: 1º de janeiro, 1º de abril, 1º de julho e/ou 1º de outubro."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu todas as afirmações contra o texto extraído das fontes: fatos, números, datas e trechos corretos. Veredito 'aprovado com correções'. Corrigido: (1) 'Quem precisa agir' passou a incluir a condição do país 'Vendido para' e a definição de integração direta como uso da API sem provedor; (2) boleto restrito a quem paga por linha de crédito; (3) chamada da Spolaor reduzida ao resumo oficial dos serviços (consultoria e atendimento com IA), sem 'acompanhamos' nem 'documentada'; (4) tarifas descritas como tarifa de lista, com desconto por volume; (5) ressalvas de modelos desatualizados e IDs novos; (6) frases que soavam como experiência reescritas como risco; afirmação sobre o app reformulada; 'Gerenciador do WhatsApp' trocado por Central de Cobrança; (7) ajustes de português."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

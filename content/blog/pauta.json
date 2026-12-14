@@ -434,6 +434,27 @@
       "pergunta": "Conta do Instagram da empresa desativada ou invadida: o que fazer, onde pedir nova análise e como reduzir o risco (conferir na Central de Ajuda do Instagram e na Central de Transparência da Meta)",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "whatsapp-api-cobranca-em-reais",
+      "servico": "atendimento",
+      "pergunta": "API do WhatsApp cobrada em reais: o que conferir até 30 de junho de 2027",
+      "situacao": "usado",
+      "slug": "whatsapp-api-cobranca-em-reais-migracao"
+    },
+    {
+      "id": "coexistencia-migracao-brl",
+      "servico": "atendimento",
+      "pergunta": "Acompanhar na documentação da Meta qual será o caminho de migração para BRL das contas em coexistência (a API de migração não as aceita); se publicado, atualizar o artigo whatsapp-api-cobranca-em-reais-migracao",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "perguntas-respostas-perfil-google",
+      "servico": "consultoria",
+      "pergunta": "Perguntas e respostas sumiram do Perfil da Empresa no Google: o que entrou no lugar e de onde vêm as respostas (só com a página oficial da Ajuda do Perfil da Empresa aberta)",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }
