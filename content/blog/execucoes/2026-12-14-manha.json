@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-14-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "whatsapp-api-cobranca-em-reais-migracao",
   "inicio": "2026-12-14T08:06:30-03:00",
@@ -122,6 +122,10 @@
     "observacoes": "Subagente conferiu todas as afirmações contra o texto extraído das fontes: fatos, números, datas e trechos corretos. Veredito 'aprovado com correções'. Corrigido: (1) 'Quem precisa agir' passou a incluir a condição do país 'Vendido para' e a definição de integração direta como uso da API sem provedor; (2) boleto restrito a quem paga por linha de crédito; (3) chamada da Spolaor reduzida ao resumo oficial dos serviços (consultoria e atendimento com IA), sem 'acompanhamos' nem 'documentada'; (4) tarifas descritas como tarifa de lista, com desconto por volume; (5) ressalvas de modelos desatualizados e IDs novos; (6) frases que soavam como experiência reescritas como risco; afirmação sobre o app reformulada; 'Gerenciador do WhatsApp' trocado por Central de Cobrança; (7) ajustes de português."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-14T11:15:04.938Z",
+    "url": "https://blog.spolaortecnologia.com.br/whatsapp-api-cobranca-em-reais-migracao",
+    "commit": "303a607de720a63dbdd1acd7b1d0e6afcf60263b",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
