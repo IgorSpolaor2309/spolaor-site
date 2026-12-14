@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-14-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "ordem-de-servico-assistencia-tecnica-o-que-registrar",
   "inicio": "2026-12-14T18:09:17-03:00",
@@ -137,6 +137,10 @@
     "observacoes": "Subagente conferiu as afirmações contra o texto extraído do CDC e da página do Procon ALMG: todas conferem; links internos e posicionamento ok. Veredito 'aprovado com correções'. Corrigido: 'o cliente vai pedir' -> 'pode pedir'; art. 50 completado com os ônus a cargo do consumidor e frase sobre termo de garantia atenuada; acrescentada a regra de peça não original (especificações do fabricante) e de peça usada (autorização prévia); 'prazo máximo de 30 dias'."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-14T21:14:35.702Z",
+    "url": "https://blog.spolaortecnologia.com.br/ordem-de-servico-assistencia-tecnica-o-que-registrar",
+    "commit": "887d54523a5b98fe1574855e7bba612a22ffad0c",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
