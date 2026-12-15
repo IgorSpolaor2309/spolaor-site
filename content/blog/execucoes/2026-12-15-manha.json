@@ -1,0 +1,138 @@
+{
+  "turno": "2026-12-15-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "orcamento-de-site-o-que-pedir-e-comparar",
+  "inicio": "2026-12-15T08:06:25-03:00",
+  "fim": "2026-12-15T08:11:18-03:00",
+  "motivo": "Dúvida duradoura de contratação ligada ao serviço de sites (item 'orcamento-de-site' da pauta); o artigo anterior foi de automação/sistemas. As buscas por novidades de Perfil da Empresa e WhatsApp Business não trouxeram mudança recente confirmada em fonte oficial que valesse artigo.",
+  "temas": [
+    {
+      "tema": "O que pedir e comparar num orçamento de criação de site",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Pergunta frequente de quem contrata; organiza em cinco pontos e liga a artigos já publicados (domínio, direitos sobre o site) sem repeti-los."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 4, busca 4, original 2",
+      "decisao": "descartado",
+      "motivo": "O decreto já foi explorado em cinco artigos (arrependimento, prazo de entrega, defeito, WhatsApp ou loja); o texto repetiria o art. 2º já listado em vender-pelo-whatsapp-ou-loja-virtual-quando-mudar."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação para hora marcada",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Grande parte já está em sinal-por-pix-horario-marcado (CDC arts. 6, 46, 49, 51 e arras)."
+    },
+    {
+      "tema": "Conta do Instagram da empresa desativada ou invadida",
+      "notas": "utilidade 4, servico 2, busca 4, original 3",
+      "decisao": "descartado",
+      "motivo": "Central de Ajuda do Instagram e Central de Transparência não abriram por curl nesta execução (erro 400) e o tema já foi tocado em empresa-precisa-de-site-se-vende-pelo-instagram."
+    },
+    {
+      "tema": "Perguntas e respostas do Perfil da Empresa substituídas por Ask Maps",
+      "notas": "utilidade 2, servico 3, busca 3, original 3",
+      "decisao": "descartado",
+      "motivo": "Só fontes de terceiros; segundo elas o recurso substituto não está disponível no Brasil, então pouca utilidade para os leitores agora."
+    }
+  ],
+  "pesquisas": [
+    "Perfil da Empresa no Google novidade dezembro 2026",
+    "WhatsApp Business novidade dezembro 2026 empresas",
+    "loja virtual informações obrigatórias decreto 7.962 site comércio eletrônico o que precisa ter",
+    "Google Business Profile Q&A questions and answers removed replaced Ask Maps support.google.com",
+    "conta do Instagram desativada empresa recorrer análise central de ajuda Instagram"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=pt-br",
+      "lida": true,
+      "como": "Playwright (texto da página renderizada)",
+      "observacao": "Última atualização 2026-12-11 UTC."
+    },
+    {
+      "url": "https://registro.br/dominio/contrato/",
+      "lida": true,
+      "como": "Playwright (texto da página renderizada)",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9609.htm",
+      "lida": true,
+      "como": "Playwright (texto da página renderizada)",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "lida": true,
+      "como": "Playwright (texto da página renderizada)",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "lida": true,
+      "como": "curl + extração de texto (python3)",
+      "observacao": "Lida para avaliar o tema de loja virtual, que foi descartado; não usada no artigo."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://transparency.meta.com/pt-br/enforcement/taking-action/disabling-accounts/",
+      "motivo": "curl devolveu 400; WebFetch só resumiu; tema descartado, não usada"
+    },
+    {
+      "url": "https://help.instagram.com/366993040048856",
+      "motivo": "curl devolveu 400; não usada"
+    },
+    {
+      "url": "https://www.whatsapp.com/legal/business-policy",
+      "motivo": "curl devolveu 400; não usada"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Ninguém pode garantir a classificação em primeiro lugar no Google (documentação do Google).",
+      "fonte": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=pt-br",
+      "trecho": "Ninguém pode garantir a classificação em primeiro lugar no Google."
+    },
+    {
+      "afirmacao": "Anunciar no Google não influencia os resultados orgânicos.",
+      "fonte": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=pt-br",
+      "trecho": "Anunciar no Google não tem qualquer influência na presença do site nos nossos resultados da pesquisa."
+    },
+    {
+      "afirmacao": "Se o profissional de SEO garantir primeiro lugar, a orientação do Google é procurar outra pessoa.",
+      "fonte": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=pt-br",
+      "trecho": "Se ele garantir que as mudanças vão colocar sua empresa no primeiro lugar dos resultados da pesquisa, procure outra pessoa."
+    },
+    {
+      "afirmacao": "O não pagamento da manutenção do domínio leva ao cancelamento, e o domínio fica disponível para novo registro.",
+      "fonte": "https://registro.br/dominio/contrato/",
+      "trecho": "O não pagamento da retribuição, no prazo estipulado, ocasionará o cancelamento do domínio registrado, o qual ficará disponível para novo registro"
+    },
+    {
+      "afirmacao": "O contrato do Registro.br distingue o titular dos contatos técnico e de cobrança.",
+      "fonte": "https://registro.br/dominio/contrato/",
+      "trecho": "b) o responsável pela alteração e manutenção dos servidores DNS, denominado Contato Técnico; c) o responsável pelo fornecimento e atualização do endereço eletrônico para recebimento dos comunicados de cobrança da manutenção, denominado Contato de Cobrança"
+    },
+    {
+      "afirmacao": "Direitos sobre programa desenvolvido em contrato de serviço destinado a isso pertencem ao contratante, salvo estipulação em contrário.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9609.htm",
+      "trecho": "Art. 4º Salvo estipulação em contrário, pertencerão exclusivamente ao empregador, contratante de serviços ou órgão público, os direitos relativos ao programa de computador"
+    },
+    {
+      "afirmacao": "A cessão de direitos de autor se faz sempre por escrito.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "trecho": "Art. 50. A cessão total ou parcial dos direitos de autor, que se fará sempre por escrito, presume-se onerosa."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as afirmações contra o texto extraído das fontes. Bloqueante corrigido: citação do Google ajustada para o literal \"procure outra pessoa\" e atribuída ao profissional de SEO, como no original. Menores corrigidos: trecho da Lei 9.609 estendido com a condição do art. 4º; generalizações sem fonte suavizadas (\"muitas vezes\", \"costuma ser\"); concordância e frase da lista final; exemplo trocado de clínica para escritório de contabilidade para não repetir outro artigo. Sem preço, cliente, resultado ou promessa; links internos e de serviço conferidos."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

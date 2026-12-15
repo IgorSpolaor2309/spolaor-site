@@ -12,8 +12,8 @@
       "id": "orcamento-de-site",
       "servico": "sites",
       "pergunta": "O que pedir e comparar num orçamento de criação de site",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "orcamento-de-site-o-que-pedir-e-comparar"
     },
     {
       "id": "landing-page-anuncio",
@@ -460,6 +460,13 @@
       "id": "aparelho-nao-retirado-assistencia",
       "servico": "automacao",
       "pergunta": "Aparelho pronto e não retirado na assistência técnica: avisos, armazenagem e o que diz a lei do seu estado (conferir em lei estadual e em orientação oficial do Procon antes de escrever; não repetir o artigo de ordem de serviço)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "migracao-de-site-redirecionamentos",
+      "servico": "sites",
+      "pergunta": "Trocar de site sem perder os links antigos: o que pedir sobre redirecionamentos e o que conferir no Search Console depois da troca (só com a documentação oficial do Google aberta)",
       "situacao": "ideia",
       "slug": null
     }
