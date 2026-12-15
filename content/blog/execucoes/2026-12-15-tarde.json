@@ -1,0 +1,146 @@
+{
+  "turno": "2026-12-15-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "trocar-de-site-sem-perder-links-antigos",
+  "inicio": "2026-12-15T18:09:11-03:00",
+  "fim": "2026-12-15T18:13:08-03:00",
+  "motivo": "Dúvida duradoura de contratação e operação (item 'migracao-de-site-redirecionamentos' da pauta), com documentação oficial do Google aberta e lida. Não é só complemento do artigo da manhã (orçamento de site), que cita o assunto numa linha: aqui o tema é o plano de redirecionamentos e a conferência depois da troca, com serviço principal diagnóstico de site. As buscas por novidades de WhatsApp Business e Google não trouxeram mudança recente confirmada em fonte oficial.",
+  "temas": [
+    {
+      "tema": "Trocar de site sem perder os links antigos (redirecionamentos e Search Console)",
+      "notas": "utilidade 5, servico 4, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais do Google abertas; traduz a documentação em perguntas ao fornecedor e conferência para leigos; liga ao artigo da manhã sem repeti-lo."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação para hora marcada",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Resultados só de blogs de ferramentas e Reclame Aqui; base legal já tratada em sinal-por-pix-horario-marcado."
+    },
+    {
+      "tema": "Novidade do WhatsApp Business em dezembro de 2026",
+      "notas": "utilidade 3, servico 4, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Nada novo de dezembro encontrado; Business Agent já tratado em agente-de-ia-da-meta-no-whatsapp-business."
+    },
+    {
+      "tema": "Sistema pronto ou sob medida",
+      "notas": "utilidade 4, servico 4, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Pouca base factual verificável para acrescentar além de opinião."
+    }
+  ],
+  "pesquisas": [
+    "Google Search Console redirecionamento 301 mudança de site sem perder posição documentação",
+    "WhatsApp Business Meta novidade dezembro 2026 pequenas empresas",
+    "política de cancelamento agendamento salão clínica falta remarcação regras como escrever"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=pt-br",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Lida inteira."
+    },
+    {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/301-redirects?hl=pt-br",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Lidas a visão geral, a tabela de tipos e a seção do lado do servidor."
+    },
+    {
+      "url": "https://support.google.com/webmasters/answer/9370220?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Lida inteira."
+    },
+    {
+      "url": "https://developers.google.com/crawling/docs/troubleshooting/http-status-codes?hl=pt-br",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Aberta pela URL antiga (developers.google.com/search/docs/crawling-indexing/http-network-errors?hl=pt-BR), cujo canonical é esta; reaberta na canônica."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Página que responde 404 sai do índice se tinha sido indexada",
+      "fonte": "https://developers.google.com/crawling/docs/troubleshooting/http-status-codes?hl=pt-br",
+      "trecho": "No caso da Pesquisa Google, o pipeline de indexação remove o URL do índice se ele tiver sido indexado antes."
+    },
+    {
+      "afirmacao": "Permanente mostra o endereço novo na busca; temporário mostra o antigo",
+      "fonte": "https://developers.google.com/search/docs/crawling-indexing/301-redirects?hl=pt-br",
+      "trecho": "Redirecionamentos permanentes : mostram o novo destino de redirecionamento nos resultados da pesquisa. Redirecionamentos temporários : mostram a página de origem nos resultados da pesquisa."
+    },
+    {
+      "afirmacao": "Shopify e Blogger podem ter redirecionamento integrado",
+      "fonte": "https://developers.google.com/search/docs/crawling-indexing/301-redirects?hl=pt-br",
+      "trecho": "Se você usa uma plataforma como o Blogger ou a Shopify, ela talvez já tenha soluções de redirecionamento integradas."
+    },
+    {
+      "afirmacao": "Redirecionamento do lado do servidor; do lado do cliente como último recurso",
+      "fonte": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=pt-br",
+      "trecho": "Se nenhuma das configurações de redirecionamento do servidor for possível, use os redirecionamentos do lado do cliente como último recurso."
+    },
+    {
+      "afirmacao": "301 não causa perda de PageRank; flutuação temporária; algumas semanas ou mais para site médio",
+      "fonte": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=pt-br",
+      "trecho": "Pode haver uma flutuação temporária na classificação do site durante a mudança. ... para sites de médio porte, pode levar algumas semanas ou mais para o Google começar a mostrar gradualmente os novos URLs"
+    },
+    {
+      "afirmacao": "Não redirecionar muitos endereços para a página inicial (soft 404); consolidação permitida; removido responde 404/410",
+      "fonte": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=pt-br",
+      "trecho": "Não redirecione muitos URLs antigos para um destino irrelevante, como a página inicial do novo site. Isso pode confundir os usuários e ser tratado como um erro soft 404 ."
+    },
+    {
+      "afirmacao": "Mapeamento de URL a partir de sitemap, páginas mais visitadas e links; imagens e PDFs",
+      "fonte": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=pt-br",
+      "trecho": "Transfira imagens e downloads (como documentos PDF) que você hospeda. Eles já podem estar recebendo o tráfego da Pesquisa Google ou dos links."
+    },
+    {
+      "afirmacao": "Até 10 saltos; preferir no máximo três, nunca mais de cinco",
+      "fonte": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=pt-br",
+      "trecho": "Embora o Googlebot possa acompanhar até 10 saltos ... mantenha baixo o número de redirecionamentos na cadeia, de preferência em não mais do que três, mas no máximo cinco."
+    },
+    {
+      "afirmacao": "noindex/robots.txt esquecidos são erro comum",
+      "fonte": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=pt-br",
+      "trecho": "Bloqueios de noindex ou robots.txt É preciso remover todos os bloqueios de noindex ou robots.txt necessários somente para a migração."
+    },
+    {
+      "afirmacao": "Alteração de endereço só para mudança de domínio ou subdomínio, depois de redirecionar",
+      "fonte": "https://support.google.com/webmasters/answer/9370220?hl=pt-BR",
+      "trecho": "Use a ferramenta Alteração de endereço ao mudar seu site de um domínio ou subdomínio para outro ... Use essa ferramenta depois de mover e redirecionar seu site."
+    },
+    {
+      "afirmacao": "Mudança de domínio com reformulação de estrutura provavelmente perde tráfego",
+      "fonte": "https://support.google.com/webmasters/answer/9370220?hl=pt-BR",
+      "trecho": "Se você combinar uma mudança de site com uma reformulação do conteúdo e da estrutura de URLs no novo local, provavelmente haverá perda de tráfego"
+    },
+    {
+      "afirmacao": "Redirecionamentos por 180 dias no mínimo; domínio antigo pago por um ano",
+      "fonte": "https://support.google.com/webmasters/answer/9370220?hl=pt-BR",
+      "trecho": "Mantenha os redirecionamentos por pelo menos 180 dias (ou mais, se você ainda receber tráfego da Pesquisa Google). ... recomendamos continuar pagando pelo domínio antigo por pelo menos um ano"
+    },
+    {
+      "afirmacao": "Em geral manter redirecionamentos por pelo menos um ano",
+      "fonte": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=pt-br",
+      "trecho": "Mantenha os redirecionamentos pelo maior tempo possível . Geralmente, esse período é de pelo menos um ano."
+    },
+    {
+      "afirmacao": "Atualizar links de perfil e campanhas; Search Console mostra queda no antigo e alta no novo; muitos 'Não encontrado' indicam erro",
+      "fonte": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=pt-br",
+      "trecho": "Use o Search Console para conferir se há um número muito elevado de erros \"Não encontrado\" relatados."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as afirmações contra o texto extraído das fontes: nenhuma afirmação sem sustentação. Corrigido: título e URL da fonte de códigos de status (era URL antiga com título errado; trocado pela canônica e título real), 'vale anotar', subjuntivo, concordância no exemplo, atribuição dos exemplos de PDF, 'é comum' trocado por 'alguns sites', ênfase em pelo menos um ano, alerta sobre trocar domínio e estrutura juntos (Ajuda do Search Console), frase de chamada sem compromisso de serviço não listado."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

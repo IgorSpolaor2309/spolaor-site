@@ -467,6 +467,13 @@
       "id": "migracao-de-site-redirecionamentos",
       "servico": "sites",
       "pergunta": "Trocar de site sem perder os links antigos: o que pedir sobre redirecionamentos e o que conferir no Search Console depois da troca (só com a documentação oficial do Google aberta)",
+      "situacao": "usado",
+      "slug": "trocar-de-site-sem-perder-links-antigos"
+    },
+    {
+      "id": "https-certificado-site-nao-seguro",
+      "servico": "diagnostico-site",
+      "pergunta": "Navegador mostra 'Não seguro' no site da empresa: o que é o certificado HTTPS, quem renova e o que conferir (só com documentação oficial do Google/navegadores aberta)",
       "situacao": "ideia",
       "slug": null
     }
