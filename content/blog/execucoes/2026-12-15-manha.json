@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-15-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "orcamento-de-site-o-que-pedir-e-comparar",
   "inicio": "2026-12-15T08:06:25-03:00",
@@ -133,6 +133,10 @@
     "observacoes": "Subagente conferiu as afirmações contra o texto extraído das fontes. Bloqueante corrigido: citação do Google ajustada para o literal \"procure outra pessoa\" e atribuída ao profissional de SEO, como no original. Menores corrigidos: trecho da Lei 9.609 estendido com a condição do art. 4º; generalizações sem fonte suavizadas (\"muitas vezes\", \"costuma ser\"); concordância e frase da lista final; exemplo trocado de clínica para escritório de contabilidade para não repetir outro artigo. Sem preço, cliente, resultado ou promessa; links internos e de serviço conferidos."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-15T11:12:21.118Z",
+    "url": "https://blog.spolaortecnologia.com.br/orcamento-de-site-o-que-pedir-e-comparar",
+    "commit": "30239b4eea0e9de7fba141c99300c3555fd97a27",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
