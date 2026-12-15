@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-15-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "trocar-de-site-sem-perder-links-antigos",
   "inicio": "2026-12-15T18:09:11-03:00",
@@ -141,6 +141,10 @@
     "observacoes": "Subagente conferiu as afirmações contra o texto extraído das fontes: nenhuma afirmação sem sustentação. Corrigido: título e URL da fonte de códigos de status (era URL antiga com título errado; trocado pela canônica e título real), 'vale anotar', subjuntivo, concordância no exemplo, atribuição dos exemplos de PDF, 'é comum' trocado por 'alguns sites', ênfase em pelo menos um ano, alerta sobre trocar domínio e estrutura juntos (Ajuda do Search Console), frase de chamada sem compromisso de serviço não listado."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-15T21:14:12.630Z",
+    "url": "https://blog.spolaortecnologia.com.br/trocar-de-site-sem-perder-links-antigos",
+    "commit": "09ae82d242d948ba5c745587370c8b79cc0dea55",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
