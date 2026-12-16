@@ -474,13 +474,20 @@
       "id": "https-certificado-site-nao-seguro",
       "servico": "diagnostico-site",
       "pergunta": "Navegador mostra 'Não seguro' no site da empresa: o que é o certificado HTTPS, quem renova e o que conferir (só com documentação oficial do Google/navegadores aberta)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "chrome-aviso-site-sem-https"
     },
     {
       "id": "informacoes-empresa-no-perfil-whatsapp",
       "servico": "atendimento",
       "pergunta": "Perfil do WhatsApp Business: contato de suporte obrigatório pela política da Meta e o que mais preencher (conferir na Política de Mensagens e na ajuda oficial do WhatsApp)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "certificado-100-dias-marco-2027",
+      "servico": "diagnostico-site",
+      "pergunta": "Certificado do site com validade de 100 dias a partir de 15/03/2027: perto da data, conferir se as hospedagens comuns renovam sozinhas e, se houver novidade oficial, atualizar o artigo chrome-aviso-site-sem-https (conferir no BR do CA/Browser Forum e no blog do Let's Encrypt)",
       "situacao": "ideia",
       "slug": null
     }

@@ -1,0 +1,155 @@
+{
+  "turno": "2026-12-16-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "chrome-aviso-site-sem-https",
+  "inicio": "2026-12-16T18:09:09-03:00",
+  "fim": "2026-12-16T18:13:02-03:00",
+  "motivo": "Mudança concreta com fonte oficial: desde o Chrome 154 (out/2026) o navegador pede permissão antes de abrir site público sem HTTPS, inclusive quando só um redirecionamento está sem HTTPS; somado à redução da validade dos certificados (200 dias desde 15/03/2026). Item 'https-certificado-site-nao-seguro' da pauta. Assunto diferente do artigo da manhã (IA no WhatsApp, serviço atendimento), por isso artigo novo e não atualização.",
+  "temas": [
+    {
+      "tema": "Chrome avisa antes de abrir site sem HTTPS: o que conferir no site da empresa",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais abertas (blog do Chrome, guia do Chromium, Ajuda do Chrome, CA/Browser Forum, Let's Encrypt); tema inédito no blog; serviço diagnóstico de site, diferente do artigo anterior."
+    },
+    {
+      "tema": "Aparelho pronto e não retirado na assistência técnica",
+      "notas": "utilidade 4, servico 3, busca 3, original 3",
+      "decisao": "descartado",
+      "motivo": "Depende de leis estaduais diferentes (busca indicou RR e GO) sem orientação oficial de Procon encontrada; automação já foi o serviço de ontem à tarde."
+    },
+    {
+      "tema": "Novidades de dezembro no Perfil da Empresa / Meta / Pix",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Busca não trouxe novidade de dezembro de 2026 em fonte oficial."
+    },
+    {
+      "tema": "Atualizar o artigo da manhã (IA no WhatsApp)",
+      "notas": "utilidade 2, servico 5, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade surgida depois da manhã que corrija ou complemente o artigo."
+    }
+  ],
+  "pesquisas": [
+    "Chrome \"Always Use Secure Connections\" default HTTP warning Chrome 154 October 2026",
+    "novidades dezembro 2026 Google Perfil da Empresa Instagram WhatsApp Business Pix pequenas empresas",
+    "certificado SSL validade 200 dias março 2026 CA/Browser Forum SC-081 47 dias",
+    "aparelho não retirado assistência técnica prazo lei estadual Procon orientação"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://blog.google/security/chrome-now-warns-before-insecure-http-connections/",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Publicado em 21/10/2026."
+    },
+    {
+      "url": "https://blog.google/security/https-by-defau/",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Publicado em 28/10/2025."
+    },
+    {
+      "url": "https://chromium.googlesource.com/chromium/src/+/main/docs/security/ask-before-http/ask-before-http-adoption-guide.md",
+      "lida": true,
+      "como": "curl (?format=TEXT, base64)",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/chrome/answer/95617?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://github.com/cabforum/servercert/blob/main/docs/BR.md",
+      "lida": true,
+      "como": "curl do raw.githubusercontent.com (mesmo arquivo), seção 6.3.2",
+      "observacao": ""
+    },
+    {
+      "url": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Página da votação não traz as datas por extenso; não citada, datas tiradas do BR.md."
+    },
+    {
+      "url": "https://letsencrypt.org/2025/12/02/from-90-to-45",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Publicado em 02/12/2025."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Com o Chrome 154 (out/2026), o Chrome pede permissão antes do primeiro acesso a site público sem HTTPS.",
+      "fonte": "https://blog.google/security/https-by-defau/",
+      "trecho": "One year from now, with the release of Chrome 154 in October 2026, we will change the default settings of Chrome to enable “Always Use Secure Connections”. This means Chrome will ask for the user's permission before the first access to any public site without HTTPS."
+    },
+    {
+      "afirmacao": "Em 21/10/2026 a mudança foi ativada para todos por padrão; antes, só para a proteção reforçada.",
+      "fonte": "https://blog.google/security/chrome-now-warns-before-insecure-http-connections/",
+      "trecho": "Earlier this year we enabled this feature for users enrolled in Chrome's Enhanced Protection mode of Safe Browsing, and now we extended this protection to all users by default."
+    },
+    {
+      "afirmacao": "Endereços locais ficam fora por padrão.",
+      "fonte": "https://blog.google/security/chrome-now-warns-before-insecure-http-connections/",
+      "trecho": "By default, warnings are also not shown on sites that cannot get a publicly-trusted HTTPS certificate."
+    },
+    {
+      "afirmacao": "Decisão lembrada por cerca de duas semanas, renovada a cada visita.",
+      "fonte": "https://chromium.googlesource.com/chromium/src/+/main/docs/security/ask-before-http/ask-before-http-adoption-guide.md",
+      "trecho": "Chrome remembers a user's decision for 15 days, and the exception is renewed whenever a user revisits that site"
+    },
+    {
+      "afirmacao": "Visitante pode desligar; escolha anterior é respeitada.",
+      "fonte": "https://chromium.googlesource.com/chromium/src/+/main/docs/security/ask-before-http/ask-before-http-adoption-guide.md",
+      "trecho": "If you have previously configured this setting in Chrome, Chrome will continue to respect your previously chosen choice"
+    },
+    {
+      "afirmacao": "Avisos de erro de certificado não mudaram.",
+      "fonte": "https://chromium.googlesource.com/chromium/src/+/main/docs/security/ask-before-http/ask-before-http-adoption-guide.md",
+      "trecho": "if your HTTPS certificate expires, or your server is misconfigured, or the user is actually currently under network attack. These warnings are not changing"
+    },
+    {
+      "afirmacao": "Redirecionamento sem HTTPS no caminho gera aviso (exemplo sem www).",
+      "fonte": "https://chromium.googlesource.com/chromium/src/+/main/docs/security/ask-before-http/ask-before-http-adoption-guide.md",
+      "trecho": "If in the process of navigating to an HTTPS site there were any redirect steps that do not support HTTPS, Chrome will show an Ask-before-HTTP warning."
+    },
+    {
+      "afirmacao": "Serviços de redirecionamento de domínio: perguntar ao fornecedor; hospedagens suportam HTTPS mas pode ser preciso ativar.",
+      "fonte": "https://chromium.googlesource.com/chromium/src/+/main/docs/security/ask-before-http/ask-before-http-adoption-guide.md",
+      "trecho": "Modern hosting and cloud providers support HTTPS, but you may need to enable it."
+    },
+    {
+      "afirmacao": "Testar ligando a opção em chrome://settings/security.",
+      "fonte": "https://chromium.googlesource.com/chromium/src/+/main/docs/security/ask-before-http/ask-before-http-adoption-guide.md",
+      "trecho": "We recommend you proactively enable “Always Use Secure Connections” for public sites at chrome://settings/security."
+    },
+    {
+      "afirmacao": "'Não seguro' significa conexão não particular; dono precisa usar HTTPS.",
+      "fonte": "https://support.google.com/chrome/answer/95617?hl=pt-BR",
+      "trecho": "O site não usa uma conexão particular. Alguém pode conseguir acessar e mudar as informações que você envia ao site ou recebe dele."
+    },
+    {
+      "afirmacao": "Validade máxima: 398 dias antes de 15/03/2026; 200 até 14/03/2027; 100 até 14/03/2029; 47 depois.",
+      "fonte": "https://github.com/cabforum/servercert/blob/main/docs/BR.md",
+      "trecho": "Subscriber Certificates issued on or after 2027-03-15 and before 2029-03-15 SHOULD NOT have a Validity Period greater than 99 days and MUST NOT have a Validity Period greater than 100 days."
+    },
+    {
+      "afirmacao": "Let's Encrypt: 64 dias a partir de 10/02/2027, 45 dias a partir de 16/02/2028; renovação manual não recomendada.",
+      "fonte": "https://letsencrypt.org/2025/12/02/from-90-to-45",
+      "trecho": "February 10, 2027: Let’s Encrypt will switch our default classic ACME profile to issuing 64-day certificates"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as 13 afirmações e os 6 trechos contra o texto original: todos conferem. Corrigido: tempo verbal sobre renovação anual (já não funciona desde 03/2026); descrição do diagnóstico alinhada a servicos.json; removida opinião 'pior do que o aviso'; resumo passou a dizer 'certificados emitidos agora'; recomendação de testar em janela anônima; 'cadeado' trocado por 'ícone ao lado do endereço'; removido link interno de assunto diferente (WhatsApp no Perfil)."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
