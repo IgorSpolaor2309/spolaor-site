@@ -1,0 +1,117 @@
+{
+  "turno": "2026-12-16-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "atendimento-com-ia-no-whatsapp-regras-da-meta",
+  "inicio": "2026-12-16T08:06:30-03:00",
+  "fim": "2026-12-16T08:11:38-03:00",
+  "motivo": "Item 'ia-whatsapp-limites' da pauta, agora com base oficial: a política do WhatsApp Business (23/09/2026) exige caminho de escalonamento para automação na API, e a Meta atualizou em 15/12/2026 a página sobre provedores de IA. Serviço 'atendimento', diferente dos dois artigos anteriores (sites/diagnóstico).",
+  "temas": [
+    {
+      "tema": "Atendimento com IA no WhatsApp: o que as regras da Meta exigem e quando passar para uma pessoa",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais abertas (política, termos, página de provedores de IA); assunto não tratado no blog; serviço diferente dos artigos anteriores."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013, art. 2º)",
+      "notas": "utilidade 4, servico 4, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Decreto já usado em cinco artigos do blog (arrependimento, prazo, defeito, WhatsApp x loja); repetiria conteúdo."
+    },
+    {
+      "tema": "Agendar por mensagem custa caro: quando migrar para agendamento online",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Resultados só de fornecedores, com números sem fonte; pouca base verificável."
+    },
+    {
+      "tema": "Novidades de dezembro no Perfil da Empresa no Google",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade de dezembro de 2026 encontrada em fonte oficial."
+    }
+  ],
+  "pesquisas": [
+    "Google Perfil da Empresa WhatsApp Instagram novidade dezembro 2026 pequenas empresas",
+    "loja virtual informações obrigatórias CNPJ endereço Decreto 7.962 o que precisa ter no site",
+    "agendamento por WhatsApp perde clientes quando usar agendamento online salão clínica dúvidas",
+    "WhatsApp Business Solution Terms AI providers general purpose chatbot January 15 2026 policy",
+    "WhatsApp Business Messaging Policy automated experiences escalation path human agent"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://business.whatsapp.com/policy?lang=pt_BR",
+      "lida": true,
+      "como": "curl + extração de texto (também a versão em inglês)",
+      "observacao": "Última atualização 23/09/2026; a frase sobre automação aparece em inglês na própria página pt_BR."
+    },
+    {
+      "url": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform",
+      "lida": true,
+      "como": "WebFetch (redirecionada de whatsapp.com/legal/business-solution-terms)",
+      "observacao": "curl bloqueado; trechos obtidos por WebFetch em duas leituras e reconferidos pelo revisor. Last Modified 23/09/2026."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Atualizada em 15/12/2026."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://www.whatsapp.com/legal/business-solution-terms",
+      "motivo": "curl trouxe página sem o texto; o endereço redireciona para a página da Meta lida por WebFetch."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Na API, automação na janela de 24h exige caminhos de escalonamento imediatos, claros e diretos (agente humano, telefone, e-mail, suporte web, loja, formulário).",
+      "fonte": "https://business.whatsapp.com/policy?lang=pt_BR",
+      "trecho": "You may use automation when responding during the 24-hour window, but must also have available prompt, clear, and direct escalation paths."
+    },
+    {
+      "afirmacao": "Janela de 24h reinicia a cada nova mensagem do cliente; fora dela, só modelos aprovados.",
+      "fonte": "https://business.whatsapp.com/policy?lang=pt_BR",
+      "trecho": "Você pode responder a uma mensagem de usuário sem o uso de um modelo de mensagem, desde que seja dentro da janela de atendimento ao cliente de 24 horas , que é reiniciada a cada nova mensagem do usuário."
+    },
+    {
+      "afirmacao": "Não pedir número completo de cartão, conta ou documento.",
+      "fonte": "https://business.whatsapp.com/policy?lang=pt_BR",
+      "trecho": "Não divulgue nem peça às pessoas que divulguem números completos de cartão de pagamento individual, números de conta financeira, números de documentos de identidade ou outras informações confidenciais."
+    },
+    {
+      "afirmacao": "Perfil precisa ter contato de suporte (e-mail, site ou telefone).",
+      "fonte": "https://business.whatsapp.com/policy?lang=pt_BR",
+      "trecho": "Mantenha um perfil do WhatsApp Business com informações de contato do suporte ao cliente, incluindo um ou mais dos seguintes dados: endereço de email, endereço do site ou número de telefone."
+    },
+    {
+      "afirmacao": "Provedores de IA proibidos quando a IA é a funcionalidade principal, conforme a Meta determinar; empresa pode contratar provedor de IA como provedor de solução.",
+      "fonte": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform",
+      "trecho": "Notwithstanding the foregoing, you may retain an AI Provider as your Solution Provider."
+    },
+    {
+      "afirmacao": "Dados da plataforma não podem treinar IA, salvo ajuste fino de modelo de uso exclusivo.",
+      "fonte": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform",
+      "trecho": "provided that you may use WhatsApp Business Platform Data to fine-tune an AI Model that is for your exclusive use"
+    },
+    {
+      "afirmacao": "Restrição desde 15/01/2026; não muda a cobrança das demais empresas; Brasil listado desde 11/03/2026.",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers",
+      "trecho": "This does NOT change how Meta charges all other businesses using the WhatsApp Business Platform."
+    },
+    {
+      "afirmacao": "Empresa responde pelas atividades nas suas contas.",
+      "fonte": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform",
+      "trecho": "Company is responsible for all activities occurring under its accounts."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente revisor: aprovar com correções. Corrigido: exigência de escalonamento restrita à API na abertura e na descrição; leitura sobre provedores de IA marcada como interpretação (a Meta decide); proibição de treino ampliada para qualquer modelo além do exclusivo da empresa; data de 15/01/2026 atribuída à página de provedores de IA; frase sobre o Brasil precisada; 'a qualquer momento' virou recomendação; trecho dos termos reduzido a uma frase conferida duas vezes."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

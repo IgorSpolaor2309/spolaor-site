@@ -75,8 +75,8 @@
       "id": "ia-whatsapp-limites",
       "servico": "atendimento",
       "pergunta": "Atendimento com IA no WhatsApp: o que ela resolve bem e quando passar para uma pessoa",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "atendimento-com-ia-no-whatsapp-regras-da-meta"
     },
     {
       "id": "whatsapp-api-oficial",
@@ -474,6 +474,13 @@
       "id": "https-certificado-site-nao-seguro",
       "servico": "diagnostico-site",
       "pergunta": "Navegador mostra 'Não seguro' no site da empresa: o que é o certificado HTTPS, quem renova e o que conferir (só com documentação oficial do Google/navegadores aberta)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "informacoes-empresa-no-perfil-whatsapp",
+      "servico": "atendimento",
+      "pergunta": "Perfil do WhatsApp Business: contato de suporte obrigatório pela política da Meta e o que mais preencher (conferir na Política de Mensagens e na ajuda oficial do WhatsApp)",
       "situacao": "ideia",
       "slug": null
     }
