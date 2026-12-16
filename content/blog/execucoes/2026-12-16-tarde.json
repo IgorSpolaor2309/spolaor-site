@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-16-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "chrome-aviso-site-sem-https",
   "inicio": "2026-12-16T18:09:09-03:00",
@@ -150,6 +150,10 @@
     "observacoes": "Subagente conferiu as 13 afirmações e os 6 trechos contra o texto original: todos conferem. Corrigido: tempo verbal sobre renovação anual (já não funciona desde 03/2026); descrição do diagnóstico alinhada a servicos.json; removida opinião 'pior do que o aviso'; resumo passou a dizer 'certificados emitidos agora'; recomendação de testar em janela anônima; 'cadeado' trocado por 'ícone ao lado do endereço'; removido link interno de assunto diferente (WhatsApp no Perfil)."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-16T21:14:03.319Z",
+    "url": "https://blog.spolaortecnologia.com.br/chrome-aviso-site-sem-https",
+    "commit": "99c904d38eebec7796ac7cc43ecfd48a4b1aeb46",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
