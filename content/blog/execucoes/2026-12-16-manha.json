@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-16-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "atendimento-com-ia-no-whatsapp-regras-da-meta",
   "inicio": "2026-12-16T08:06:30-03:00",
@@ -112,6 +112,10 @@
     "observacoes": "Subagente revisor: aprovar com correções. Corrigido: exigência de escalonamento restrita à API na abertura e na descrição; leitura sobre provedores de IA marcada como interpretação (a Meta decide); proibição de treino ampliada para qualquer modelo além do exclusivo da empresa; data de 15/01/2026 atribuída à página de provedores de IA; frase sobre o Brasil precisada; 'a qualquer momento' virou recomendação; trecho dos termos reduzido a uma frase conferida duas vezes."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-16T11:12:39.885Z",
+    "url": "https://blog.spolaortecnologia.com.br/atendimento-com-ia-no-whatsapp-regras-da-meta",
+    "commit": "d51f9095470fc0d2af32c56a4e459b6309b84cf7",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
