@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-17-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "instagram-da-empresa-invadido-ou-desabilitado",
   "inicio": "2026-12-17T08:06:28-03:00",
@@ -164,6 +164,10 @@
     "observacoes": "Revisor independente (subagente) conferiu as afirmações contra o texto original: os 7 trechos e todas as citações são literais. Apontou 3 problemas médios, todos corrigidos: 'o mais provável é invasão' (generalização; trocado pelas três possibilidades da fonte), 'a maior parte dos problemas de recuperação' (afirmação sem fonte; reescrita como possibilidade) e justificativa do pedido de análise tirada da página de invasão (agora explicitado). Ajustes leves também aplicados: 'ou' em vez de 'e' na confirmação de identidade, modal em 'violação grave pode levar', títulos reais de duas fontes, 'se a tela permitir', redação da chamada da consultoria."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-17T11:13:04.884Z",
+    "url": "https://blog.spolaortecnologia.com.br/instagram-da-empresa-invadido-ou-desabilitado",
+    "commit": "1df055068cef2afcf09bdc1516d03905216bf371",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
