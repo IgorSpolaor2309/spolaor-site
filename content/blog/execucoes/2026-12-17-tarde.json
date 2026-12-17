@@ -1,0 +1,149 @@
+{
+  "turno": "2026-12-17-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "como-pedir-avaliacoes-no-google",
+  "inicio": "2026-12-17T18:09:14-03:00",
+  "fim": "2026-12-17T18:13:11-03:00",
+  "motivo": "O artigo da manhã (Instagram invadido ou desabilitado) não teve correção nem complemento nesta tarde. A busca de novidades trouxe o boletim de dezembro do Google para pequenas empresas; a opção de ocultar provedores de agendamento já estava no artigo botao-agendar-perfil-da-empresa-google desde 02/12, e a ajuda oficial sobre link e QR code de avaliações (com as regras contra engajamento falso) não tinha artigo no blog. Tema de operação com fontes oficiais abertas; serviço principal automação, diferente do artigo da manhã (consultoria e sites).",
+  "temas": [
+    {
+      "tema": "Como pedir avaliações no Google: link, QR code e o que é proibido",
+      "notas": "utilidade 5, servico 4, busca 5, original 4",
+      "decisao": "escolhido",
+      "motivo": "Quatro páginas oficiais do Google abertas e lidas; sem artigo no blog sobre o tema; liga a automação e agendamento."
+    },
+    {
+      "tema": "Ocultar provedor de agendamento no Perfil da Empresa (boletim do Google de 07/12/2026)",
+      "notas": "utilidade 4, servico 4, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto pela atualização de 02/12 do artigo botao-agendar-perfil-da-empresa-google; nada novo a acrescentar."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação em serviço agendado",
+      "notas": "utilidade 4, servico 4, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Sobreposição com a seção 'deixe a regra por escrito e visível' do artigo de sinal por Pix."
+    },
+    {
+      "tema": "Novas regras do Pix (limites por recebedor, MED)",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Só resultados de veículos não oficiais com datas divergentes; sem norma oficial aberta nesta execução."
+    }
+  ],
+  "pesquisas": [
+    "novidade dezembro 2026 WhatsApp Business OR Perfil da Empresa Google OR Pix pequenas empresas",
+    "política de cancelamento consulta salão horário marcado cobrar taxa cancelamento CDC Procon orientação",
+    "Banco Central Pix novidade regra dezembro 2026 empresas recebedores",
+    "Google Business Profile new feature December 2026"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/16816815?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python3)",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/business/answer/3474122?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python3)",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python3)",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/business/answer/14114287?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto (python3)",
+      "observacao": ""
+    },
+    {
+      "url": "https://ppc.land/google-hands-local-businesses-the-off-switch-for-their-booking-partners/",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Usada só para achar as páginas oficiais; não citada"
+    },
+    {
+      "url": "https://ppc.land/google-formalizes-review-requests-nine-months-after-feature-launch/",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Usada só para achar a página oficial 16816815; não citada"
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://support.google.com/business/thread/480040343/google-small-business-bulletin-%E2%9C%A8-2026-profile-updates-you-might-have-missed?hl=en",
+      "motivo": "WebFetch trouxe só a navegação da página; não usada"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Caminho para gerar link e QR code: Ler avaliações > Receba mais avaliações > Copiar / Salvar imagem como",
+      "fonte": "https://support.google.com/business/answer/16816815?hl=pt-BR",
+      "trecho": "Selecione Ler avaliações  Receba mais avaliações ."
+    },
+    {
+      "afirmacao": "QR code só pode ser gerado no navegador do computador",
+      "fonte": "https://support.google.com/business/answer/16816815?hl=pt-BR",
+      "trecho": "No momento, os QR codes de avaliações só podem ser gerados pelo navegador em computadores, não em dispositivos móveis."
+    },
+    {
+      "afirmacao": "Onde usar o link e canais sugeridos",
+      "fonte": "https://support.google.com/business/answer/16816815?hl=pt-BR",
+      "trecho": "Dica: você também pode enviar solicitações de avaliação por e-mail, mensagem do WhatsApp ou postagem no Facebook."
+    },
+    {
+      "afirmacao": "Cliente precisa de Conta do Google, que pode usar e-mail que não seja Gmail",
+      "fonte": "https://support.google.com/business/answer/3474122?hl=pt-BR",
+      "trecho": "os clientes precisam fazer login em uma Conta do Google para deixar avaliações. É possível configurar uma conta usando um endereço de e-mail que não seja do Gmail."
+    },
+    {
+      "afirmacao": "Mistura de feedbacks positivos e negativos parece mais confiável; dicas para negativas e sinalização",
+      "fonte": "https://support.google.com/business/answer/3474122?hl=pt-BR",
+      "trecho": "Uma combinação de feedbacks positivos e negativos geralmente parece mais confiável."
+    },
+    {
+      "afirmacao": "Proibido oferecer incentivo em troca de avaliação ou remoção de negativa",
+      "fonte": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "trecho": "Ofereçam incentivos, como pagamento, descontos, produtos e/ou serviços sem custos financeiros, em troca da publicação de qualquer avaliação ou revisão ou da remoção de uma avaliação negativa."
+    },
+    {
+      "afirmacao": "Proibido desencorajar negativas ou pedir positivas seletivamente",
+      "fonte": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "trecho": "Desencorajem ou proíbam avaliações negativas ou peçam avaliações positivas aos clientes de forma seletiva."
+    },
+    {
+      "afirmacao": "Proibido exigir/pressionar no local ou pedir conteúdo específico; exemplos de número de avaliações e funcionário",
+      "fonte": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "trecho": "Os comerciantes pedirem que a equipe solicite um determinado número de avaliações."
+    },
+    {
+      "afirmacao": "Conflito de interesses, várias contas e pagas são engajamento falso",
+      "fonte": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "trecho": "Conteúdo baseado em um conflito de interesses. Um conflito de interesses pode incluir emprego atual ou anterior, um relacionamento contratual ou de consultoria"
+    },
+    {
+      "afirmacao": "Permitido pedir avaliações genuínas sem incentivo",
+      "fonte": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "trecho": "Solicitem ou incentivem a postagem de conteúdo que represente uma experiência genuína, sem oferecer incentivos para isso ou tentar influenciar a classificação ou o conteúdo da avaliação."
+    },
+    {
+      "afirmacao": "Restrições possíveis, notificação prévia e contestação",
+      "fonte": "https://support.google.com/business/answer/14114287?hl=pt-BR",
+      "trecho": "Antes de aplicar uma restrição a um perfil, notificamos o proprietário da empresa."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu as afirmações contra o texto extraído: trechos do cabeçalho literais, caminho, QR só no computador, Conta do Google, proibições, restrições e links internos corretos. Apontou 4 problemas médios, todos corrigidos: lista misturava práticas proibidas com tipos de conteúdo (separada em dois blocos); exemplo do estúdio e resumo inicial apresentavam leitura nossa como regra (marcados como leitura/'pode ser enquadrado'); exemplo de número de avaliações reescrito conforme a fonte e meta por funcionário marcada como leitura. Leves também aplicados: frase sem fonte sobre desistência suavizada, 'conteúdo que identifique um funcionário', sinalização 'se acreditar que viola', 'ou notas', título exato da política, chamada de automação mais neutra."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

@@ -497,6 +497,20 @@
       "pergunta": "Quais dados de contato e da empresa deixar fora do Instagram (site, Perfil da Empresa no Google, WhatsApp) para o cliente achar a empresa quando o perfil cair; conferir nas páginas oficiais antes de escrever e não repetir o artigo instagram-da-empresa-invadido-ou-desabilitado",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "pedir-avaliacoes-google",
+      "servico": "automacao",
+      "pergunta": "Como pedir avaliações no Google sem infringir as regras (link, QR code, proibições)",
+      "situacao": "usado",
+      "slug": "como-pedir-avaliacoes-no-google"
+    },
+    {
+      "id": "responder-avaliacao-negativa-google",
+      "servico": "sistemas",
+      "pergunta": "Avaliação negativa no Google: como responder, quando sinalizar e o que registrar do atendimento para responder com fatos (só com a ajuda oficial aberta; não repetir como-pedir-avaliacoes-no-google)",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }
