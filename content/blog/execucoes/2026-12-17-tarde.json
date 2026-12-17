@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-17-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "como-pedir-avaliacoes-no-google",
   "inicio": "2026-12-17T18:09:14-03:00",
@@ -144,6 +144,10 @@
     "observacoes": "Revisor independente (subagente) conferiu as afirmações contra o texto extraído: trechos do cabeçalho literais, caminho, QR só no computador, Conta do Google, proibições, restrições e links internos corretos. Apontou 4 problemas médios, todos corrigidos: lista misturava práticas proibidas com tipos de conteúdo (separada em dois blocos); exemplo do estúdio e resumo inicial apresentavam leitura nossa como regra (marcados como leitura/'pode ser enquadrado'); exemplo de número de avaliações reescrito conforme a fonte e meta por funcionário marcada como leitura. Leves também aplicados: frase sem fonte sobre desistência suavizada, 'conteúdo que identifique um funcionário', sinalização 'se acreditar que viola', 'ou notas', título exato da política, chamada de automação mais neutra."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-17T21:14:18.362Z",
+    "url": "https://blog.spolaortecnologia.com.br/como-pedir-avaliacoes-no-google",
+    "commit": "776ff032b4da4bcea529ae172f10030079f23f3e",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
