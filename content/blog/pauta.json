@@ -432,8 +432,8 @@
       "id": "conta-instagram-desativada-empresa",
       "servico": "consultoria",
       "pergunta": "Conta do Instagram da empresa desativada ou invadida: o que fazer, onde pedir nova análise e como reduzir o risco (conferir na Central de Ajuda do Instagram e na Central de Transparência da Meta)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "instagram-da-empresa-invadido-ou-desabilitado"
     },
     {
       "id": "whatsapp-api-cobranca-em-reais",
@@ -488,6 +488,13 @@
       "id": "certificado-100-dias-marco-2027",
       "servico": "diagnostico-site",
       "pergunta": "Certificado do site com validade de 100 dias a partir de 15/03/2027: perto da data, conferir se as hospedagens comuns renovam sozinhas e, se houver novidade oficial, atualizar o artigo chrome-aviso-site-sem-https (conferir no BR do CA/Browser Forum e no blog do Let's Encrypt)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "informacoes-obrigatorias-perfil-instagram-empresa",
+      "servico": "sites",
+      "pergunta": "Quais dados de contato e da empresa deixar fora do Instagram (site, Perfil da Empresa no Google, WhatsApp) para o cliente achar a empresa quando o perfil cair; conferir nas páginas oficiais antes de escrever e não repetir o artigo instagram-da-empresa-invadido-ou-desabilitado",
       "situacao": "ideia",
       "slug": null
     }

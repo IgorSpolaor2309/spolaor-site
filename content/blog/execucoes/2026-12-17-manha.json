@@ -1,0 +1,169 @@
+{
+  "turno": "2026-12-17-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "instagram-da-empresa-invadido-ou-desabilitado",
+  "inicio": "2026-12-17T08:06:28-03:00",
+  "fim": "2026-12-17T08:12:05-03:00",
+  "motivo": "Item 'conta-instagram-desativada-empresa' da pauta: dúvida frequente de quem depende do Instagram para atender e vender, sem artigo no blog. Todas as fontes são páginas oficiais da Central de Ajuda do Instagram e da Central de Transparência da Meta, abertas e lidas (renderizadas com navegador). Serviço principal consultoria, diferente do artigo anterior (diagnóstico de site).",
+  "temas": [
+    {
+      "tema": "Instagram da empresa invadido ou desabilitado: o que fazer",
+      "notas": "utilidade 5, servico 3, busca 5, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais abertas; tema inédito; ângulo de empresa (quem detém e-mail/celular, portfólio no Meta Business Suite, 2FA com vários aparelhos)."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "descartado",
+      "motivo": "O decreto já é usado em quatro artigos de lojas (arrependimento, atraso, defeito, desconto no Pix); risco de repetir."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação em serviço agendado",
+      "notas": "utilidade 4, servico 4, busca 3, original 3",
+      "decisao": "descartado",
+      "motivo": "Sobreposição parcial com o artigo de sinal por Pix; fica na pauta."
+    },
+    {
+      "tema": "O que automatizar primeiro numa empresa pequena",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Poucas fontes verificáveis para sustentar o texto nesta execução."
+    },
+    {
+      "tema": "Novidades de dezembro (Perfil da Empresa, WhatsApp, Pix)",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Buscas não trouxeram novidade de dezembro de 2026 em fonte oficial."
+    }
+  ],
+  "pesquisas": [
+    "dezembro 2026 novidade Perfil da Empresa Google OR WhatsApp Business OR Pix OR Instagram pequenas empresas",
+    "Decreto 7.962/2013 informações obrigatórias site loja virtual CNPJ endereço política de troca",
+    "Google Perfil da Empresa novidade dezembro 2026 recurso",
+    "help.instagram.com conta desativada analisar decisão empresa conta hackeada recuperar",
+    "help.instagram.com status da conta conta profissional hacker ainda realizando ações autenticação de dois fatores",
+    "Meta Central de Ajuda empresas adicionar administrador conta do Instagram portfólio empresarial acesso de pessoas recuperar"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://help.instagram.com/366993040048856",
+      "lida": true,
+      "como": "Playwright (página renderizada) + WebFetch na Central de Transparência",
+      "observacao": "Sobre contas do Instagram desabilitadas"
+    },
+    {
+      "url": "https://transparency.meta.com/pt-br/enforcement/taking-action/disabling-accounts/",
+      "lida": true,
+      "como": "Playwright (página renderizada) + WebFetch na Central de Transparência",
+      "observacao": "Desativação de contas, Central de Transparência"
+    },
+    {
+      "url": "https://help.instagram.com/149494825257596",
+      "lida": true,
+      "como": "Playwright (página renderizada) + WebFetch na Central de Transparência",
+      "observacao": "Recuperar perfil invadido"
+    },
+    {
+      "url": "https://help.instagram.com/588993474002733",
+      "lida": true,
+      "como": "Playwright (página renderizada) + WebFetch na Central de Transparência",
+      "observacao": "Conta profissional com hacker"
+    },
+    {
+      "url": "https://help.instagram.com/566810106808145",
+      "lida": true,
+      "como": "Playwright (página renderizada) + WebFetch na Central de Transparência",
+      "observacao": "Autenticação de dois fatores"
+    },
+    {
+      "url": "https://help.instagram.com/945221763907783",
+      "lida": true,
+      "como": "Playwright (página renderizada) + WebFetch na Central de Transparência",
+      "observacao": "Proteção Avançada"
+    },
+    {
+      "url": "https://help.instagram.com/670309656726033",
+      "lida": true,
+      "como": "Playwright (página renderizada) + WebFetch na Central de Transparência",
+      "observacao": "Phishing"
+    },
+    {
+      "url": "https://about.instagram.com/pt-br/blog/announcements/account-disable-policy-changes-on-instagram",
+      "lida": true,
+      "como": "Playwright (página renderizada) + WebFetch na Central de Transparência",
+      "observacao": "Anúncio de 2019 sobre política de desativação; lido, não usado no artigo por ser antigo"
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://transparency.meta.com/pt-br/enforcement/taking-action/disabling-accounts/",
+      "motivo": "curl trouxe só o esqueleto da página (renderização por JavaScript); lida depois com navegador, por isso usada"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Conta desabilitada mostra mensagem ao tentar entrar",
+      "fonte": "https://help.instagram.com/366993040048856",
+      "trecho": "Se a sua conta do Instagram tiver sido desabilitada, você verá uma mensagem sobre a desabilitação ao tentar entrar nela."
+    },
+    {
+      "afirmacao": "Pedido de análise é feito entrando no Instagram e seguindo a tela",
+      "fonte": "https://help.instagram.com/366993040048856",
+      "trecho": "Se você acha que sua conta foi desabilitada por engano, é possível solicitar a análise da decisão. Para isso, entre no Instagram e siga as instruções na tela."
+    },
+    {
+      "afirmacao": "Sem mensagem: problema de login, acesso de terceiro ou exclusão; excluída não restaura e o nome de usuário pode não voltar",
+      "fonte": "https://help.instagram.com/366993040048856",
+      "trecho": "Se a sua conta do Instagram foi excluída, não será possível restaurá-la. Você poderá criar outra conta com o mesmo endereço de email que usou antes, mas talvez não seja possível usar o mesmo nome de usuário."
+    },
+    {
+      "afirmacao": "Após 5 advertências, restrição de 30 dias ou remoção; violação grave pode desativar na primeira",
+      "fonte": "https://transparency.meta.com/pt-br/enforcement/taking-action/disabling-accounts/",
+      "trecho": "Após 5 advertências, você poderá receber restrições adicionais de 30 dias na criação de conteúdo, ou poderemos remover sua conta, dependendo da gravidade e frequência das violações."
+    },
+    {
+      "afirmacao": "Meta informa se é possível pedir outra análise",
+      "fonte": "https://transparency.meta.com/pt-br/enforcement/taking-action/disabling-accounts/",
+      "trecho": "Também informaremos se você poderá solicitar outra análise se achar que cometemos um erro."
+    },
+    {
+      "afirmacao": "Roteiro de recuperação: e-mail de security@mail.instagram.com, link para login, instagram.com/hacked, suporte pelo celular, selfie em vídeo ou e-mail/celular + tipo de aparelho",
+      "fonte": "https://help.instagram.com/149494825257596",
+      "trecho": "Pediremos que você nos ajude a identificar a sua identidade ao fornecer o endereço de email ou o número de celular cadastrado e o tipo de dispositivo usado no momento do cadastro"
+    },
+    {
+      "afirmacao": "Algumas etapas podem não estar disponíveis conforme o tipo de conta",
+      "fonte": "https://help.instagram.com/149494825257596",
+      "trecho": "Algumas destas etapas de recuperação podem não estar disponíveis para você dependendo do tipo de conta que está tentando recuperar"
+    },
+    {
+      "afirmacao": "Conta profissional: ver Pessoas no Meta Business Suite; reverter para pessoal remove gerenciadores; perde ferramentas e insights, preservados por 90 dias",
+      "fonte": "https://help.instagram.com/588993474002733",
+      "trecho": "No entanto, os dados dos seus insights serão preservados por 90 dias. Durante esse período, você pode recuperar o acesso aos dados de insights anteriores ao reverter para uma conta profissional."
+    },
+    {
+      "afirmacao": "2FA: app de autenticação recomendado (vários dispositivos), SMS, WhatsApp exige SMS; códigos de reserva",
+      "fonte": "https://help.instagram.com/566810106808145",
+      "trecho": "WhatsApp: ative o método de segurança de SMS primeiro. Depois, você poderá ativar o método de segurança do WhatsApp para receber códigos de login no WhatsApp."
+    },
+    {
+      "afirmacao": "Proteção Avançada obrigatória para algumas contas (Meta Verified para empresas, anunciantes); bloqueio se não se inscrever no prazo",
+      "fonte": "https://help.instagram.com/945221763907783",
+      "trecho": "Se não se inscrever dentro do período de carência, sua conta ficará bloqueada até você concluir a inscrição."
+    },
+    {
+      "afirmacao": "Phishing ameaça banir a conta; lista de remetentes da Meta; denúncia em phish@instagram.com",
+      "fonte": "https://help.instagram.com/670309656726033",
+      "trecho": "Você pode denunciar emails estranhos para phish@instagram.com."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu as afirmações contra o texto original: os 7 trechos e todas as citações são literais. Apontou 3 problemas médios, todos corrigidos: 'o mais provável é invasão' (generalização; trocado pelas três possibilidades da fonte), 'a maior parte dos problemas de recuperação' (afirmação sem fonte; reescrita como possibilidade) e justificativa do pedido de análise tirada da página de invasão (agora explicitado). Ajustes leves também aplicados: 'ou' em vez de 'e' na confirmação de identidade, modal em 'violação grave pode levar', títulos reais de duas fontes, 'se a tela permitir', redação da chamada da consultoria."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
