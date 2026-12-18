@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-18-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "consumidor-gov-br-pequena-empresa",
   "inicio": "2026-12-18T18:09:18-03:00",
@@ -139,6 +139,10 @@
     "observacoes": "Revisor independente (subagente) conferiu os trechos literalmente e as afirmações contra o texto das fontes: sem problema grave. Corrigido: título da seção de prazo (10 dias só para quem aderiu; lembrete dos cinco dias do decreto), 'rankings de reclamações' trocado pela descrição da fonte, frase sobre sanção incluída no corpo, inferências sem fonte suavizadas (prazo de análise, 'em geral o Procon', e-mail de notificação, chance de aceitação), requisitos e proibições descritos como na fonte."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-18T21:14:35.921Z",
+    "url": "https://blog.spolaortecnologia.com.br/consumidor-gov-br-pequena-empresa",
+    "commit": "e989996c938199c074e8c800fbe941245437077b",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
