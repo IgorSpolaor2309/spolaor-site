@@ -1,0 +1,143 @@
+{
+  "turno": "2026-12-18-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "loja-virtual-parece-golpe-o-que-o-cliente-confere",
+  "inicio": "2026-12-18T08:06:33-03:00",
+  "fim": "2026-12-18T08:12:00-03:00",
+  "motivo": "Sem novidade oficial relevante de plataforma nas buscas do dia (só cobertura secundária). Escolhido tema duradouro de loja virtual (serviço diferente do artigo anterior, automação/agendamento): o que órgãos de defesa do consumidor orientam conferir antes de comprar, transformado em lista de conferência para quem vende. O Decreto 7.962 já aparecia em outros artigos; o ângulo novo é o do consumidor (Procon-SP, Idec, NIC.br), incluindo o nome que aparece no pagamento.",
+  "temas": [
+    {
+      "tema": "Cliente desconfia da loja virtual: o que Procon-SP, Idec e NIC.br orientam conferir",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Quatro fontes abertas e lidas (decreto no Planalto e três materiais oficiais/institucionais de orientação ao consumidor); ângulo sem artigo no blog."
+    },
+    {
+      "tema": "Dados obrigatórios na loja virtual (Decreto 7.962) como checklist jurídico",
+      "notas": "utilidade 4, servico 5, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto em partes por pedido-atrasado, cliente-desistiu e vender-pelo-whatsapp; virou apoio do tema escolhido."
+    },
+    {
+      "tema": "Perfil da Empresa no Google removido continua aparecendo por um tempo",
+      "notas": "utilidade 3, servico 2, busca 3, original 3",
+      "decisao": "descartado",
+      "motivo": "Só cobertura secundária nas buscas; serviço consultoria muito repetido na semana."
+    },
+    {
+      "tema": "Loja virtual em plataforma pronta ou sob medida",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Depende de preços e planos de plataformas que exigem páginas oficiais; fica para outra execução."
+    }
+  ],
+  "pesquisas": [
+    "novidade dezembro 2026 loja virtual OR WhatsApp Business OR Google Perfil da Empresa OR Pix pequenas empresas",
+    "Google Business Profile help center update December 2026 new",
+    "WhatsApp Business app novo recurso dezembro 2026",
+    "loja virtual informações obrigatórias site CNPJ endereço decreto 7.962 o que precisa ter",
+    "gov.br Senacon OR Procon compras pela internet conferir CNPJ endereço físico loja virtual antes de comprar orientação"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "lida": true,
+      "como": "curl (HTTP/1.1) + extração de texto do HTML; WebFetch também",
+      "observacao": "Arts. 2º, 4º e 7º lidos no texto integral."
+    },
+    {
+      "url": "https://www.procon.sp.gov.br/wp-content/uploads/files/GuiadeComercioEletronico.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Edição de julho/2019 (a revisão apontou a versão mais nova; a de agosto/2017, GuiadeComercioEletronico_old.pdf, também foi lida e não é citada)."
+    },
+    {
+      "url": "https://www.procon.sp.gov.br/wp-content/uploads/files/GuiadeComercioEletronico_old.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Versão anterior (agosto/2017); substituída pela de 2019 no artigo."
+    },
+    {
+      "url": "https://idec.org.br/consultas/dicas-e-direitos/vai-fazer-compras-pela-internet-veja-dicas-para-fugir-do-mau-negocio",
+      "lida": true,
+      "como": "curl + extração de texto do HTML",
+      "observacao": "Publicado 26/11/2015, atualizado 15/02/2023."
+    },
+    {
+      "url": "https://nic.br/media/docs/publicacoes/13/pt-br/20250826084223/internet_com_responsa_compras_2edicao.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "2ª edição, revisada em 2025."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html",
+      "motivo": "HTTP 504; não usada (texto lido no Planalto)."
+    },
+    {
+      "url": "https://www.pjf.mg.gov.br/administracao_indireta/procon/material_grafico/cartilhas/arquivos/guia-comercio-eletronico.pdf",
+      "motivo": "Não aberta nesta execução; não usada."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "O decreto exige nome empresarial e CPF ou CNPJ, quando houver, em local de destaque",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "trecho": "I - nome empresarial e número de inscrição do fornecedor, quando houver, no Cadastro Nacional de Pessoas Físicas ou no Cadastro Nacional de Pessoas Jurídicas"
+    },
+    {
+      "afirmacao": "O decreto exige endereço físico e eletrônico",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "trecho": "II - endereço físico e eletrônico, e demais informações necessárias para sua localização e contato;"
+    },
+    {
+      "afirmacao": "Atendimento eletrônico com confirmação imediata e resposta em até cinco dias",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "trecho": "A manifestação do fornecedor às demandas previstas no inciso V do caput será encaminhada em até cinco dias ao consumidor."
+    },
+    {
+      "afirmacao": "Decreto pede mecanismos de segurança para pagamento e dados",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "trecho": "VII - utilizar mecanismos de segurança eficazes para pagamento e para tratamento de dados do consumidor."
+    },
+    {
+      "afirmacao": "Procon-SP orienta identificar o fornecedor e alerta para site só com celular",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/files/GuiadeComercioEletronico.pdf",
+      "trecho": "Redobre seus cuidados quando o site exibir como forma de contato apenas um telefone celular."
+    },
+    {
+      "afirmacao": "Procon-SP orienta conferir situação cadastral na Receita",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/files/GuiadeComercioEletronico.pdf",
+      "trecho": "Se a situação da empresa estiver como \"baixada\", \"cancelada\" ou \"inativa\", desista da compra."
+    },
+    {
+      "afirmacao": "Procon-SP orienta só dar dados em site https com cadeado",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/files/GuiadeComercioEletronico.pdf",
+      "trecho": "Somente forneça seus dados pessoais em sites com o endereço eletrônico iniciado pela sigla \"https\""
+    },
+    {
+      "afirmacao": "Idec orienta conferir CNPJ, endereço, contatos e reclamações",
+      "fonte": "https://idec.org.br/consultas/dicas-e-direitos/vai-fazer-compras-pela-internet-veja-dicas-para-fugir-do-mau-negocio",
+      "trecho": "Confira se o site disponibiliza informações como CNPJ, endereço físico, telefone, canais de contato direito com o consumidor (chat, e-mail e SAC). Se nenhum dado estiver disponível, desconfie."
+    },
+    {
+      "afirmacao": "NIC.br orienta conferir se CNPJ e nome no pagamento correspondem à loja",
+      "fonte": "https://nic.br/media/docs/publicacoes/13/pt-br/20250826084223/internet_com_responsa_compras_2edicao.pdf",
+      "trecho": "verifique se os dados do vendedor (CNPJ e nome da empresa) correspondem exatamente aos dados da loja"
+    },
+    {
+      "afirmacao": "NIC.br orienta digitar endereço oficial e conferir letra por letra",
+      "fonte": "https://nic.br/media/docs/publicacoes/13/pt-br/20250826084223/internet_com_responsa_compras_2edicao.pdf",
+      "trecho": "Preste muita atenção ao endereço do site, verificando letra por letra, pois golpistas usam URLs parecidas"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu as afirmações contra o texto extraído das fontes: todas confirmadas, trechos literais, links internos existentes. Correções aplicadas: guia do Procon-SP trocado pela edição de julho/2019 (mesmo texto); removida a frase 'o item que mais escapa a quem vende' (sem fonte); título passou a dizer 'Procon-SP' e 'orientam'; item da lista sobre preço/frete reescrito conforme o art. 2º; 'em geral' na frase sobre o app do banco; repetição de expressão eliminada."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

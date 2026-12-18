@@ -511,6 +511,20 @@
       "pergunta": "Avaliação negativa no Google: como responder, quando sinalizar e o que registrar do atendimento para responder com fatos (só com a ajuda oficial aberta; não repetir como-pedir-avaliacoes-no-google)",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "plataforma-de-pagamento-nome-no-pix",
+      "servico": "lojas",
+      "pergunta": "Nome que aparece no Pix ou boleto diferente do nome da loja: por que acontece com intermediadores de pagamento e como avisar o cliente (conferir na documentação oficial dos meios de pagamento antes de escrever)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "loja-virtual-perfil-consumidor-gov",
+      "servico": "consultoria",
+      "pergunta": "Consumidor.gov.br para pequenas empresas: quem pode aderir, como funciona a resposta às reclamações e prazos (só com a página oficial do consumidor.gov.br aberta)",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }
