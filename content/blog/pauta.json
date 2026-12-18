@@ -523,6 +523,13 @@
       "id": "loja-virtual-perfil-consumidor-gov",
       "servico": "consultoria",
       "pergunta": "Consumidor.gov.br para pequenas empresas: quem pode aderir, como funciona a resposta às reclamações e prazos (só com a página oficial do consumidor.gov.br aberta)",
+      "situacao": "usado",
+      "slug": "consumidor-gov-br-pequena-empresa"
+    },
+    {
+      "id": "procon-notificacao-pequena-empresa",
+      "servico": "sistemas",
+      "pergunta": "Recebi uma notificação do Procon: prazos, como responder e o que juntar do histórico do cliente (só com orientação oficial de um Procon aberta e lida)",
       "situacao": "ideia",
       "slug": null
     }

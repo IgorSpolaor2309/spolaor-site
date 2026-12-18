@@ -1,0 +1,144 @@
+{
+  "turno": "2026-12-18-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "consumidor-gov-br-pequena-empresa",
+  "inicio": "2026-12-18T18:09:18-03:00",
+  "fim": "2026-12-18T18:50:00-03:00",
+  "motivo": "Nenhuma novidade oficial de plataforma surgiu depois do turno da manhã que corrigisse ou complementasse o artigo da loja virtual (que só cita o consumidor.gov.br de passagem como lugar onde o consumidor confere reclamações). Escolhido item da pauta sobre o Consumidor.gov.br para pequenas empresas, outro assunto com valor próprio, sustentado só por páginas oficiais da plataforma (FAQ, termo de adesão). Serviço principal sistemas/consultoria, diferente do artigo da manhã (lojas/diagnóstico).",
+  "temas": [
+    {
+      "tema": "Consumidor.gov.br para pequenas empresas: quem pode aderir, requisitos e compromissos",
+      "notas": "utilidade 4, servico 3, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Páginas oficiais abertas e lidas; o critério de prioridade de adesão é pouco conhecido."
+    },
+    {
+      "tema": "Atualizar o artigo da manhã (loja-virtual-parece-golpe) com novidade",
+      "notas": "utilidade 2, servico 4, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Não houve novidade que corrigisse ou complementasse o artigo."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação de serviço agendado",
+      "notas": "utilidade 4, servico 4, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Busca só trouxe orientações genéricas (Idec, cartilhas municipais); sem fonte oficial específica lida nesta execução."
+    },
+    {
+      "tema": "Novidades de WhatsApp Business/Pix/Perfil da Empresa em dezembro de 2026",
+      "notas": "utilidade 3, servico 3, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "A busca retornou só material de 2023-2024."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business OR Google Perfil da Empresa OR Pix novidade dezembro 2026 pequenas empresas",
+    "consumidor.gov.br empresa adesão como funciona prazo resposta reclamação",
+    "política de cancelamento remarcação serviço agendado CDC Procon orientação cobrança falta"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.consumidor.gov.br/pages/conteudo/publico/1",
+      "lida": true,
+      "como": "curl + extração de texto do HTML",
+      "observacao": "Apresentação e itens 1-18."
+    },
+    {
+      "url": "https://www.consumidor.gov.br/pages/conteudo/publico/2",
+      "lida": true,
+      "como": "curl + extração de texto do HTML",
+      "observacao": "Como aderir - empresas."
+    },
+    {
+      "url": "https://www.consumidor.gov.br/pages/conteudo/publico/3",
+      "lida": true,
+      "como": "curl + extração de texto do HTML",
+      "observacao": "FAQ, itens 7, 10 e 12."
+    },
+    {
+      "url": "https://www.consumidor.gov.br/pages/conteudo/publico/41",
+      "lida": true,
+      "como": "curl + extração de texto do HTML",
+      "observacao": "Não encontrei a empresa."
+    },
+    {
+      "url": "https://www.consumidor.gov.br/pages/principal/termo-adesao-compromisso",
+      "lida": true,
+      "como": "curl + extração de texto do HTML",
+      "observacao": "Cláusulas terceira, quarta e sexta."
+    },
+    {
+      "url": "https://www.consumidor.gov.br/pages/conteudo/publico/7",
+      "lida": true,
+      "como": "curl + extração de texto do HTML",
+      "observacao": "Termos de uso (versão de 08/06/2022); não citada."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "lida": true,
+      "como": "WebFetch (curl recebeu resposta vazia do servidor)",
+      "observacao": "Art. 2º e art. 4º, V e parágrafo único."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/decreto/d8573.htm",
+      "motivo": "curl recebeu resposta vazia; não usada"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Adesão prioriza setores regulados, essenciais, alto volume e fornecedores em rankings",
+      "fonte": "https://www.consumidor.gov.br/pages/conteudo/publico/3",
+      "trecho": "atualmente a adesão de novas empresas ao Consumidor.gov.br está voltada prioritariamente às empresas dos setores regulados"
+    },
+    {
+      "afirmacao": "Requisitos: CNPJ válido, foco no consumidor final, Decreto 7.962 para e-commerce, site acessível, SAC adequado",
+      "fonte": "https://www.consumidor.gov.br/pages/conteudo/publico/3",
+      "trecho": "CNPJ válido; · Ter como foco principal o atendimento direto ao consumidor final; · Atender aos regulamentos de sua área de atuação"
+    },
+    {
+      "afirmacao": "Resposta em até 10 dias, acompanhamento diário",
+      "fonte": "https://www.consumidor.gov.br/pages/conteudo/publico/2",
+      "trecho": "Acessar diariamente o sistema para acompanhar as reclamações recebidas; Analisar as demandas registradas; Apresentar resposta no prazo de até 10 (dez) dias."
+    },
+    {
+      "afirmacao": "Consumidor tem 20 dias para avaliar, nota 1 a 5",
+      "fonte": "https://www.consumidor.gov.br/pages/conteudo/publico/1",
+      "trecho": "o consumidor tem até 20 dias para avaliar se a sua reclamação foi Resolvida ou Não Resolvida"
+    },
+    {
+      "afirmacao": "Prazo não é suspenso por pedido de informação complementar",
+      "fonte": "https://www.consumidor.gov.br/pages/principal/termo-adesao-compromisso",
+      "trecho": "O prazo de resposta não será suspenso pela solicitação de informação complementar"
+    },
+    {
+      "afirmacao": "Pedido de recusa analisado em até 15 dias",
+      "fonte": "https://www.consumidor.gov.br/pages/conteudo/publico/3",
+      "trecho": "a empresa poderá recusar a reclamação, que será analisada pelo órgão gestor responsável num prazo de até 15 dias"
+    },
+    {
+      "afirmacao": "Sem sanção individual direta; dados podem embasar medidas coletivas",
+      "fonte": "https://www.consumidor.gov.br/pages/conteudo/publico/1",
+      "trecho": "De forma individual, não está prevista nenhuma medida ou sanção direta à empresa que não resolver a reclamação do consumidor."
+    },
+    {
+      "afirmacao": "Consumidor que não encontra a empresa é orientado a procurar Procons e pode sugerir cadastro, sem garantia",
+      "fonte": "https://www.consumidor.gov.br/pages/conteudo/publico/41",
+      "trecho": "não é possível estipular se em algum momento a empresa indicada estará apta a receber reclamações por meio do site"
+    },
+    {
+      "afirmacao": "Decreto 7.962: resposta ao consumidor em até cinco dias",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "trecho": "A manifestação do fornecedor às demandas previstas no inciso V do caput será encaminhada em até cinco dias ao consumidor."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu os trechos literalmente e as afirmações contra o texto das fontes: sem problema grave. Corrigido: título da seção de prazo (10 dias só para quem aderiu; lembrete dos cinco dias do decreto), 'rankings de reclamações' trocado pela descrição da fonte, frase sobre sanção incluída no corpo, inferências sem fonte suavizadas (prazo de análise, 'em geral o Procon', e-mail de notificação, chance de aceitação), requisitos e proibições descritos como na fonte."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
