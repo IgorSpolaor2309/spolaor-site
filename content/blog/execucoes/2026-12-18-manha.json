@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-18-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "loja-virtual-parece-golpe-o-que-o-cliente-confere",
   "inicio": "2026-12-18T08:06:33-03:00",
@@ -138,6 +138,10 @@
     "observacoes": "Revisor independente (subagente) conferiu as afirmações contra o texto extraído das fontes: todas confirmadas, trechos literais, links internos existentes. Correções aplicadas: guia do Procon-SP trocado pela edição de julho/2019 (mesmo texto); removida a frase 'o item que mais escapa a quem vende' (sem fonte); título passou a dizer 'Procon-SP' e 'orientam'; item da lista sobre preço/frete reescrito conforme o art. 2º; 'em geral' na frase sobre o app do banco; repetição de expressão eliminada."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-18T11:13:03.501Z",
+    "url": "https://blog.spolaortecnologia.com.br/loja-virtual-parece-golpe-o-que-o-cliente-confere",
+    "commit": "4ecb1436551501ca4c7a1ec18342d43d47b6c3fc",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
