@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-21-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "avaliacao-negativa-no-google-responder-ou-denunciar",
   "inicio": "2026-12-21T18:09:09-03:00",
@@ -188,6 +188,10 @@
     "observacoes": "Revisor independente (subagente) conferiu as 12 afirmações contra o texto das fontes e os trechos do front matter: aprovado com correções. Corrigidos: generalização sobre crítica que 'continua publicada' (agora 'de forma respeitosa... em geral'); incluídos na lista os itens alegações infundadas e declarações falsas; 'mais aparecem' trocado por 'mais interessam'; conflito de interesses como 'pode se enquadrar'; frase sobre resposta x silêncio apoiada na dica oficial e marcada como avaliação própria; dicas de resposta descritas como gerais e específicas, com 'pessoalmente'; lista do que deixar fora marcada como leitura própria; tirado 'em segundos'; exemplo unificado (gerente); retirada a terceira chamada (contato) para ficar em duas; 'ajudam a receber menos críticas' trocado por formulação sem promessa."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-21T21:14:41.036Z",
+    "url": "https://blog.spolaortecnologia.com.br/avaliacao-negativa-no-google-responder-ou-denunciar",
+    "commit": "bac23b7a3b96b46f047fcec898db5c291edde0de",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
