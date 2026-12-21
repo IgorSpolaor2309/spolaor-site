@@ -509,8 +509,8 @@
       "id": "responder-avaliacao-negativa-google",
       "servico": "sistemas",
       "pergunta": "Avaliação negativa no Google: como responder, quando sinalizar e o que registrar do atendimento para responder com fatos (só com a ajuda oficial aberta; não repetir como-pedir-avaliacoes-no-google)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "avaliacao-negativa-no-google-responder-ou-denunciar"
     },
     {
       "id": "plataforma-de-pagamento-nome-no-pix",
@@ -544,6 +544,13 @@
       "id": "fornecedor-incidente-clausula-contrato",
       "servico": "sistemas",
       "pergunta": "Contrato com fornecedor de sistema ou loja: o que prever sobre aviso de incidente de segurança e acesso aos dados (conferir na ANPD e no Guia de agentes de tratamento antes de escrever)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "extorsao-avaliacoes-negativas-google",
+      "servico": "consultoria",
+      "pergunta": "Golpe de extorsão com avaliações negativas no Perfil da Empresa: como reconhecer e denunciar (só com a página oficial do Google sobre extorsão aberta e lida)",
       "situacao": "ideia",
       "slug": null
     }

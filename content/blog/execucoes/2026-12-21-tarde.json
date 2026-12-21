@@ -1,0 +1,193 @@
+{
+  "turno": "2026-12-21-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "avaliacao-negativa-no-google-responder-ou-denunciar",
+  "inicio": "2026-12-21T18:09:09-03:00",
+  "fim": "2026-12-21T18:13:34-03:00",
+  "motivo": "Não houve novidade que corrigisse ou complementasse o artigo da manhã (vazamento de dados/LGPD): a busca trouxe só números de imprensa sobre comunicados à ANPD, sem mudança de regra. Escolhido item da pauta (responder-avaliacao-negativa-google): dúvida frequente de operação, com ajuda oficial do Google aberta e lida; ângulo novo (denúncia x resposta, contestação única, registro do atendimento, privacidade) em relação a como-pedir-avaliacoes-no-google. Serviço principal sistemas (manhã: consultoria).",
+  "temas": [
+    {
+      "tema": "Avaliação negativa no Google: quando responder, quando denunciar, o que juntar",
+      "notas": "utilidade 5, servico 3, busca 5, original 3",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais lidas; não repete o artigo de pedir avaliações."
+    },
+    {
+      "tema": "Atualizar o artigo da manhã com o volume de comunicados de incidentes à ANPD em 2026",
+      "notas": "utilidade 2, servico 2, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Só imprensa (Teletime, Convergência Digital); não muda o que a empresa deve fazer; não é correção nem complemento útil."
+    },
+    {
+      "tema": "Loja virtual em plataforma pronta ou sob medida (pauta loja-plataforma-ou-propria)",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "descartado",
+      "motivo": "Tema duradouro, mas pede fontes de preço/condição de plataformas não abertas nesta execução; fica para outro turno."
+    },
+    {
+      "tema": "Agendar por mensagem: quando migrar para agendamento online (pauta agenda-por-mensagem)",
+      "notas": "utilidade 4, servico 5, busca 3, original 3",
+      "decisao": "descartado",
+      "motivo": "Sem fonte oficial que sustente afirmações além de opinião; fica na pauta."
+    }
+  ],
+  "pesquisas": [
+    "ANPD incidente de segurança novidade dezembro 2026",
+    "Google Perfil da Empresa avaliações novidade dezembro 2026 responder avaliação",
+    "responder avaliação negativa Perfil da Empresa Google ajuda oficial denunciar avaliação"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/4596773?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Denúncia, status, contestação única, extorsão, spam automático."
+    },
+    {
+      "url": "https://support.google.com/business/answer/3474050?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Responder, análise da resposta, notificação, editar/excluir."
+    },
+    {
+      "url": "https://support.google.com/business/answer/3474122?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Dicas de resposta e para avaliações negativas."
+    },
+    {
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Lista de conteúdo proibido e o que é permitido."
+    },
+    {
+      "url": "https://support.google.com/business/answer/14509283?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Proteção do perfil; não usada no texto."
+    },
+    {
+      "url": "https://support.google.com/contributionpolicy/answer/7445749?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Denunciar ou corrigir conteúdo; não usada no texto."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "lida": true,
+      "como": "WebFetch (curl devolveu resposta vazia)",
+      "observacao": "Art. 5º, II (dado de saúde é sensível)."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://teletime.com.br/16/12/2026/incidentes-anpd-2026/",
+      "motivo": "Só apareceu na busca; não aberta e não usada."
+    },
+    {
+      "url": "https://convergenciadigital.com.br/governo/anpd-com-ia-em-expansao-comunicados-de-incidentes-de-seguranca-cresceram-150-em-12-meses/",
+      "motivo": "Só apareceu na busca; não aberta e não usada."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Só avaliações que violam as políticas podem ser removidas; não denunciar por discordar",
+      "fonte": "https://support.google.com/business/answer/4596773?hl=pt-BR",
+      "trecho": "Você pode denunciar qualquer avaliação, mas somente as que violam as políticas do Google podem ser removidas."
+    },
+    {
+      "afirmacao": "Google não se envolve em conflitos entre empresas e clientes",
+      "fonte": "https://support.google.com/business/answer/4596773?hl=pt-BR",
+      "trecho": "O Google não se envolve em conflitos entre empresas e clientes."
+    },
+    {
+      "afirmacao": "Política permite experiências negativas descritas com respeito",
+      "fonte": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "trecho": "Permitimos conteúdo que descreva experiências negativas de maneira respeitosa."
+    },
+    {
+      "afirmacao": "Conflito de interesses (emprego, contrato, concorrentes, família)",
+      "fonte": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "trecho": "Um conflito de interesses pode incluir emprego atual ou anterior, um relacionamento contratual ou de consultoria ou outras afiliações profissionais ou pessoais que demonstrem um conflito de interesses. (como concorrentes do setor, relações familiares etc.)."
+    },
+    {
+      "afirmacao": "Alegações infundadas e declarações falsas são proibidas",
+      "fonte": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "trecho": "Alegações infundadas de comportamento antiético ou irregularidades criminais."
+    },
+    {
+      "afirmacao": "Conteúdo sem relação com o tema não é permitido",
+      "fonte": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "trecho": "Não permitimos conteúdo com comentários gerais, políticos ou sociais ou reclamações pessoais."
+    },
+    {
+      "afirmacao": "Análise da denúncia leva vários dias; status na ferramenta",
+      "fonte": "https://support.google.com/business/answer/4596773?hl=pt-BR",
+      "trecho": "A avaliação normalmente leva vários dias. Dica: você pode verificar o status da sua denúncia na ferramenta de gerenciamento de avaliações."
+    },
+    {
+      "afirmacao": "Contestação única; até 10 itens",
+      "fonte": "https://support.google.com/business/answer/4596773?hl=pt-BR",
+      "trecho": "Se uma avaliação sinalizada não se qualificar para remoção, envie apenas uma contestação. [...] É possível selecionar até 10 itens."
+    },
+    {
+      "afirmacao": "Detecção automática de spam pode remover avaliações legítimas",
+      "fonte": "https://support.google.com/business/answer/4596773?hl=pt-BR",
+      "trecho": "Às vezes, o sistema também pode remover avaliações legítimas por engano. Se isso acontecer, fale com o suporte para receber ajuda."
+    },
+    {
+      "afirmacao": "Verificar registros sobre o avaliador e a visita",
+      "fonte": "https://support.google.com/business/answer/3474122?hl=pt-BR",
+      "trecho": "Descubra por que o avaliador teve uma experiência negativa: verifique seus registros sobre o avaliador e a visita dele."
+    },
+    {
+      "afirmacao": "Admitir erros sem se responsabilizar pelo que está fora do controle",
+      "fonte": "https://support.google.com/business/answer/3474122?hl=pt-BR",
+      "trecho": "admita os erros cometidos, mas não se responsabilize por coisas que estão fora do seu controle."
+    },
+    {
+      "afirmacao": "Responder exige empresa verificada",
+      "fonte": "https://support.google.com/business/answer/3474050?hl=pt-BR",
+      "trecho": "Antes de responder às avaliações, você precisa verificar sua empresa no seu Perfil."
+    },
+    {
+      "afirmacao": "Análise da resposta: até 10 minutos, às vezes até 30 dias",
+      "fonte": "https://support.google.com/business/answer/3474050?hl=pt-BR",
+      "trecho": "As respostas geralmente levam até 10 minutos para serem analisadas, mas, às vezes, esse processo pode levar até 30 dias."
+    },
+    {
+      "afirmacao": "Resposta pública em nome da empresa, sem nome pessoal",
+      "fonte": "https://support.google.com/business/answer/3474050?hl=pt-BR",
+      "trecho": "Ela vai aparecer como se a sua empresa tivesse respondido, e seu nome pessoal não será mostrado."
+    },
+    {
+      "afirmacao": "Cliente notificado e pode mudar a avaliação",
+      "fonte": "https://support.google.com/business/answer/3474050?hl=pt-BR",
+      "trecho": "a pessoa que escreveu a avaliação recebe uma notificação quando você responde. Os clientes ainda podem mudar a avaliação depois de ler sua resposta."
+    },
+    {
+      "afirmacao": "Nunca compartilhar informações particulares do avaliador",
+      "fonte": "https://support.google.com/business/answer/3474122?hl=pt-BR",
+      "trecho": "nunca compartilhe informações particulares do avaliador nem faça ataques pessoais."
+    },
+    {
+      "afirmacao": "Dado de saúde é dado pessoal sensível",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "trecho": "dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural"
+    },
+    {
+      "afirmacao": "Proibido oferecer incentivo pela remoção de avaliação negativa",
+      "fonte": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+      "trecho": "Ofereçam incentivos, como pagamento, descontos, produtos e/ou serviços sem custos financeiros, em troca da publicação de qualquer avaliação ou revisão ou da remoção de uma avaliação negativa."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu as 12 afirmações contra o texto das fontes e os trechos do front matter: aprovado com correções. Corrigidos: generalização sobre crítica que 'continua publicada' (agora 'de forma respeitosa... em geral'); incluídos na lista os itens alegações infundadas e declarações falsas; 'mais aparecem' trocado por 'mais interessam'; conflito de interesses como 'pode se enquadrar'; frase sobre resposta x silêncio apoiada na dica oficial e marcada como avaliação própria; dicas de resposta descritas como gerais e específicas, com 'pessoalmente'; lista do que deixar fora marcada como leitura própria; tirado 'em segundos'; exemplo unificado (gerente); retirada a terceira chamada (contato) para ficar em duas; 'ajudam a receber menos críticas' trocado por formulação sem promessa."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
