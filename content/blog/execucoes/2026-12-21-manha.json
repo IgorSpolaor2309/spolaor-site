@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-21-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "vazamento-de-dados-de-clientes-o-que-fazer-lgpd",
   "inicio": "2026-12-21T08:06:29-03:00",
@@ -202,6 +202,10 @@
     "observacoes": "Revisor independente (subagente) conferiu as afirmações contra o texto das fontes: aprovado com correções. Corrigidos: alcance de 'dados anonimizados' (somente anonimizados ou não identificáveis); relação da obrigação com prejuízo a direitos E tipos de dados; exemplo da clínica com hipótese explícita sobre dado de saúde e aviso de possível alto risco; ressalva do art. 8º esclarecida; MEI na definição; lista aberta de critérios de risco; criptografia (não bloqueio de tela) como exemplo da ANPD; título da fonte; regência; 'itens acima' em vez de 'sete itens'; registro de incidentes não comunicados apresentado como recomendação."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-21T11:14:49.557Z",
+    "url": "https://blog.spolaortecnologia.com.br/vazamento-de-dados-de-clientes-o-que-fazer-lgpd",
+    "commit": "1502c79e15d3cf37bbea7bfd582096d372684ba1",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
