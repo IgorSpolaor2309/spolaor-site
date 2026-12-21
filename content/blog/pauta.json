@@ -532,6 +532,20 @@
       "pergunta": "Recebi uma notificação do Procon: prazos, como responder e o que juntar do histórico do cliente (só com orientação oficial de um Procon aberta e lida)",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "incidente-seguranca-dados-clientes",
+      "servico": "consultoria",
+      "pergunta": "Vazaram dados de clientes: quando comunicar à ANPD e aos clientes e em que prazo",
+      "situacao": "usado",
+      "slug": "vazamento-de-dados-de-clientes-o-que-fazer-lgpd"
+    },
+    {
+      "id": "fornecedor-incidente-clausula-contrato",
+      "servico": "sistemas",
+      "pergunta": "Contrato com fornecedor de sistema ou loja: o que prever sobre aviso de incidente de segurança e acesso aos dados (conferir na ANPD e no Guia de agentes de tratamento antes de escrever)",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }

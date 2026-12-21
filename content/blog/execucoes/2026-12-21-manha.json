@@ -1,0 +1,207 @@
+{
+  "turno": "2026-12-21-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "vazamento-de-dados-de-clientes-o-que-fazer-lgpd",
+  "inicio": "2026-12-21T08:06:29-03:00",
+  "fim": "2026-12-21T08:13:48-03:00",
+  "motivo": "Dúvida de operação sem artigo nem pauta no blog (o que fazer quando dados de clientes vazam), com fontes oficiais abertas (ANPD, Resolução CD/ANPD 2/2022, LGPD) e prazo curto que a pequena empresa costuma desconhecer. Serviço principal (consultoria) diferente do artigo anterior (sistemas).",
+  "temas": [
+    {
+      "tema": "Incidente de segurança/vazamento de dados de clientes: quando comunicar à ANPD e aos clientes, prazo da pequena empresa",
+      "notas": "utilidade 5, servico 4, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Sem cobertura no blog; fontes oficiais lidas."
+    },
+    {
+      "tema": "Perguntas e respostas do Perfil da Empresa no Google substituídas por IA (pauta perguntas-respostas-perfil-google)",
+      "notas": "utilidade 3, servico 3, busca 4, original 3",
+      "decisao": "descartado",
+      "motivo": "A página oficial de ajuda aberta (support.google.com/maps/answer/7421661) ainda descreve o recurso antigo; a descontinuação só aparece em sites de terceiros. Sem fonte oficial, não entra."
+    },
+    {
+      "tema": "Política de cancelamento/remarcação em serviço com hora marcada (pauta politica-cancelamento-servico-agendado)",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Grande sobreposição com sinal-por-pix-horario-marcado e como-reduzir-faltas-horario-marcado."
+    },
+    {
+      "tema": "Informações obrigatórias da loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 4, busca 4, original 2",
+      "decisao": "descartado",
+      "motivo": "Já coberto em loja-virtual-parece-golpe-o-que-o-cliente-confere (18/12) e artigos de lojas; lojas foi serviço de 18/12."
+    },
+    {
+      "tema": "Resolução BCB 587/2026 (Pix: conta-salário, cobrança híbrida)",
+      "notas": "utilidade 3, servico 3, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "Já tratado em boleto-e-pix-no-mesmo-documento-cobranca-hibrida e pix-automatico-mensalidade."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business Google Perfil da Empresa novidade dezembro 2026 pequenas empresas",
+    "política de cancelamento agendamento cliente faltou cobrar taxa CDC Procon orientação",
+    "Decreto 7.962/2013 informações obrigatórias loja virtual CNPJ endereço site",
+    "Google Business Profile questions and answers discontinued Ask Maps help support.google.com",
+    "Banco Central Pix novidade dezembro 2026 lojistas empresas (extended)",
+    "Resolução CD/ANPD nº 15 2024 regulamento comunicação de incidente de segurança três dias úteis pequeno porte prazo em dobro"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Página oficial; base de prazo, critérios, conteúdo da comunicação e procedimento."
+    },
+    {
+      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Texto compilado; art. 14, II com redação da Res. 15/2024."
+    },
+    {
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-aprova-o-regulamento-de-comunicacao-de-incidente-de-seguranca",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Registro por 5 anos; tipos de dados relacionados à obrigação."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "lida": true,
+      "como": "curl + extração de texto (cp1252)",
+      "observacao": "Arts. 5º II, 46 e 48."
+    },
+    {
+      "url": "https://whatsappbusiness.com/policy/",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Pesquisa de pauta; não usada (tema já coberto)."
+    },
+    {
+      "url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=587",
+      "lida": true,
+      "como": "curl (API de normativos do BCB)",
+      "observacao": "Pesquisa de pauta; não usada (já coberta)."
+    },
+    {
+      "url": "https://support.google.com/maps/answer/7421661?hl=pt-BR",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Não confirma a descontinuação de perguntas e respostas; tema descartado."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024",
+      "motivo": "DOU devolveu página sem o texto (curl), 502 (WebFetch) e 403 (navegador). O texto da Res. 15 não foi lido; o artigo usa só o que a página oficial da ANPD e a Res. 2 compilada dizem sobre ela."
+    },
+    {
+      "url": "https://web.archive.org/web/20260322193818/https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024",
+      "motivo": "Conexão recusada; não usada."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Controlador comunica à ANPD e ao titular incidente que possa acarretar risco ou dano relevante",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "trecho": "Art. 48. O controlador deverá comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares."
+    },
+    {
+      "afirmacao": "Prazo geral de três dias úteis",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "a comunicação à ANPD e ao(s) titular(es) deverá ser realizada pelo controlador no prazo de três (3) dias úteis, ressalvada a existência de prazo para comunicação previsto em legislação específica."
+    },
+    {
+      "afirmacao": "Pequeno porte tem prazo em dobro (seis dias úteis)",
+      "fonte": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022",
+      "trecho": "Art. 14. Aos agentes de tratamento de pequeno porte será concedido prazo em dobro: [...] II - no caso da comunicação, à ANPD e ao titular, da ocorrência de incidente de segurança"
+    },
+    {
+      "afirmacao": "Exclusões do benefício (alto risco, receita acima do limite, grupo econômico)",
+      "fonte": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022",
+      "trecho": "Art. 3º Não poderão se beneficiar do tratamento jurídico diferenciado previsto neste Regulamento os agentes de tratamento de pequeno porte que: I - realizem tratamento de alto risco para os titulares, ressalvada a hipótese prevista no art. 8º"
+    },
+    {
+      "afirmacao": "MEI incluído na definição",
+      "fonte": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022",
+      "trecho": "incluído o microempreendedor individual"
+    },
+    {
+      "afirmacao": "Uso de dados sensíveis é critério específico de alto risco",
+      "fonte": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022",
+      "trecho": "d) utilização de dados pessoais sensíveis ou de dados pessoais de crianças, de adolescentes e de idosos."
+    },
+    {
+      "afirmacao": "Exemplos de incidente; inclui perda e indisponibilidade",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "Os incidentes de segurança não se restringem às violações da confidencialidade, abrangem também eventos de perda ou indisponibilidade dados pessoais."
+    },
+    {
+      "afirmacao": "Vulnerabilidade não explorada não é incidente",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "A mera existência de uma vulnerabilidade em um sistema de informação não constitui um incidente de segurança."
+    },
+    {
+      "afirmacao": "Três critérios cumulativos",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "Um incidente precisa ser comunicado se atender, cumulativamente, aos seguintes critérios: Tenha a ocorrência confirmada pelo agente. Envolva dados pessoais sujeitos à LGPD. Possa acarretar risco ou dano relevante aos titulares dos dados."
+    },
+    {
+      "afirmacao": "Roubo de aparelho pode ou não gerar risco; criptografia pesa",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "Um incidente de roubo de um dispositivo eletrônico, por exemplo, pode ou não ser capaz de causar um risco relevante aos titulares de dados."
+    },
+    {
+      "afirmacao": "Obrigação relacionada a prejuízo a direitos e a tipos de dados",
+      "fonte": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-aprova-o-regulamento-de-comunicacao-de-incidente-de-seguranca",
+      "trecho": "A obrigatoriedade está diretamente relacionada ao possível prejuízo a interesses e direitos fundamentais dos titulares e ao envolvimento de dados pessoais sensíveis, de menores de idade, financeiros, de autenticação em sistema, protegidos por sigilo ou tratados em larga escala."
+    },
+    {
+      "afirmacao": "Operador avisa o controlador sem demora; obrigação de comunicar é do controlador",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "Quando um incidente de segurança ocorre, o operador deverá informar o fato, sem demora injustificada, ao controlador dos dados."
+    },
+    {
+      "afirmacao": "Comunicação preliminar complementada em 20 dias úteis",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "as informações poderão ser complementadas, de maneira fundamentada, no prazo de vinte dias úteis, a contar da data da comunicação."
+    },
+    {
+      "afirmacao": "Demora injustificada sujeita a sanções",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "A demora injustificada na comunicação de incidente de segurança que possa causar risco ou dano relevante aos titulares pode sujeitar os agentes às sanções administrativas previstas na LGPD."
+    },
+    {
+      "afirmacao": "Meios de comunicação ao titular",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "Pode ser realizada por quaisquer meios tais como e-mail, SMS, carta ou mensagem eletrônica e, preferencialmente, através do canal já habitualmente utilizado pelo agente para se comunicar com o titular."
+    },
+    {
+      "afirmacao": "Comunicação pelo SEI da ANPD; canal exclusivo do controlador",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "A Comunicação de Incidente de Segurança se destina exclusivamente aos controladores de dados pessoais."
+    },
+    {
+      "afirmacao": "Registro dos incidentes por ao menos cinco anos",
+      "fonte": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-aprova-o-regulamento-de-comunicacao-de-incidente-de-seguranca",
+      "trecho": "O normativo traz, também, a obrigatoriedade de manter o registro dos incidentes de segurança com dados pessoais por ao menos cinco anos."
+    },
+    {
+      "afirmacao": "Dado de saúde é dado sensível",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "trecho": "dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural"
+    },
+    {
+      "afirmacao": "Dever de adotar medidas de segurança",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "trecho": "Art. 46. Os agentes de tratamento devem adotar medidas de segurança, técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu as afirmações contra o texto das fontes: aprovado com correções. Corrigidos: alcance de 'dados anonimizados' (somente anonimizados ou não identificáveis); relação da obrigação com prejuízo a direitos E tipos de dados; exemplo da clínica com hipótese explícita sobre dado de saúde e aviso de possível alto risco; ressalva do art. 8º esclarecida; MEI na definição; lista aberta de critérios de risco; criptografia (não bloqueio de tela) como exemplo da ANPD; título da fonte; regência; 'itens acima' em vez de 'sete itens'; registro de incidentes não comunicados apresentado como recomendação."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
