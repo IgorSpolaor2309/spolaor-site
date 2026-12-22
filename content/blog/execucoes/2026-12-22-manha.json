@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-22-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "lista-de-transmissao-whatsapp-business-quem-recebe-e-quanto-custa",
   "inicio": "2026-12-22T08:06:37-03:00",
@@ -195,6 +195,10 @@
     "observacoes": "Subagente conferiu contra o texto das fontes. Grave: limites de 256 contatos e de uso só no celular vinham da página do WhatsApp comum e estavam atribuídos ao Business; corrigido com atribuição e ressalva. Ajustes feitos: removidos 'o app não avisa' e 'não tem custo por mensagem' (sem fonte); limite de 35 mensagens sem afirmar que não vale no Business; mencionadas as mensagens gratuitas; 'no momento' na incompatibilidade com a API; ilustração trocada (loja de roupas já usada) e relação suspensão-bloqueios corrigida; generalização marcada como opinião; ordem dos trechos das fontes ajustada à do original; data de publicação ajustada ao horário real."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-22T11:14:56.698Z",
+    "url": "https://blog.spolaortecnologia.com.br/lista-de-transmissao-whatsapp-business-quem-recebe-e-quanto-custa",
+    "commit": "cc719b28697227fc1f1e171c40d2eb7aa9e5be23",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
