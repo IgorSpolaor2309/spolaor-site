@@ -341,8 +341,8 @@
       "id": "listas-de-transmissao-whatsapp-alternativas",
       "servico": "automacao",
       "pergunta": "Listas de transmissão do WhatsApp Business: limites, quem recebe e o que usar quando o número for ligado a um sistema (conferir na ajuda oficial do WhatsApp)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "lista-de-transmissao-whatsapp-business-quem-recebe-e-quanto-custa"
     },
     {
       "id": "acessibilidade-site-pequena-empresa",
@@ -383,8 +383,8 @@
       "id": "transmissoes-whatsapp-business-limite",
       "servico": "atendimento",
       "pergunta": "Transmissões no WhatsApp Business: limite mensal e cobrança por mensagem extra (só publicar com a página oficial da Central de Ajuda do WhatsApp aberta; em 09/12/2026 só havia blogs de terceiros com números divergentes)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "lista-de-transmissao-whatsapp-business-quem-recebe-e-quanto-custa"
     },
     {
       "id": "cobranca-de-falta-horario-marcado",
@@ -551,6 +551,13 @@
       "id": "extorsao-avaliacoes-negativas-google",
       "servico": "consultoria",
       "pergunta": "Golpe de extorsão com avaliações negativas no Perfil da Empresa: como reconhecer e denunciar (só com a página oficial do Google sobre extorsão aberta e lida)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "provedores-agendamento-perfil-google-dezembro",
+      "servico": "agendamento",
+      "pergunta": "Controle de quais provedores de agendamento e reserva aparecem no Perfil da Empresa (boletim do Google de dezembro de 2026): se a ajuda oficial 6218037 mudar além do que já foi coberto em 02/12, atualizar o artigo botao-agendar-perfil-da-empresa-google",
       "situacao": "ideia",
       "slug": null
     }

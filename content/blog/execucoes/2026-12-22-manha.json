@@ -1,0 +1,200 @@
+{
+  "turno": "2026-12-22-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "lista-de-transmissao-whatsapp-business-quem-recebe-e-quanto-custa",
+  "inicio": "2026-12-22T08:06:37-03:00",
+  "fim": "2026-12-22T08:16:00-03:00",
+  "motivo": "Dúvida recorrente de quem usa o WhatsApp Business (por que parte dos clientes não recebe a lista, quando o envio passa a ser pago, limite e suspensão). O tema estava adiado desde 07/12 por falta de página oficial; nesta execução as páginas da Central de Ajuda do WhatsApp abriram (renderizadas em navegador) e sustentam o texto. Serviço principal (atendimento) diferente do artigo anterior (sistemas).",
+  "temas": [
+    {
+      "tema": "Lista de transmissão x transmissão comercial no WhatsApp Business: quem recebe, custo, limite e suspensão",
+      "notas": "utilidade 5, servico 4, busca 5, original 4",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; páginas oficiais abertas e lidas; complementa sem repetir os artigos de mensagem programada e de pedido de saída das promoções."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação para serviço com hora marcada",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Sobreposição com o artigo sinal-por-pix-horario-marcado; a busca só trouxe cartilhas municipais indiretas."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 4, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto em loja-virtual-parece-golpe-o-que-o-cliente-confere e nos artigos de arrependimento e prazo de entrega."
+    },
+    {
+      "tema": "Escolher quais provedores de agendamento aparecem no Perfil da Empresa (boletim do Google de dezembro)",
+      "notas": "utilidade 3, servico 4, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "A chave para ocultar provedor já foi acrescentada ao artigo botao-agendar-perfil-da-empresa-google em 02/12/2026; anotado na pauta para acompanhar."
+    }
+  ],
+  "pesquisas": [
+    "dezembro 2026 novidade WhatsApp Business Instagram Google Perfil da Empresa pequenas empresas Brasil",
+    "Google Business Profile new feature December 2026 (extended)",
+    "agendamento online clínica salão o que muda 2026 Pix Banco Central novidade dezembro",
+    "Decreto 7.962/2013 informações obrigatórias loja virtual CNPJ endereço site",
+    "política de cancelamento horário marcado CDC multa por falta Procon orientação",
+    "WhatsApp Business transmissões limite mensal mensagens (faq.whatsapp.com)",
+    "Perfil da Empresa Google perguntas e respostas removido Ajuda Perfil da Empresa (support.google.com)"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://faq.whatsapp.com/653415899610349/?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (Chromium) renderizando a página e extraindo o texto",
+      "observacao": "curl trazia só o título; conteúdo gerado por JavaScript."
+    },
+    {
+      "url": "https://faq.whatsapp.com/861663048350950/?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (Chromium) renderizando a página e extraindo o texto",
+      "observacao": "curl trazia só o título; conteúdo gerado por JavaScript."
+    },
+    {
+      "url": "https://faq.whatsapp.com/1176325363861991/?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (Chromium) renderizando a página e extraindo o texto",
+      "observacao": "curl trazia só o título; conteúdo gerado por JavaScript."
+    },
+    {
+      "url": "https://faq.whatsapp.com/1524953031793983/?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (Chromium) renderizando a página e extraindo o texto",
+      "observacao": "curl trazia só o título; conteúdo gerado por JavaScript."
+    },
+    {
+      "url": "https://faq.whatsapp.com/1711086883148106/?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (Chromium) renderizando a página e extraindo o texto",
+      "observacao": "curl trazia só o título; conteúdo gerado por JavaScript."
+    },
+    {
+      "url": "https://faq.whatsapp.com/1292040101885723/?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (Chromium) renderizando a página e extraindo o texto",
+      "observacao": "curl trazia só o título; conteúdo gerado por JavaScript."
+    },
+    {
+      "url": "https://faq.whatsapp.com/1356785542323967/?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (Chromium) renderizando a página e extraindo o texto",
+      "observacao": "curl trazia só o título; conteúdo gerado por JavaScript."
+    },
+    {
+      "url": "https://faq.whatsapp.com/1929088107774985/?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (Chromium) renderizando a página e extraindo o texto",
+      "observacao": "curl trazia só o título; conteúdo gerado por JavaScript."
+    },
+    {
+      "url": "https://faq.whatsapp.com/1800502557189664/?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (Chromium) renderizando a página e extraindo o texto",
+      "observacao": "curl trazia só o título; conteúdo gerado por JavaScript."
+    },
+    {
+      "url": "https://faq.whatsapp.com/1655751878365653/?locale=pt_BR",
+      "lida": true,
+      "como": "Playwright (Chromium) renderizando a página e extraindo o texto",
+      "observacao": "curl trazia só o título; conteúdo gerado por JavaScript."
+    },
+    {
+      "url": "https://www.facebook.com/legal/business-broadcasts",
+      "lida": true,
+      "como": "Playwright (Chromium)",
+      "observacao": "Termos da Meta, última atualização 21/07/2025."
+    },
+    {
+      "url": "https://ppc.land/google-hands-local-businesses-the-off-switch-for-their-booking-partners/",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Usada só para avaliar o tema de provedores de agendamento; não citada."
+    },
+    {
+      "url": "https://support.google.com/business/answer/6218037?hl=pt-BR",
+      "lida": true,
+      "como": "curl",
+      "observacao": "Conferência de que o tema já estava coberto; não citada."
+    },
+    {
+      "url": "Tabela de tarifas em BRL (CSV ligado em faq.whatsapp.com/1356785542323967)",
+      "lida": true,
+      "como": "Playwright (request)",
+      "observacao": "O arquivo é a tabela da Plataforma do WhatsApp Business; não ficou claro que se aplica às transmissões comerciais do app, então nenhum preço entrou no artigo."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://support.google.com/business/thread/480040343",
+      "motivo": "WebFetch não trouxe o corpo da postagem; não usada."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Lista comum só chega a quem salvou o número da empresa; para alcançar os demais, a Central indica mensagem de marketing",
+      "fonte": "https://faq.whatsapp.com/653415899610349/?locale=pt_BR",
+      "trecho": "apenas as pessoas que têm seu número de telefone salvo na agenda do celular receberão mensagens enviadas na lista de transmissão. [...] Para alcançar clientes que não têm seu número salvo na agenda do celular, transforme sua lista de transmissão em uma mensagem de marketing."
+    },
+    {
+      "afirmacao": "No WhatsApp comum: até 256 contatos por lista e sem uso em Windows, Mac ou Web (atribuído à página do app comum)",
+      "fonte": "https://faq.whatsapp.com/861663048350950/?locale=pt_BR",
+      "trecho": "não é possível usar as listas de transmissão no WhatsApp para Windows ou Mac nem no WhatsApp Web. [...] Você pode criar quantas lista de transmissão quiser. É possível adicionar até 256 contatos a cada lista."
+    },
+    {
+      "afirmacao": "Em alguns países, limite mensal de até 35 mensagens gratuitas em listas, com implementação gradual (página do app comum)",
+      "fonte": "https://faq.whatsapp.com/1176325363861991/?locale=pt_BR",
+      "trecho": "As pessoas em alguns países podem ter um limite mensal de mensagens em listas de transmissão. Esse recurso está sendo implementado aos poucos e pode não estar disponível em todos os lugares. [...] Você pode enviar até 35 mensagens gratuitas nas listas de transmissão por mês."
+    },
+    {
+      "afirmacao": "Transmissão comercial cobra mensagens entregues em até cinco dias após o envio",
+      "fonte": "https://faq.whatsapp.com/1524953031793983/?locale=pt_BR",
+      "trecho": "Com as listas de transmissão comerciais, você paga pelas mensagens entregues aos destinatários selecionados em um período de cinco dias após o envio."
+    },
+    {
+      "afirmacao": "Público a partir dos contatos salvos ou importados; atraso normalmente de segundos, até três horas; mensagens gratuitas antes da cobrança; análise pela Meta",
+      "fonte": "https://faq.whatsapp.com/1711086883148106/?locale=pt_BR",
+      "trecho": "Na tela Selecionar público, você encontrará listas já preenchidas com todos os contatos salvos na sua agenda de contatos. [...] Geralmente, esses atrasos correspondem a alguns segundos, mas podem chegar a até três horas."
+    },
+    {
+      "afirmacao": "Métricas de entregas, leituras e respostas; transmissões extras para alguns assinantes do Meta Verified; leituras sem confirmação não contam",
+      "fonte": "https://faq.whatsapp.com/1292040101885723/?locale=pt_BR",
+      "trecho": "Algumas empresas têm acesso a mais transmissões comerciais como parte da assinatura do Meta Verified. [...] Quantas vezes a transmissão foi entregue. Quantas pessoas leram a transmissão. Quantas pessoas responderam à transmissão."
+    },
+    {
+      "afirmacao": "Preço pelo código do país do destinatário; custo total e impostos estimados mostrados no app antes do pagamento",
+      "fonte": "https://faq.whatsapp.com/1356785542323967/?locale=pt_BR",
+      "trecho": "O preço das mensagens é baseado no código do país de cada destinatário da mensagem. [...] Os valores correspondentes a custo total, impostos estimados e total estimado serão exibidos no app antes do pagamento."
+    },
+    {
+      "afirmacao": "Créditos: um por destinatário que recebe; comprados não expiram; os da assinatura são usados antes e redefinidos todo mês",
+      "fonte": "https://faq.whatsapp.com/1929088107774985/?locale=pt_BR",
+      "trecho": "Os créditos de mensagens disponíveis da sua assinatura do Meta One ou Meta Verified são usados antes de qualquer crédito de mensagens que você tenha comprado. Os créditos de mensagens da assinatura são redefinidos mensalmente, enquanto os créditos de mensagens que você comprou não expiram."
+    },
+    {
+      "afirmacao": "Limite de gastos da conta interrompe anúncios e mensagens quando atingido",
+      "fonte": "https://faq.whatsapp.com/1800502557189664/?locale=pt_BR",
+      "trecho": "Se houver um limite definido, os anúncios deixarão de ser veiculados e as mensagens deixarão de ser enviadas quando esse limite for atingido."
+    },
+    {
+      "afirmacao": "Limite de envio em 30 dias contínuos, invisível no app, separado do saldo; suspensão de 3 dias sem contestação; incompatível no momento com a Plataforma do WhatsApp Business",
+      "fonte": "https://faq.whatsapp.com/1655751878365653/?locale=pt_BR",
+      "trecho": "Seu limite de envio é rastreado ao longo de um período contínuo de 30 dias. Você não pode ver quanto de limite de envio ainda tem no app. Seu limite de envio é separado do seu saldo disponível."
+    },
+    {
+      "afirmacao": "Termos da Meta citam o Brasil ao indicar a entidade contratante das transmissões comerciais",
+      "fonte": "https://www.facebook.com/legal/business-broadcasts",
+      "trecho": "a menos que você esteja nos Estados Unidos, no Canadá ou no Brasil, caso em que a Meta Platforms, Inc. é a entidade contratante que oferece a você acesso às Listas de Transmissão Comercial"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu contra o texto das fontes. Grave: limites de 256 contatos e de uso só no celular vinham da página do WhatsApp comum e estavam atribuídos ao Business; corrigido com atribuição e ressalva. Ajustes feitos: removidos 'o app não avisa' e 'não tem custo por mensagem' (sem fonte); limite de 35 mensagens sem afirmar que não vale no Business; mencionadas as mensagens gratuitas; 'no momento' na incompatibilidade com a API; ilustração trocada (loja de roupas já usada) e relação suspensão-bloqueios corrigida; generalização marcada como opinião; ordem dos trechos das fontes ajustada à do original; data de publicação ajustada ao horário real."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
