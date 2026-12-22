@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-22-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "notificacao-do-procon-como-responder",
   "inicio": "2026-12-22T18:09:19-03:00",
@@ -132,6 +132,10 @@
     "observacoes": "Subagente conferiu contra o texto das fontes: nenhum erro grave. Corrigidos: citação do art. 26 tornada literal; descrição da fonte (DOE publicou a Portaria 3/2026; o consolidado é divulgado pelo Procon-SP); link interno tirado do nome do decreto; acrescentados prazo alterável (art. 18 §3º), indicação de canal no cadastro (art. 52) e inclusão cautelar na lista (art. 36 §5º); endereço da empresa informado pelo consumidor; 'resumo', 'código que vem na notificação' e 'termo assinado' ajustados à letra da portaria; frases que soavam como dado de experiência e 'outros Procons têm regras próprias' atenuadas; chamada ao Consumidor.gov.br esclarecida."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-22T21:15:03.801Z",
+    "url": "https://blog.spolaortecnologia.com.br/notificacao-do-procon-como-responder",
+    "commit": "835301bd2a175587071ded508bae8250227d8f63",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
