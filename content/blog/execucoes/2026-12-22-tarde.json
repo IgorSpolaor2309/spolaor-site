@@ -1,0 +1,137 @@
+{
+  "turno": "2026-12-22-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "notificacao-do-procon-como-responder",
+  "inicio": "2026-12-22T18:09:19-03:00",
+  "fim": "2026-12-22T18:13:57-03:00",
+  "motivo": "Nenhuma novidade surgida depois da manhã corrige ou complementa o artigo de lista de transmissão, então não houve atualização. Escolhido item da pauta (procon-notificacao-pequena-empresa): dúvida real de operação, com fonte oficial completa (portaria consolidada do Procon-SP, publicada com alteração em 30/09/2026) e CDC. Serviço principal sistemas, diferente do artigo da manhã (atendimento).",
+  "temas": [
+    {
+      "tema": "Notificação do Procon (CIP): prazos, etapas e como responder, pela portaria do Procon-SP",
+      "notas": "utilidade 5, servico 4, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; portaria oficial consolidada lida na íntegra; não repete o artigo do Consumidor.gov.br."
+    },
+    {
+      "tema": "Atualizar o artigo da manhã (lista de transmissão no WhatsApp Business)",
+      "notas": "utilidade 3, servico 4, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "Busca não trouxe novidade oficial posterior à manhã que corrija ou complemente o artigo."
+    },
+    {
+      "tema": "Golpe de extorsão com avaliações negativas no Perfil da Empresa (pauta extorsao-avaliacoes-negativas-google)",
+      "notas": "utilidade 4, servico 2, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Já mencionado em avaliacao-negativa-no-google-responder-ou-denunciar (21/12); tema de avaliações muito recente; fica na pauta."
+    },
+    {
+      "tema": "Novidades de dezembro em WhatsApp Business, Google, Pix e agendamento",
+      "notas": "utilidade 3, servico 3, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Buscas só trouxeram material de fornecedores ou notícias sem fonte oficial de dezembro de 2026."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business novidade dezembro 2026 empresas Brasil",
+    "Procon notificação empresa prazo resposta como responder reclamação orientação fornecedor",
+    "Google Perfil da Empresa extorsão avaliações negativas denunciar support.google.com",
+    "Procon-SP fornecedor CIP carta de informações preliminares prazo resposta site procon.sp.gov.br empresas",
+    "agendamento online clínica salão novidade dezembro 2026 Google Meta Pix regra nova pequenas empresas"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "16 páginas: Portaria 3/2026 (DOE-SP 30/09/2026) e texto consolidado da Portaria 247/2021, lidos na íntegra."
+    },
+    {
+      "url": "https://www.procon.sp.gov.br/wp-content/uploads/2021/11/Portaria_normativa_247_2021.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Versão original de 2021; usada só para comparação, não citada."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "curl recebeu resposta vazia do servidor; arts. 44 e 55 §4º lidos via WebFetch."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "CIP é fase prévia em que o fornecedor apresenta proposta conciliatória ou elementos de fato e de direito para negar o pedido",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "A CIP é o instrumento administrativo prévio à instauração do processo administrativo de reclamação em que o fornecedor deverá apresentar proposta conciliatória ou elementos de fato e de direito suficientes para negar atendimento à reclamação."
+    },
+    {
+      "afirmacao": "Prazo de 10 dias corridos do envio, alterável por decisão fundamentada; CIP não obrigatória",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "O prazo para o fornecedor apresentar resposta é de 10 (dez) dias corridos, a contar do envio via sistema, correios ou entrega pessoal. §3º – O prazo previsto no §2º pode ser alterado por decisão fundamentada do Diretor da DAOC."
+    },
+    {
+      "afirmacao": "Consumidor informa em 10 dias se resolveu; resolvido baixa, não resolvido abre processo, sem resposta baixa",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "o consumidor deverá informar, no prazo de 10 (dez) dias corridos, se o problema relatado foi resolvido ou não"
+    },
+    {
+      "afirmacao": "TNF com 10 dias corridos para resposta conclusiva e documento comprobatório",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "O fornecedor poderá ser notificado para apresentar resposta conclusiva sobre o pedido de interesse do consumidor no prazo de 10 (dez) dias corridos"
+    },
+    {
+      "afirmacao": "Audiência presencial ou por videoconferência; documentos do preposto; Termo de Acordo é título executivo extrajudicial",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "Termo de Acordo, no caso de realização de acordo entre as partes, constituindo-se em título executivo extrajudicial, o qual poderá ser homologado judicialmente."
+    },
+    {
+      "afirmacao": "Classificação em fundamentada atendida, não atendida ou não fundamentada, sem recurso",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "Não cabe recurso em face da decisão a que se refere o artigo anterior."
+    },
+    {
+      "afirmacao": "Não atendimento pelo fornecedor pode levar à Diretoria de Fiscalização",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "o envio à Diretoria de Fiscalização, no caso de desídia do fornecedor, mediante decisão fundamentada do Diretor da DAOC."
+    },
+    {
+      "afirmacao": "Lista Evite esses Sites e Perfis Digitais por ausência reiterada de resposta, com contraditório, exclusão e inclusão cautelar excepcional",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "relativas à ausência reiterada de resposta às notificações da Fundação Procon-SP, à impossibilidade de localização do fornecedor digital ou à existência de indícios objetivos de fraude"
+    },
+    {
+      "afirmacao": "E-mail sem erro é considerado recebido; notificações consideradas enviadas até a empresa indicar outros canais",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "As notificações enviadas via e-mail, sem indicação de erro, serão consideradas como recebidas."
+    },
+    {
+      "afirmacao": "Só vale o anexado no sistema no prazo; outros canais não são conhecidos",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "Respostas e documentos encaminhados por outros canais que não os indicados nas notificações e no PROCON-SP DIGITAL não serão conhecidos."
+    },
+    {
+      "afirmacao": "Loja sem canal eletrônico e endereço completo (Decreto 7.962/2013) pode ir direto à Fiscalização",
+      "fonte": "https://www.procon.sp.gov.br/wp-content/uploads/2026/10/PORTARIA_NORMATIVA_N__3_2026__DE_25_DE_SETEMBRO_DE_2026.pdf",
+      "trecho": "A falta de indicação de canal eletrônico e endereço postal completo, nos termos do Decreto Federal 7962/2013, para envio das notificações de CIP, TNF e TNA, poderá acarretar o envio do expediente diretamente para análise da Diretoria de Fiscalização"
+    },
+    {
+      "afirmacao": "Cadastro público de reclamações fundamentadas (CDC art. 44)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Os órgãos públicos de defesa do consumidor manterão cadastros atualizados de reclamações fundamentadas contra fornecedores de produtos e serviços, devendo divulgá-lo pública e anualmente."
+    },
+    {
+      "afirmacao": "Notificação para prestar informações sob pena de desobediência (CDC art. 55 §4º)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Os órgãos oficiais poderão expedir notificações aos fornecedores para que, sob pena de desobediência, prestem informações sobre questões de interesse do consumidor"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu contra o texto das fontes: nenhum erro grave. Corrigidos: citação do art. 26 tornada literal; descrição da fonte (DOE publicou a Portaria 3/2026; o consolidado é divulgado pelo Procon-SP); link interno tirado do nome do decreto; acrescentados prazo alterável (art. 18 §3º), indicação de canal no cadastro (art. 52) e inclusão cautelar na lista (art. 36 §5º); endereço da empresa informado pelo consumidor; 'resumo', 'código que vem na notificação' e 'termo assinado' ajustados à letra da portaria; frases que soavam como dado de experiência e 'outros Procons têm regras próprias' atenuadas; chamada ao Consumidor.gov.br esclarecida."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

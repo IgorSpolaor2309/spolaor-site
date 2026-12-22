@@ -530,8 +530,8 @@
       "id": "procon-notificacao-pequena-empresa",
       "servico": "sistemas",
       "pergunta": "Recebi uma notificação do Procon: prazos, como responder e o que juntar do histórico do cliente (só com orientação oficial de um Procon aberta e lida)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "notificacao-do-procon-como-responder"
     },
     {
       "id": "incidente-seguranca-dados-clientes",
@@ -558,6 +558,13 @@
       "id": "provedores-agendamento-perfil-google-dezembro",
       "servico": "agendamento",
       "pergunta": "Controle de quais provedores de agendamento e reserva aparecem no Perfil da Empresa (boletim do Google de dezembro de 2026): se a ajuda oficial 6218037 mudar além do que já foi coberto em 02/12, atualizar o artigo botao-agendar-perfil-da-empresa-google",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "procon-outros-estados-prazos",
+      "servico": "consultoria",
+      "pergunta": "Notificação de Procon fora de São Paulo (PR, MG, RJ, municipais): prazos e canais de resposta de cada um; só com portaria ou página oficial de cada Procon aberta, como complemento ao artigo notificacao-do-procon-como-responder",
       "situacao": "ideia",
       "slug": null
     }
