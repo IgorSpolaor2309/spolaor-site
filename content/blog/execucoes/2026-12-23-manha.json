@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-23-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "loja-virtual-exportar-dados-antes-de-trocar-de-plataforma",
   "inicio": "2026-12-23T08:06:35-03:00",
@@ -146,6 +146,10 @@
     "observacoes": "Revisor independente conferiu as 7 afirmações e os 6 trechos contra o texto original: todos conferem. Apontou generalização da regra da Shopify para qualquer plataforma (abertura, título da seção de produtos e exemplo), lista de campos da Nuvemshop que parecia completa, frases sem fonte em tom de fato (domínio 'vai para qualquer plataforma', integrações, 'quase nunca') e um erro de regência. Tudo corrigido: abertura restrita às duas plataformas consultadas, regra das fotos atribuída à Shopify, 'entre outros campos', redação atenuada e hipótese sobre pedidos reforçada com a fonte."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-23T11:12:17.969Z",
+    "url": "https://blog.spolaortecnologia.com.br/loja-virtual-exportar-dados-antes-de-trocar-de-plataforma",
+    "commit": "621c019e1e609c99288e9abc4a0daf3571164d0b",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
