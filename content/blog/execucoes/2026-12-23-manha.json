@@ -1,0 +1,151 @@
+{
+  "turno": "2026-12-23-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "loja-virtual-exportar-dados-antes-de-trocar-de-plataforma",
+  "inicio": "2026-12-23T08:06:35-03:00",
+  "fim": "2026-12-23T08:11:11-03:00",
+  "motivo": "Dúvida duradoura de contratação de loja virtual (o que é seu e como sair da plataforma), com centrais de ajuda oficiais da Shopify e da Nuvemshop lidas na execução. Serviço principal lojas, diferente dos últimos artigos (sistemas, atendimento). Não repete os artigos existentes de loja (confiança, arrependimento, entrega, defeito) nem o de troca de site (redirecionamentos), que é apenas linkado.",
+  "temas": [
+    {
+      "tema": "O que dá para exportar da plataforma de loja virtual antes de escolher ou trocar",
+      "notas": "utilidade 5, servico 5, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; fontes oficiais abertas e lidas; ângulo não coberto no blog."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013) — pauta informacoes-obrigatorias-venda-online",
+      "notas": "utilidade 4, servico 5, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto por loja-virtual-parece-golpe-o-que-o-cliente-confere e cliente-desistiu-da-compra-online-direito-de-arrependimento."
+    },
+    {
+      "tema": "Política de cancelamento de serviço agendado — pauta politica-cancelamento-servico-agendado",
+      "notas": "utilidade 4, servico 4, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Grande sobreposição com sinal-por-pix-horario-marcado."
+    },
+    {
+      "tema": "Perguntas e respostas no Perfil da Empresa — pauta perguntas-respostas-perfil-google",
+      "notas": "utilidade 3, servico 2, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Não foi encontrada página oficial da Ajuda sobre a mudança."
+    },
+    {
+      "tema": "Perfil do WhatsApp Business e contato de suporte — pauta informacoes-empresa-no-perfil-whatsapp",
+      "notas": "utilidade 3, servico 4, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Mesmo serviço principal (atendimento) de um artigo de ontem."
+    }
+  ],
+  "pesquisas": [
+    "Google Perfil da Empresa novidade dezembro 2026",
+    "loja virtual plataforma pronta ou sob medida como decidir taxa de transação",
+    "Perfil da Empresa Google perguntas e respostas removido support.google.com",
+    "Nuvemshop central de ajuda exportar produtos clientes planilha",
+    "Shopify ajuda exportar produtos CSV clientes pedidos help.shopify.com pt-BR"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://help.shopify.com/pt-BR/manual/products/import-export/export-products",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": ""
+    },
+    {
+      "url": "https://help.shopify.com/pt-BR/manual/customers/import-export-customers",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": ""
+    },
+    {
+      "url": "https://help.shopify.com/pt-BR/manual/fulfillment/managing-orders",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": "Usada só para a existência da exportação de pedidos em CSV."
+    },
+    {
+      "url": "https://atendimento.nuvemshop.com.br/pt_BR/importar-e-exportar-produtos/como-exportar-os-produtos-da-minha-nuvemshop",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": ""
+    },
+    {
+      "url": "https://atendimento.nuvemshop.com.br/pt_BR/clientes/como-exportar-minha-lista-de-clientes-na-nuvemshop",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": ""
+    },
+    {
+      "url": "https://atendimento.nuvemshop.com.br/minhas-vendas/como-exportar-as-minhas-vendas-para-uma-planilha",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/business/answer/7039811?hl=pt-BR",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": "Não trata de perguntas e respostas; não usada."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://help.shopify.com/pt-BR/manual/shopify-admin/duplicate-store",
+      "motivo": "HTTP 403 (verificação de conexão); não usada"
+    },
+    {
+      "url": "https://help.shopify.com/pt-BR/manual/fulfillment/managing-orders/exporting-orders",
+      "motivo": "HTTP 403 (verificação de conexão); não usada"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Na Shopify, as imagens não vão no CSV de produtos e só são trazidas se continuarem visíveis em site público; importar com a loja antiga no ar.",
+      "fonte": "https://help.shopify.com/pt-BR/manual/products/import-export/export-products",
+      "trecho": "Quando você exporta os produtos, as imagens associadas a cada produto não são incluídas no arquivo CSV. Se você importar os produtos para uma nova loja, as imagens dos produtos serão geradas apenas se continuarem visíveis em um site de acesso público."
+    },
+    {
+      "afirmacao": "Na Shopify, as coleções não vão no CSV de produtos.",
+      "fonte": "https://help.shopify.com/pt-BR/manual/products/import-export/export-products",
+      "trecho": "Ao exportar produtos, as coleções às quais cada produto pertence não são incluídas no arquivo CSV."
+    },
+    {
+      "afirmacao": "Senhas de clientes não migram por CSV na Shopify; é preciso convidar a criar nova senha.",
+      "fonte": "https://help.shopify.com/pt-BR/manual/customers/import-export-customers",
+      "trecho": "Como as senhas são criptografadas fora da Shopify, não é possível migrar as senhas de clientes de outra loja virtual usando um CSV."
+    },
+    {
+      "afirmacao": "Pedidos não entram pelo CSV de clientes da Shopify.",
+      "fonte": "https://help.shopify.com/pt-BR/manual/customers/import-export-customers",
+      "trecho": "É possível importar apenas as informações do cliente usando um arquivo CSV de clientes. As informações de pedidos não podem ser importadas por esse meio."
+    },
+    {
+      "afirmacao": "Shopify permite exportar pedidos em CSV.",
+      "fonte": "https://help.shopify.com/pt-BR/manual/fulfillment/managing-orders",
+      "trecho": "Exporte os pedidos para uma planilha de valores separados por vírgula (CSV) no admin da Shopify."
+    },
+    {
+      "afirmacao": "Na Nuvemshop, é preciso marcar 'Incluir descrições'; limite de 500.000 caracteres.",
+      "fonte": "https://atendimento.nuvemshop.com.br/pt_BR/importar-e-exportar-produtos/como-exportar-os-produtos-da-minha-nuvemshop",
+      "trecho": "Quantas descrições foram cortadas em 500.000 caracteres, que é o limite da exportação."
+    },
+    {
+      "afirmacao": "Exportação de clientes e de vendas da Nuvemshop não está em todos os planos.",
+      "fonte": "https://atendimento.nuvemshop.com.br/pt_BR/clientes/como-exportar-minha-lista-de-clientes-na-nuvemshop",
+      "trecho": "Essa funcionalidade não está disponível em todos os Planos. Para saber mais, consultar a nossa página de Planos e preços."
+    },
+    {
+      "afirmacao": "Relatório de vendas da Nuvemshop inclui pagamento, devoluções, estornos e contestações.",
+      "fonte": "https://atendimento.nuvemshop.com.br/minhas-vendas/como-exportar-as-minhas-vendas-para-uma-planilha",
+      "trecho": "O arquivo gerado inclui dados específicos de pagamento, taxas (apenas nas vendas com Nuvem Pago) e informações detalhadas sobre devoluções, edições, estornos, comissões, status de contestações (chargebacks)"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente conferiu as 7 afirmações e os 6 trechos contra o texto original: todos conferem. Apontou generalização da regra da Shopify para qualquer plataforma (abertura, título da seção de produtos e exemplo), lista de campos da Nuvemshop que parecia completa, frases sem fonte em tom de fato (domínio 'vai para qualquer plataforma', integrações, 'quase nunca') e um erro de regência. Tudo corrigido: abertura restrita às duas plataformas consultadas, regra das fotos atribuída à Shopify, 'entre outros campos', redação atenuada e hipótese sobre pedidos reforçada com a fonte."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

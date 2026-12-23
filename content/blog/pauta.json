@@ -567,6 +567,20 @@
       "pergunta": "Notificação de Procon fora de São Paulo (PR, MG, RJ, municipais): prazos e canais de resposta de cada um; só com portaria ou página oficial de cada Procon aberta, como complemento ao artigo notificacao-do-procon-como-responder",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "exportar-dados-loja-virtual",
+      "servico": "lojas",
+      "pergunta": "O que dá para levar ao trocar de plataforma de loja virtual (produtos, clientes, pedidos) e o que fica para trás",
+      "situacao": "usado",
+      "slug": "loja-virtual-exportar-dados-antes-de-trocar-de-plataforma"
+    },
+    {
+      "id": "trocar-plataforma-loja-passo-a-passo",
+      "servico": "lojas",
+      "pergunta": "Trocar de plataforma de loja virtual sem parar de vender: ordem das etapas (domínio, redirecionamentos, meios de pagamento, aviso aos clientes), conferindo na ajuda oficial das plataformas; complementar, sem repetir, o artigo loja-virtual-exportar-dados-antes-de-trocar-de-plataforma",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }
