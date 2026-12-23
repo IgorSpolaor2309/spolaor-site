@@ -551,8 +551,8 @@
       "id": "extorsao-avaliacoes-negativas-google",
       "servico": "consultoria",
       "pergunta": "Golpe de extorsão com avaliações negativas no Perfil da Empresa: como reconhecer e denunciar (só com a página oficial do Google sobre extorsão aberta e lida)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "golpe-avaliacoes-negativas-google-extorsao"
     },
     {
       "id": "provedores-agendamento-perfil-google-dezembro",
@@ -579,6 +579,13 @@
       "id": "trocar-plataforma-loja-passo-a-passo",
       "servico": "lojas",
       "pergunta": "Trocar de plataforma de loja virtual sem parar de vender: ordem das etapas (domínio, redirecionamentos, meios de pagamento, aviso aos clientes), conferindo na ajuda oficial das plataformas; complementar, sem repetir, o artigo loja-virtual-exportar-dados-antes-de-trocar-de-plataforma",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "perfil-google-acessos-e-responsaveis",
+      "servico": "consultoria",
+      "pergunta": "Quem na empresa tem acesso a cada conta (Perfil da Empresa no Google, domínio, Instagram, WhatsApp) e como montar uma lista de acessos e responsáveis para agir rápido em golpe ou saída de funcionário (conferir nas páginas oficiais de gerenciamento de usuários de cada plataforma; não repetir dono-do-perfil-da-empresa-no-google)",
       "situacao": "ideia",
       "slug": null
     }

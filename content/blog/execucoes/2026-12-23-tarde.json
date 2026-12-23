@@ -1,0 +1,140 @@
+{
+  "turno": "2026-12-23-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "golpe-avaliacoes-negativas-google-extorsao",
+  "inicio": "2026-12-23T18:09:19-03:00",
+  "fim": "2026-12-23T18:13:25-03:00",
+  "motivo": "A busca não trouxe novidade oficial posterior à manhã que corrija ou complemente o artigo de exportação de dados da loja virtual, então não houve atualização. Escolhido item da pauta (extorsao-avaliacoes-negativas-google): golpe real que atinge pequenos negócios, com página oficial da Ajuda do Google aberta e lida. O artigo de 21/12 sobre avaliação negativa só menciona o canal de extorsão em uma frase; este trata do golpe, das provas e do formulário próprio, e linka aquele. Serviço principal consultoria, diferente do artigo da manhã (lojas).",
+  "temas": [
+    {
+      "tema": "Golpe de extorsão com avaliações negativas no Perfil da Empresa: reconhecer, provas e denúncia",
+      "notas": "utilidade 5, servico 3, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; fonte oficial completa lida; ângulo não coberto além de uma menção."
+    },
+    {
+      "tema": "Atualizar o artigo da manhã (exportar dados da loja virtual)",
+      "notas": "utilidade 3, servico 5, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade oficial posterior à manhã sobre exportação na Shopify ou Nuvemshop."
+    },
+    {
+      "tema": "Perfil do WhatsApp Business e contato de suporte (pauta informacoes-empresa-no-perfil-whatsapp)",
+      "notas": "utilidade 3, servico 4, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Exigência de contato de suporte já está em atendimento-com-ia-no-whatsapp-regras-da-meta."
+    },
+    {
+      "tema": "Trocar de plataforma de loja sem parar de vender (pauta trocar-plataforma-loja-passo-a-passo)",
+      "notas": "utilidade 4, servico 5, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Mesmo serviço principal (lojas) do artigo da manhã."
+    },
+    {
+      "tema": "Cancelamentos no Pix Automático (pauta pix-automatico-cancelamentos)",
+      "notas": "utilidade 3, servico 4, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Sobreposição com pix-automatico-mensalidade-o-que-pedir-ao-banco."
+    }
+  ],
+  "pesquisas": [
+    "Shopify Nuvemshop exportação dados mudança dezembro 2026",
+    "WhatsApp Business perfil comercial informações obrigatórias contato suporte política Meta",
+    "Google Perfil da Empresa novidade dezembro 2026 pequenas empresas",
+    "support.google.com business extorsão avaliações negativas denunciar formulário Perfil da Empresa"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/16404809?hl=pt-BR",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": "Fonte principal."
+    },
+    {
+      "url": "https://support.google.com/business/answer/4596773?hl=pt-BR",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/business/answer/3474050?hl=pt-BR",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": "Usada para os passos de copiar o link da avaliação."
+    },
+    {
+      "url": "https://support.google.com/business/answer/14114287?hl=pt-BR",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.infomoney.com.br/?p=3030659",
+      "lida": true,
+      "como": "curl+python",
+      "observacao": "Reportagem (tradução do NYT, 2025); só contexto, não usada."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Art. 158 do Código Penal lido; não usado, para não afirmar enquadramento jurídico."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/16816815?hl=pt-BR",
+      "motivo": "verificação anti-robô; não usada"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Padrão do golpe: aumento repentino de notas de 1 e 2 estrelas seguido de exigência de dinheiro, produtos ou serviços.",
+      "fonte": "https://support.google.com/business/answer/16404809?hl=pt-BR",
+      "trecho": "Esses golpes podem envolver um aumento repentino nas avaliações de 1 e 2 estrelas no Perfil da Empresa no Google, seguido de exigência de dinheiro, produtos ou serviços em troca da remoção das avaliações negativas."
+    },
+    {
+      "afirmacao": "Não interagir nem pagar; pagar pode incentivar novos golpes e não garante remoção.",
+      "fonte": "https://support.google.com/business/answer/16404809?hl=pt-BR",
+      "trecho": "Não interaja com pessoas mal-intencionadas nem faça pagamentos a elas. Isso pode incentivar novas tentativas de golpe e não garante a remoção das avaliações."
+    },
+    {
+      "afirmacao": "Provas: capturas com data, hora e contato; links das avaliações; dados de quem cobrou; datas do aumento e da primeira cobrança.",
+      "fonte": "https://support.google.com/business/answer/16404809?hl=pt-BR",
+      "trecho": "Verifique se as capturas de tela mostram a data, a hora e os dados de contato do remetente, na medida do possível"
+    },
+    {
+      "afirmacao": "Canal exclusivo para vítima direta de exigência de dinheiro ou favores; outros casos pela denúncia comum.",
+      "fonte": "https://support.google.com/business/answer/16404809?hl=pt-BR",
+      "trecho": "Esse canal de denúncia e a necessidade de apresentar evidências da extorsão são exclusivos para casos em que você foi vítima direta de uma tentativa de extorsão que exigia dinheiro ou favores em troca da remoção de uma avaliação."
+    },
+    {
+      "afirmacao": "Após o envio, o Google investiga e notifica; não compartilha detalhes específicos.",
+      "fonte": "https://support.google.com/business/answer/16404809?hl=pt-BR",
+      "trecho": "Depois que você envia uma denúncia com evidências, nossa equipe investiga o caso e notifica você sobre os resultados da investigação."
+    },
+    {
+      "afirmacao": "A página de denúncia comum aponta para o procedimento de extorsão.",
+      "fonte": "https://support.google.com/business/answer/4596773?hl=pt-BR",
+      "trecho": "Importante: se o seu Perfil da Empresa foi alvo de extorsão envolvendo avaliações negativas, saiba como denunciar o incidente."
+    },
+    {
+      "afirmacao": "Passos para copiar o link de uma avaliação no Google Maps.",
+      "fonte": "https://support.google.com/business/answer/3474050?hl=pt-BR",
+      "trecho": "Na janela pop-up \"Compartilhar\", selecione Enviar um link."
+    },
+    {
+      "afirmacao": "Engajamento falso pode levar a restrições, como bloqueio de novas avaliações por um período e aviso aos consumidores.",
+      "fonte": "https://support.google.com/business/answer/14114287?hl=pt-BR",
+      "trecho": "O Perfil da Empresa não vai receber novas avaliações ou notas por um período determinado"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente conferiu as 9 afirmações e os trechos contra o texto original: todas conferem; links internos e de serviço válidos. Apontou: frase que parecia proibir pedir avaliações (corrigida para comprar/incentivar/pedir falsas), afirmação sem fonte de que é preciso acessar o perfil para denunciar (reescrita), caracterização das notas como sem relação com atendimento (virou hipótese), 'definição do Google' e 'avaliações falsas' na denúncia comum (alinhado à fonte: spam ou falta de relação com o tema), 'notifica a empresa' e 'detalhes' (precisão ajustada), trecho da 3474050 com dois passos (reduzido a um), opinião em tom de fato (marcada como avaliação nossa). Tudo corrigido."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
