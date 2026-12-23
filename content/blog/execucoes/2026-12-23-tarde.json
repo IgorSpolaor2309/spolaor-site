@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-23-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "golpe-avaliacoes-negativas-google-extorsao",
   "inicio": "2026-12-23T18:09:19-03:00",
@@ -135,6 +135,10 @@
     "observacoes": "Revisor independente conferiu as 9 afirmações e os trechos contra o texto original: todas conferem; links internos e de serviço válidos. Apontou: frase que parecia proibir pedir avaliações (corrigida para comprar/incentivar/pedir falsas), afirmação sem fonte de que é preciso acessar o perfil para denunciar (reescrita), caracterização das notas como sem relação com atendimento (virou hipótese), 'definição do Google' e 'avaliações falsas' na denúncia comum (alinhado à fonte: spam ou falta de relação com o tema), 'notifica a empresa' e 'detalhes' (precisão ajustada), trecho da 3474050 com dois passos (reduzido a um), opinião em tom de fato (marcada como avaliação nossa). Tudo corrigido."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-23T21:14:34.089Z",
+    "url": "https://blog.spolaortecnologia.com.br/golpe-avaliacoes-negativas-google-extorsao",
+    "commit": "754697bd41dc11bbc67acd9a9d5bd194a3a4ec54",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
