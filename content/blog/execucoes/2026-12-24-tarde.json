@@ -1,0 +1,155 @@
+{
+  "turno": "2026-12-24-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "nome-que-aparece-no-pix-da-empresa",
+  "inicio": "2026-12-24T18:09:05-03:00",
+  "fim": "2026-12-24T18:14:16-03:00",
+  "motivo": "Dúvida real de quem vende por Pix (cliente estranha o nome na tela de pagamento) com regra oficial do Banco Central lida nos manuais do Regulamento Pix, mais a novidade do alerta de contato salvo a partir de 01/03/2027. Não complementa o artigo da manhã (Cloud API do WhatsApp): outro assunto e outro serviço (lojas/automação). Nenhum artigo do blog tratava do nome exibido no Pix.",
+  "temas": [
+    {
+      "tema": "Nome que aparece no Pix da empresa (pauta plataforma-de-pagamento-nome-no-pix)",
+      "notas": "utilidade 4, servico 5, busca 4, original 5",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; regra oficial completa nos manuais do BCB; tema inédito no blog."
+    },
+    {
+      "tema": "Complemento ao artigo da manhã (Marketing Messages API)",
+      "notas": "utilidade 2, servico 4, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade oficial após a manhã; documentação já lida de manhã."
+    },
+    {
+      "tema": "Perguntas e respostas no Perfil da Empresa no Google (pauta perguntas-respostas-perfil-google)",
+      "notas": "utilidade 3, servico 3, busca 3, original 3",
+      "decisao": "descartado",
+      "motivo": "Busca não trouxe página oficial da Ajuda sobre a mudança."
+    },
+    {
+      "tema": "Política de cancelamento em serviço com hora marcada",
+      "notas": "utilidade 4, servico 4, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Mesma sobreposição apontada de manhã; sem regra objetiva nova."
+    },
+    {
+      "tema": "Agenda do Pix para 2027 (pauta agenda-pix-2027-forum-pix)",
+      "notas": "utilidade 3, servico 3, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Sem apresentação oficial aberta; só o alerta de contato salvo (v7.4) entrou, dentro do artigo escolhido."
+    }
+  ],
+  "pesquisas": [
+    "Perfil da Empresa Google perguntas e respostas removido dezembro 2026",
+    "novidade dezembro 2026 pequenas empresas Pix Instagram WhatsApp Google regra nova",
+    "nome diferente no Pix intermediador de pagamento cliente desconfia loja virtual",
+    "DICT Pix nome fantasia \"tradeName\" vínculo chave CNPJ manual bcb"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/X_ManualOperacionaldoDICT.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Versão 8.5; seções 2.3, 7, 8.1 e nota 8 (intermediário)."
+    },
+    {
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IV_RequisitosMinimosparaExperienciadoUsuario.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Versão 7.3 (dez/2025), vigente; telas de confirmação por chave e QR Code; escopo: apps de pessoas naturais."
+    },
+    {
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao7-4.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Versão 7.4, vigência 01/03/2027; alerta de contato salvo."
+    },
+    {
+      "url": "https://bcb.gov.br/content/estabilidadefinanceira/pix/Forum_Pix_Plenaria/20241205-Forum_Pix.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Fórum Pix 05/12/2024: compatibilidade DICT-Receita, exclusão do nome fantasia para MEI; confirma o manual; não citada."
+    },
+    {
+      "url": "https://www.cora.com.br/ajuda/pix/o-que-fazer-quando-o-nome-associado-a-uma-chave-pix-estiver-diferente/",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Ajuda de um banco sem data; não usada."
+    },
+    {
+      "url": "https://www.mercadopago.com.br/developers/pt/docs/shopify/how-tos/customize-names",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Trata do rótulo do meio de pagamento no checkout, não do nome no Pix; não usada."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-frequentes",
+      "motivo": "Retornou desafio anti-robô; detalhe sobre nome empresarial do MEI ficou fora do texto."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Nomes da chave devem estar conforme o cadastro da Receita",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/X_ManualOperacionaldoDICT.pdf",
+      "trecho": "As informações vinculadas às chaves Pix armazenadas no DICT devem estar conforme o Cadastro de Pessoas Físicas (CPF) ou o Cadastro Nacional de Pessoas Jurídicas (CNPJ) da Receita Federal"
+    },
+    {
+      "afirmacao": "Razão social no nome; nome fantasia só se constar no CNPJ; MEI sem nome fantasia",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/X_ManualOperacionaldoDICT.pdf",
+      "trecho": "Para pessoa jurídica, deverá ser usada a razão social no campo Name, e o nome fantasia poderá ser preenchido no campo TradeName, mas somente quando este constar na inscrição da empresa no CNPJ. No caso de Microempreendedores Individuais, MEI, não é permitido o preenchimento do campo TradeName, que deve ficar vazio."
+    },
+    {
+      "afirmacao": "Razão social por extenso, com LTDA/ME",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/X_ManualOperacionaldoDICT.pdf",
+      "trecho": "No caso de pessoas jurídicas, a razão social deve ser escrita por extenso, assim como o nome fantasia, quando este constar da inscrição no CNPJ. Isso inclui os termos indicativos de sua natureza jurídica, como LTDA, S/A, ME, EIRELI, etc."
+    },
+    {
+      "afirmacao": "Nome que não existe no CNPJ não entra na chave",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/X_ManualOperacionaldoDICT.pdf",
+      "trecho": "os nomes vinculados à chave não podem conter palavras que não existam no nome original"
+    },
+    {
+      "afirmacao": "Tela de confirmação: nome, CPF mascarado/CNPJ, chave, valor, cancelar; CNPJ com nome fantasia ou razão social",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IV_RequisitosMinimosparaExperienciadoUsuario.pdf",
+      "trecho": "A seleção da chave deve retornar os dados do usuário recebedor para conferência: nome completo, CPF mascarado (ex: ***.777.888-**) /CNPJ, chave Pix, além de valor e opção de cancelar a transação antes da confirmação do pagamento."
+    },
+    {
+      "afirmacao": "Manual vale para apps de pessoas físicas",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IV_RequisitosMinimosparaExperienciadoUsuario.pdf",
+      "trecho": "As obrigações aqui contidas se destinam a aplicativos designados a pessoas naturais"
+    },
+    {
+      "afirmacao": "QR Code: CNPJ sem máscara",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IV_RequisitosMinimosparaExperienciadoUsuario.pdf",
+      "trecho": "Nome, CPF (com máscara) / CNPJ (sem máscara) e valor lido do QR Code (se houver)."
+    },
+    {
+      "afirmacao": "Intermediário com conta própria recebe em favor do destinatário final",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/X_ManualOperacionaldoDICT.pdf",
+      "trecho": "possui conta em seu próprio nome, em um participante do Pix, para receber recursos de um pagador em favor do destinatário final. Inclui-se, no conceito de intermediário de pagamentos, marketplaces nacionais e internacionais"
+    },
+    {
+      "afirmacao": "Alteração do nome da chave validada na Receita",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/X_ManualOperacionaldoDICT.pdf",
+      "trecho": "Caso a alteração seja de nome completo, nome empresarial ou nome de fantasia, PSP faz a validação dos dados alterados com o cadastro do usuário na Receita Federal."
+    },
+    {
+      "afirmacao": "A partir de 01/03/2027, alerta ao pagar contato salvo se nome ou CPF/CNPJ mudar",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao7-4.pdf",
+      "trecho": "Ao realizar pagamento Pix a partir de contato salvo, o PSP deve alertar o usuário pagador sempre que houver divergência entre a identificação do recebedor associada ao contato salvo e aquela apresentada na iniciação da transação"
+    },
+    {
+      "afirmacao": "Contato salvo guarda a chave usada",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao7-4.pdf",
+      "trecho": "o PSP deve armazenar a chave Pix utilizada na iniciação da transação"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu contra o texto das fontes: aprovado com correções. Corrigidos: escopo restrito a apps de pessoa física (o RMEU vale para aplicativos de pessoas naturais); nome fantasia 'registrado na chave' e não só no CNPJ; CNPJ completo em todas as telas (só CPF é mascarado); alerta de contato salvo depende da mesma chave e de mudança no nome/CNPJ ('podem ver'); 'fornecedores' trocado por 'assinaturas'; modelo de aviso inclui nome fantasia; 'dúvida se desfaz sozinha' trocado; intermediador sustentado pela nota 8 do DICT; Ltda no exemplo; chave Pix incluída na lista da tela."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

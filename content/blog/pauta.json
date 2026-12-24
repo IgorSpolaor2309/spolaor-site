@@ -516,8 +516,8 @@
       "id": "plataforma-de-pagamento-nome-no-pix",
       "servico": "lojas",
       "pergunta": "Nome que aparece no Pix ou boleto diferente do nome da loja: por que acontece com intermediadores de pagamento e como avisar o cliente (conferir na documentação oficial dos meios de pagamento antes de escrever)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "nome-que-aparece-no-pix-da-empresa"
     },
     {
       "id": "loja-virtual-perfil-consumidor-gov",
@@ -601,6 +601,13 @@
       "servico": "atendimento",
       "pergunta": "Perto de 13/04/2027, conferir na documentação oficial da Marketing Messages API se o calendário mudou e atualizar o artigo whatsapp-api-promocoes-fim-na-cloud-api-outubro-2027",
       "situacao": "ideia"
+    },
+    {
+      "id": "alerta-contato-salvo-pix-marco-2027",
+      "servico": "automacao",
+      "pergunta": "Perto de 01/03/2027, conferir se a versão 7.4 dos Requisitos Mínimos do Pix entrou em vigor sem mudanças no alerta de contato salvo e atualizar o artigo nome-que-aparece-no-pix-da-empresa (conferir no Regulamento Pix do Banco Central)",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }
