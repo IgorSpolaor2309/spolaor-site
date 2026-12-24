@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-24-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "nome-que-aparece-no-pix-da-empresa",
   "inicio": "2026-12-24T18:09:05-03:00",
@@ -150,6 +150,10 @@
     "observacoes": "Subagente conferiu contra o texto das fontes: aprovado com correções. Corrigidos: escopo restrito a apps de pessoa física (o RMEU vale para aplicativos de pessoas naturais); nome fantasia 'registrado na chave' e não só no CNPJ; CNPJ completo em todas as telas (só CPF é mascarado); alerta de contato salvo depende da mesma chave e de mudança no nome/CNPJ ('podem ver'); 'fornecedores' trocado por 'assinaturas'; modelo de aviso inclui nome fantasia; 'dúvida se desfaz sozinha' trocado; intermediador sustentado pela nota 8 do DICT; Ltda no exemplo; chave Pix incluída na lista da tela."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-24T21:15:22.816Z",
+    "url": "https://blog.spolaortecnologia.com.br/nome-que-aparece-no-pix-da-empresa",
+    "commit": "f94a674ecd1586b7fe4ba45f5792b1e552f53782",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
