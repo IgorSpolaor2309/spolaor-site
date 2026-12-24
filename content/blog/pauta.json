@@ -588,6 +588,19 @@
       "pergunta": "Quem na empresa tem acesso a cada conta (Perfil da Empresa no Google, domínio, Instagram, WhatsApp) e como montar uma lista de acessos e responsáveis para agir rápido em golpe ou saída de funcionário (conferir nas páginas oficiais de gerenciamento de usuários de cada plataforma; não repetir dono-do-perfil-da-empresa-no-google)",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "whatsapp-marketing-fim-cloud-api",
+      "servico": "atendimento",
+      "pergunta": "Promoções pela API do WhatsApp: fim do marketing na Cloud API em 13/10/2027",
+      "situacao": "usado",
+      "slug": "whatsapp-api-promocoes-fim-na-cloud-api-outubro-2027"
+    },
+    {
+      "id": "marketing-messages-api-abril-2027",
+      "servico": "atendimento",
+      "pergunta": "Perto de 13/04/2027, conferir na documentação oficial da Marketing Messages API se o calendário mudou e atualizar o artigo whatsapp-api-promocoes-fim-na-cloud-api-outubro-2027",
+      "situacao": "ideia"
     }
   ]
 }

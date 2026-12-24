@@ -1,0 +1,177 @@
+{
+  "turno": "2026-12-24-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "whatsapp-api-promocoes-fim-na-cloud-api-outubro-2027",
+  "inicio": "2026-12-24T08:06:35-03:00",
+  "fim": "2026-12-24T08:12:53-03:00",
+  "motivo": "Mudança oficial com data marcada que afeta quem manda promoções pela API do WhatsApp (sistemas de atendimento, CRM, disparo): a Meta encerra o marketing pela Cloud API em 13/10/2027 e bloqueia contas novas a partir de 13/04/2027. Documentação oficial aberta e lida; nenhum artigo do blog tratava do assunto. Serviço principal atendimento/automação, diferente do artigo anterior (consultoria).",
+  "temas": [
+    {
+      "tema": "Fim do marketing pela Cloud API do WhatsApp (13/10/2027) e migração para a Marketing Messages API",
+      "notas": "utilidade 4, servico 5, busca 3, original 5",
+      "decisao": "escolhido",
+      "motivo": "Maior soma; prazo oficial concreto; fonte oficial completa lida; tema inédito no blog."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação em serviço com hora marcada (pauta politica-cancelamento-servico-agendado)",
+      "notas": "utilidade 4, servico 4, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Sobreposição grande com sinal-por-pix-horario-marcado; busca trouxe só cartilhas e guias sem regra objetiva."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (pauta informacoes-obrigatorias-venda-online)",
+      "notas": "utilidade 4, servico 5, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "Decreto 7.962 já aparece em oito artigos; serviço lojas também foi o da manhã anterior."
+    },
+    {
+      "tema": "Botão de mensagem do Perfil da Empresa com WhatsApp e Messenger",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Já coberto por whatsapp-no-perfil-da-empresa-no-google; novidade vista só em resumo de busca."
+    },
+    {
+      "tema": "Atualização de preços da API do WhatsApp em 1º/01/2027",
+      "notas": "utilidade 2, servico 4, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Página oficial não cita mudança para o Brasil; já tratado em whatsapp-api-cobranca-em-reais-migracao."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business Google Perfil da Empresa Pix novidade dezembro 2026 pequenas empresas",
+    "política de cancelamento serviço agendado CDC cobrança remarcação salão clínica Procon",
+    "Google Business Profile update December 2026 new feature merchants",
+    "WhatsApp Business Platform changes January 2027 developers pricing policy",
+    "Meta \"Marketing Messages API\" Cloud API marketing templates deprecation 2027 site:developers.facebook.com"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://developers.facebook.com/docs/whatsapp/marketing-messages-api-for-whatsapp/",
+      "lida": true,
+      "como": "WebFetch + curl (texto extraído)",
+      "observacao": "Atualizada em 11/12/2026; calendário e recomendações."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/route-template-messages",
+      "lida": true,
+      "como": "curl (texto extraído)",
+      "observacao": "Reclassificação de categoria e roteamento."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/onboarding",
+      "lida": true,
+      "como": "curl (texto extraído)",
+      "observacao": "Número, verificação, termos, compartilhamento de eventos."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/get-started",
+      "lida": true,
+      "como": "curl (texto extraído)",
+      "observacao": "Exceções geográficas; usuários do app Business."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/onboard-business-customers",
+      "lida": true,
+      "como": "curl (texto extraído)",
+      "observacao": "Métricas de conversão; app Business continua um a um."
+    },
+    {
+      "url": "https://developers.facebook.com/docs/whatsapp/pricing/updates-to-pricing/",
+      "lida": true,
+      "como": "WebFetch + curl",
+      "observacao": "Conferência de mudanças de 1º/01/2027; não usada como fonte do artigo."
+    },
+    {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/features",
+      "lida": true,
+      "como": "curl pelo revisor",
+      "observacao": "Usada pelo revisor para mostrar que relatório de cliques não é exclusivo; frase corrigida; não citada."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://developers.facebook.com/docs/whatsapp/marketing-messages/features/",
+      "motivo": "Endereço antigo retornou página vazia ao curl; não usada."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Cloud API deixa de aceitar marketing em 13/10/2027; envio passa a dar erro",
+      "fonte": "https://developers.facebook.com/docs/whatsapp/marketing-messages-api-for-whatsapp/",
+      "trecho": "October 13, 2027. Global sunset of support for marketing messages on Cloud API. After this date, sending marketing messages on Cloud API will produce an error."
+    },
+    {
+      "afirmacao": "Contas criadas a partir de 13/04/2027 não mandam marketing pela Cloud API; as anteriores até outubro",
+      "fonte": "https://developers.facebook.com/docs/whatsapp/marketing-messages-api-for-whatsapp/",
+      "trecho": "Any new Messaging account created on or after this date will not be able to send marketing messages via Cloud API. They can continue to send marketing messages via Marketing Messages API for WhatsApp."
+    },
+    {
+      "afirmacao": "GA em 19/11/2025 e anúncio em 13/10/2026",
+      "fonte": "https://developers.facebook.com/docs/whatsapp/marketing-messages-api-for-whatsapp/",
+      "trecho": "November 19, 2025. After months of open beta, Marketing Messages API for WhatsApp goes live to general availability. October 13, 2026. Global announcement of sunsetting support for marketing messages on Cloud API."
+    },
+    {
+      "afirmacao": "Serviço, autenticação e utilidade continuam na Cloud API; chamadas não afetadas",
+      "fonte": "https://developers.facebook.com/docs/whatsapp/marketing-messages-api-for-whatsapp/",
+      "trecho": "Service, authentication, and utility messages will continue to be supported on the Cloud API. The October 2027 change applies only to sending marketing messages. It doesn’t affect WhatsApp Business Calling"
+    },
+    {
+      "afirmacao": "Integração leva cerca de duas semanas; utilidade reclassificada vai para a MM API",
+      "fonte": "https://developers.facebook.com/docs/whatsapp/marketing-messages-api-for-whatsapp/",
+      "trecho": "Most integrations may take about two weeks. Check your reclassified traffic. Utility messages reclassified as marketing must route to MM API for WhatsApp."
+    },
+    {
+      "afirmacao": "Mesmo modelo de cobrança, mesmos números e modelos",
+      "fonte": "https://developers.facebook.com/docs/whatsapp/marketing-messages-api-for-whatsapp/",
+      "trecho": "MM API for WhatsApp offers a similar technical schema and the same billing model as Cloud API, and you can use existing phone numbers and MM templates."
+    },
+    {
+      "afirmacao": "Categoria do modelo pode mudar de utilidade para marketing",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/route-template-messages",
+      "trecho": "For example, a template created as UTILITY can be updated to MARKETING if its content is promotional."
+    },
+    {
+      "afirmacao": "Sem nova verificação nem números novos",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/onboarding",
+      "trecho": "If a business phone number is already registered on Cloud API, verification is not required when registering for MM API for WhatsApp. MM API for WhatsApp registration adds no new phone numbers."
+    },
+    {
+      "afirmacao": "Aceite dos termos por quem tem controle total do portfólio no Gerenciador do WhatsApp",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/onboarding",
+      "trecho": "You can instruct your business customers to have someone with full control to the business portfolio to accept the Terms of Service and onboard MM API for WhatsApp through WhatsApp Manager."
+    },
+    {
+      "afirmacao": "Eventos compartilhados com a Meta, que diz não vender; compartilhamento pode ser desligado",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/onboarding",
+      "trecho": "Meta does not sell your or your subscribers’ data; this data is used solely to optimize the performance of marketing campaigns. If you wish to disable sharing event activity, toggle it off in WhatsApp Business account setting"
+    },
+    {
+      "afirmacao": "Usuários do app Business podem entrar e continuam respondendo um a um",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/onboard-business-customers",
+      "trecho": "will then be able to use your app to message their customers at scale, but still have the ability to send messages on a one-to-one basis using the WhatsApp Business app."
+    },
+    {
+      "afirmacao": "Métricas de conversão no site e no app",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/onboard-business-customers",
+      "trecho": "Integrate with the Insights API to view the metrics as Cloud API (sent/read/delivered), plus new metrics like Website and App conversions."
+    },
+    {
+      "afirmacao": "Teste A/B de ~12 milhões de mensagens na Índia, jan/2025",
+      "fonte": "https://developers.facebook.com/docs/whatsapp/marketing-messages-api-for-whatsapp/",
+      "trecho": "Meta conducted an AB test with approximately 12 million delivered marketing messages sent by advertisers in India between January 1, 2025, and January 31, 2025."
+    },
+    {
+      "afirmacao": "Brasil fora das exceções geográficas",
+      "fonte": "https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/get-started",
+      "trecho": "European Economic Area, United Kingdom, Japan, South Korea, Nigeria, South Africa, Thailand ... will not receive delivery optimizations."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu contra o texto das fontes: aprovado com correções. Corrigidos: recursos apresentados como exclusivos (relatório de cliques não é; trocado por métricas de conversão, com fonte acrescentada); frase sobre o app no celular reformulada como ausência na documentação; exemplo da loja deixa claro que o envio é recusado; compartilhamento de eventos é automático e pode ser desligado; prazo em reais restrito a quem paga em dólar; troca de fornecedor não implica conta nova; 'disponível para todos' trocado por disponibilidade geral; teste da Meta descrito com tipo e tamanho; 'serviço' desambiguado; chamada do atendimento com IA ajustada."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
