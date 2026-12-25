@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-25-tarde",
-  "situacao": "enviado",
+  "situacao": "atualizado",
   "acao": "atualizacao",
   "artigo": "perfil-da-empresa-novo-nao-aparece-no-google",
   "inicio": "2026-12-25T18:09:08-03:00",
@@ -93,6 +93,10 @@
     "observacoes": "Subagente conferiu as 8 afirmações contra o texto original: todas conferem. Ajustes aplicados: 'e' trocado por 'ou' na lista de critérios dos métodos; parêntese em 'Três prazos' passou a falar da verificação, não da análise de 5 dias; recomendação final passou a citar o e-mail que aparece na tela de verificação, não 'o e-mail da empresa'."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-25T21:12:39.245Z",
+    "url": "https://blog.spolaortecnologia.com.br/perfil-da-empresa-novo-nao-aparece-no-google",
+    "commit": "973f5abfaeb3783f5a839ff4858ebdc66339b650",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
