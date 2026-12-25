@@ -608,6 +608,20 @@
       "pergunta": "Perto de 01/03/2027, conferir se a versão 7.4 dos Requisitos Mínimos do Pix entrou em vigor sem mudanças no alerta de contato salvo e atualizar o artigo nome-que-aparece-no-pix-da-empresa (conferir no Regulamento Pix do Banco Central)",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "perfil-novo-nao-aparece",
+      "servico": "consultoria",
+      "pergunta": "Perfil da Empresa novo que não aparece no Google: prazo de até 30 dias e o que conferir",
+      "situacao": "usado",
+      "slug": "perfil-da-empresa-novo-nao-aparece-no-google"
+    },
+    {
+      "id": "verificacao-rapida-perfil-google",
+      "servico": "consultoria",
+      "pergunta": "Verificação mais rápida por telefone e e-mail no Perfil da Empresa (noticiada pelo Search Engine Roundtable em 24/12/2026): conferir na ajuda oficial 7107242 se o prazo de até 5 dias úteis mudou e atualizar o artigo perfil-da-empresa-novo-nao-aparece-no-google",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }

@@ -1,0 +1,147 @@
+{
+  "turno": "2026-12-25-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "perfil-da-empresa-novo-nao-aparece-no-google",
+  "inicio": "2026-12-25T08:06:33-03:00",
+  "fim": "2026-12-25T08:10:31-03:00",
+  "motivo": "Em 17/12/2026 a ajuda oficial do Perfil da Empresa (em inglês) passou a dizer que um perfil novo ou recém-verificado pode levar até 30 dias para aparecer de forma consistente; a versão pt-BR ainda não traz a frase. É uma dúvida frequente de quem acabou de criar o perfil, e nenhum artigo do blog trata dela. O artigo anterior foi de lojas/automação, então variamos o serviço.",
+  "temas": [
+    {
+      "tema": "Perfil da Empresa novo não aparece no Google: prazo de até 30 dias e o que conferir",
+      "notas": "utilidade 4, servico 3, busca 5, original 5",
+      "decisao": "escolhido",
+      "motivo": "Mudança recente em página oficial, verificável, com orientação prática; não repete artigos existentes sobre o perfil."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação para serviço com hora marcada (pauta politica-cancelamento-servico-agendado)",
+      "notas": "utilidade 5, servico 5, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Exige leitura cuidadosa do CDC e de orientações de Procon/Idec; sobreposição parcial com sinal-por-pix-horario-marcado. Fica para turno com mais tempo de pesquisa jurídica."
+    },
+    {
+      "tema": "Agendar por mensagem custa caro: quando migrar para agendamento online (pauta agenda-por-mensagem)",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Pouco a acrescentar sem dados próprios; risco de texto genérico."
+    },
+    {
+      "tema": "Novidades do WhatsApp Business em dezembro de 2026",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Busca não trouxe anúncio oficial novo do mês; itens encontrados já cobertos ou de fontes não oficiais."
+    }
+  ],
+  "pesquisas": [
+    "Google Perfil da Empresa novidades dezembro 2026",
+    "política de cancelamento agendamento serviço CDC cobrança cancelamento em cima da hora Procon",
+    "WhatsApp Business novidade dezembro 2026 empresas",
+    "Google Business Profile help new profile up to 30 days to appear in Search"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/2911778?hl=en",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Traz a frase dos 30 dias."
+    },
+    {
+      "url": "https://support.google.com/business/answer/2911778?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Ainda sem a frase dos 30 dias em 25/12/2026."
+    },
+    {
+      "url": "https://support.google.com/business/answer/145585?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/business/answer/7107242?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/business/answer/3038311?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/business/answer/3038177?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://support.google.com/business/answer/7091?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.seroundtable.com/google-maps-listings-30-days-42780.html",
+      "lida": true,
+      "como": "WebFetch + curl",
+      "observacao": "Data 17/12/2026, Barry Schwartz."
+    },
+    {
+      "url": "https://bigdatauniversity.com.br/perfil-da-empresa-no-google-30-dias-para-aparecer/",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Usada só para achar a fonte primária; não citada."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://support.google.com/business/troubleshooter/1386120?hl=pt-BR",
+      "motivo": "Redirecionou para o conteúdo de 145585; não citada separadamente."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Perfil novo ou recém-verificado pode levar até 30 dias para aparecer de forma consistente; suporte não muda posição manualmente",
+      "fonte": "https://support.google.com/business/answer/2911778?hl=en",
+      "trecho": "It can take up to 30 days for a new or recently verified profile to show up consistently in search results. [...] Support teams can't manually change your ranking."
+    },
+    {
+      "afirmacao": "A mudança foi noticiada em 17/12/2026 pelo Search Engine Roundtable",
+      "fonte": "https://www.seroundtable.com/google-maps-listings-30-days-42780.html",
+      "trecho": "It can take up to 30 days for a new or recently verified profile to show up consistently in search results."
+    },
+    {
+      "afirmacao": "Só empresas verificadas mostram informações; rankings de novas empresas até um mês; mudanças até três dias; perfil suspenso não aparece",
+      "fonte": "https://support.google.com/business/answer/145585?hl=pt-BR",
+      "trecho": "somente empresas verificadas podem mostrar informações comerciais no Maps e na Pesquisa. [...] Os rankings de novas empresas podem levar até um mês para aparecer nos resultados da pesquisa."
+    },
+    {
+      "afirmacao": "Verificação: análise até 5 dias úteis; cartão-postal até 14 dias, expira em 30; não editar nome/endereço/categoria",
+      "fonte": "https://support.google.com/business/answer/7107242?hl=pt-BR",
+      "trecho": "as análises de verificação levam até 5 dias úteis. [...] a maioria dos códigos chega em até 14 dias. [...] Os códigos de verificação expiram depois de 30 dias."
+    },
+    {
+      "afirmacao": "Edições geralmente 10 minutos, às vezes até 30 dias, status Pendente",
+      "fonte": "https://support.google.com/business/answer/3038311?hl=pt-BR",
+      "trecho": "Pendente: a edição ainda está em revisão. Esse processo geralmente leva 10 minutos, mas às vezes pode demorar até 30 dias."
+    },
+    {
+      "afirmacao": "Nome real; informações desnecessárias podem suspender; escritório virtual não qualificado; serviço local não mostra endereço",
+      "fonte": "https://support.google.com/business/answer/3038177?hl=pt-BR",
+      "trecho": "Não é permitido adicionar informações desnecessárias no nome da empresa. Isso pode resultar na suspensão do seu Perfil da Empresa."
+    },
+    {
+      "afirmacao": "Não há como pedir ou pagar por classificação melhor; destaque considera links e avaliações",
+      "fonte": "https://support.google.com/business/answer/7091?hl=pt-BR",
+      "trecho": "não há como solicitar ou pagar por uma classificação local melhor no Google."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as 8 afirmações contra o texto original (todas conferem) e apontou: generalização na abertura ('sem verificação não aparece') — trocada pela frase literal da ajuda; afirmação sem fonte sobre edições em sequência — substituída pelo aviso da página de verificação; 'perfil duplicado complica' sem fonte — reescrito apontando a página oficial; mistura de listas da página 7091, contagem do prazo, 'caixa de entrada' e 'dizem a mesma coisa' — corrigidos. Links internos e de serviço conferidos."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
