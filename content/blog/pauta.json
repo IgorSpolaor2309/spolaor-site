@@ -620,6 +620,13 @@
       "id": "verificacao-rapida-perfil-google",
       "servico": "consultoria",
       "pergunta": "Verificação mais rápida por telefone e e-mail no Perfil da Empresa (noticiada pelo Search Engine Roundtable em 24/12/2026): conferir na ajuda oficial 7107242 se o prazo de até 5 dias úteis mudou e atualizar o artigo perfil-da-empresa-novo-nao-aparece-no-google",
+      "situacao": "usado",
+      "slug": "perfil-da-empresa-novo-nao-aparece-no-google"
+    },
+    {
+      "id": "faster-pt-br-perfil-google",
+      "servico": "consultoria",
+      "pergunta": "Acompanhar se a dica do rótulo 'Faster' chega à versão pt-BR da ajuda 7107242 (e com que nome); se chegar, atualizar o artigo perfil-da-empresa-novo-nao-aparece-no-google",
       "situacao": "ideia",
       "slug": null
     }

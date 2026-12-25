@@ -1,0 +1,98 @@
+{
+  "turno": "2026-12-25-tarde",
+  "situacao": "enviado",
+  "acao": "atualizacao",
+  "artigo": "perfil-da-empresa-novo-nao-aparece-no-google",
+  "inicio": "2026-12-25T18:09:08-03:00",
+  "fim": "2026-12-25T18:11:31-03:00",
+  "motivo": "A novidade do dia (rótulo 'Faster' para verificação por telefone e e-mail na ajuda oficial em inglês, noticiado em 24/12/2026) complementa diretamente o artigo da manhã sobre perfil novo que não aparece; pela regra do turno da tarde, atualizamos esse artigo em vez de criar outro. Aproveitamos para incluir a verificação instantânea (Search Console ou em massa), já descrita na ajuda e ausente do texto.",
+  "temas": [
+    {
+      "tema": "Verificação mais rápida no Perfil da Empresa (rótulo 'Faster') como complemento do artigo da manhã",
+      "notas": "utilidade 4, servico 3, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Complementa o artigo da manhã com mudança oficial verificável; item da pauta verificacao-rapida-perfil-google."
+    },
+    {
+      "tema": "Política de cancelamento e remarcação para serviço com hora marcada (pauta)",
+      "notas": "utilidade 5, servico 5, busca 3, original 3",
+      "decisao": "adiado",
+      "motivo": "Exige pesquisa jurídica longa (CDC, Procon); a regra da tarde prioriza complementar o artigo da manhã."
+    },
+    {
+      "tema": "Botão de mensagem no Google Maps levando ao WhatsApp",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Só fonte secundária encontrada e já coberto por whatsapp-no-perfil-da-empresa-no-google."
+    }
+  ],
+  "pesquisas": [
+    "seroundtable Google Business Profile faster verification label phone email",
+    "Google Perfil da Empresa WhatsApp Business Instagram novidade dezembro 2026"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/7107242?hl=en",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Traz a dica 'Faster' em telefone e e-mail; prazo de 5 dias úteis mantido."
+    },
+    {
+      "url": "https://support.google.com/business/answer/7107242?hl=pt-BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Sem a dica 'Faster' em 25/12/2026."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "24/12/2026, Barry Schwartz; achada pela página inicial do site."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Rótulo 'Faster' ao lado de telefone ou e-mail; escolhê-lo acelera a verificação; Google pode usar dados de fonte confiável",
+      "fonte": "https://support.google.com/business/answer/7107242?hl=en",
+      "trecho": "You may find a \"Faster\" label next to a phone number. You can verify your Business Profile faster if you select an option with this label. In some cases, to help speed up the process, we may use the phone numbers provided by a trusted source."
+    },
+    {
+      "afirmacao": "Noticiado em 24/12/2026 pelo Search Engine Roundtable",
+      "fonte": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html",
+      "trecho": "Google added new \"Faster\" options to verify your phone number and email address within Google Business Profiles."
+    },
+    {
+      "afirmacao": "Prazo de análise de até 5 dias úteis continua na página",
+      "fonte": "https://support.google.com/business/answer/7107242?hl=en",
+      "trecho": "verification reviews take up to 5 business days. On rare occasions, reviews may take longer."
+    },
+    {
+      "afirmacao": "Métodos definidos automaticamente, não podem ser trocados; dependem de tipo, informações públicas, região ou horário",
+      "fonte": "https://support.google.com/business/answer/7107242?hl=pt-BR",
+      "trecho": "os métodos de verificação são determinados de forma automática pelo Google e não podem ser alterados. [...] As opções de verificação disponíveis dependem do tipo de empresa, das informações públicas, da região ou do horário de funcionamento."
+    },
+    {
+      "afirmacao": "URA não recebe o código",
+      "fonte": "https://support.google.com/business/answer/7107242?hl=pt-BR",
+      "trecho": "Os sistemas de unidade de resposta audível (URA) não vão receber o código."
+    },
+    {
+      "afirmacao": "Verificação instantânea pode acontecer com Search Console ou verificação em massa",
+      "fonte": "https://support.google.com/business/answer/7107242?hl=pt-BR",
+      "trecho": "Em alguns casos, o Google verifica um perfil instantaneamente. Isso pode acontecer quando: você verifica seu site com o Google Search Console. [...] você usa a verificação em massa."
+    },
+    {
+      "afirmacao": "É preciso conseguir usar o e-mail da tela de verificação",
+      "fonte": "https://support.google.com/business/answer/7107242?hl=pt-BR",
+      "trecho": "confira se você pode usar o endereço de e-mail na tela de verificação."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as 8 afirmações contra o texto original: todas conferem. Ajustes aplicados: 'e' trocado por 'ou' na lista de critérios dos métodos; parêntese em 'Três prazos' passou a falar da verificação, não da análise de 5 dias; recomendação final passou a citar o e-mail que aparece na tela de verificação, não 'o e-mail da empresa'."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

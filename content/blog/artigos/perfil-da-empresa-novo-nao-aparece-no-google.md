@@ -4,7 +4,7 @@
   "descricao": "O Google diz que um perfil novo ou recém-verificado pode levar até 30 dias para aparecer de forma consistente. Veja o que conferir enquanto espera.",
   "status": "publicado",
   "publicadoEm": "2026-12-25T08:45:00-03:00",
-  "atualizadoEm": "2026-12-25T08:45:00-03:00",
+  "atualizadoEm": "2026-12-25T18:40:00-03:00",
   "turno": "2026-12-25-manha",
   "servicos": ["consultoria", "sites"],
   "fontes": [
@@ -33,6 +33,18 @@
       "trecho": "Para manter a integridade do seu Perfil da Empresa, as análises de verificação levam até 5 dias úteis. Em raras ocasiões, elas podem levar mais tempo."
     },
     {
+      "titulo": "Verify your business on Google (Google Business Profile Help, em inglês)",
+      "url": "https://support.google.com/business/answer/7107242?hl=en",
+      "consultadoEm": "2026-12-25",
+      "trecho": "You may find a \"Faster\" label next to a phone number. You can verify your Business Profile faster if you select an option with this label. In some cases, to help speed up the process, we may use the phone numbers provided by a trusted source."
+    },
+    {
+      "titulo": "Google Business Profile Adds Faster Phone & Email Verification (Search Engine Roundtable, Barry Schwartz, 24/12/2026)",
+      "url": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html",
+      "consultadoEm": "2026-12-25",
+      "trecho": "Google added new \"Faster\" options to verify your phone number and email address within Google Business Profiles."
+    },
+    {
       "titulo": "Entenda o que acontece com as edições do seu Perfil da Empresa (Ajuda do Perfil da Empresa no Google)",
       "url": "https://support.google.com/business/answer/3038311?hl=pt-BR",
       "consultadoEm": "2026-12-25",
@@ -58,7 +70,8 @@
     }
   ],
   "historico": [
-    { "em": "2026-12-25T08:45:00-03:00", "turno": "2026-12-25-manha", "tipo": "publicacao", "resumo": "Publicação." }
+    { "em": "2026-12-25T08:45:00-03:00", "turno": "2026-12-25-manha", "tipo": "publicacao", "resumo": "Publicação." },
+    { "em": "2026-12-25T18:40:00-03:00", "turno": "2026-12-25-tarde", "tipo": "atualizacao", "resumo": "Acrescentada a seção sobre verificação mais rápida: o rótulo 'Faster' para telefone e e-mail, incluído na ajuda em inglês e noticiado em 24/12/2026, e a verificação instantânea pelo Search Console ou em massa, já descrita na ajuda." }
   ]
 }
 ---
@@ -78,11 +91,25 @@ Na prática, as duas páginas apontam na mesma direção: nas primeiras semanas,
 
 Quem acabou de criar o perfil costuma juntar tudo em um "ainda não apareceu". Pelas páginas do Google, são etapas diferentes:
 
-- **Verificação.** Depois de seguir os passos, o Google analisa as informações. Segundo a [página de verificação](https://support.google.com/business/answer/7107242?hl=pt-BR), essa análise leva até 5 dias úteis e, em raras ocasiões, mais. Quando a verificação é por cartão-postal, a maioria dos códigos chega em até 14 dias e o código expira depois de 30 dias. Se a empresa for verificada, o Google manda um e-mail de confirmação.
+- **Verificação.** Depois de seguir os passos, o Google analisa as informações. Segundo a [página de verificação](https://support.google.com/business/answer/7107242?hl=pt-BR), essa análise leva até 5 dias úteis e, em raras ocasiões, mais (veja abaixo os casos em que a verificação pode ser mais rápida). Quando a verificação é por cartão-postal, a maioria dos códigos chega em até 14 dias e o código expira depois de 30 dias. Se a empresa for verificada, o Google manda um e-mail de confirmação.
 - **Aparecer de forma consistente na busca.** É o prazo de até 30 dias que o Google indica para um perfil novo ou recém-verificado aparecer de forma consistente.
 - **Edições.** Cada mudança feita depois (nome, horário, telefone, endereço) passa por revisão. A [página sobre edições](https://support.google.com/business/answer/3038311?hl=pt-BR) diz que isso geralmente leva 10 minutos, mas às vezes pode demorar até 30 dias, e que a edição aparece como "Pendente" enquanto está em análise. Já a página "Encontrar sua empresa no Google" diz que as mudanças nos resultados de pesquisa podem levar até três dias para aparecer.
 
 Ou seja, um perfil verificado ontem e editado hoje pode estar em mais de uma fila ao mesmo tempo.
+
+## Como a verificação pode andar mais rápido
+
+A [página de verificação em inglês](https://support.google.com/business/answer/7107242?hl=en) ganhou uma dica nova, noticiada em 24/12/2026 pelo Search Engine Roundtable ([reportagem de Barry Schwartz](https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html)). Na verificação por telefone, SMS ou e-mail, pode aparecer um rótulo "Faster" (mais rápido) ao lado de um número de telefone ou de um endereço de e-mail. Segundo o Google, escolher a opção com esse rótulo faz a verificação andar mais rápido, e, em alguns casos, o Google pode usar números e e-mails informados por uma fonte confiável para acelerar o processo.
+
+O que a página não diz: quanto mais rápido fica, nem quem é essa fonte confiável. O prazo de análise de até 5 dias úteis continua escrito na mesma página. Quando consultamos, em 25/12/2026, a versão em português ainda não trazia a dica, então não sabemos com que nome o rótulo aparece para quem usa o Google em português.
+
+Outros pontos da mesma página, que valem nas duas línguas:
+
+- **Quem escolhe o método é o Google.** Os métodos de verificação são definidos automaticamente e não podem ser trocados. Eles dependem do tipo de empresa, das informações públicas, da região ou do horário de funcionamento.
+- **Telefone com atendimento eletrônico não recebe o código.** É preciso conseguir atender o telefone da empresa ou receber SMS; sistemas de atendimento automático (URA) não recebem o código.
+- **Em alguns casos, a verificação é instantânea.** O Google cita dois: quando a empresa verifica o próprio site no Google Search Console e quando usa a verificação em massa. A página diz que isso "pode acontecer", não que sempre acontece.
+
+Na prática, recomendamos começar a verificação com acesso ao telefone da empresa e ao e-mail que aparecer na tela de verificação, porque o Google pede que você consiga atender o número ou usar esse endereço. E, se a empresa tem site, vale conferir se ele já está verificado no Search Console.
 
 ## O que conferir enquanto espera
 
