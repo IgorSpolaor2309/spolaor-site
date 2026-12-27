@@ -7,11 +7,11 @@
  */
 (function () {
     var corpo = document.body;
-    var FIM = new Date(corpo.dataset.fim || '2026-12-31T23:59:59-03:00').getTime();
+    var FIM = new Date(corpo.dataset.fim || '2027-01-31T23:59:59-03:00').getTime();
     var REVELAR_EM = parseFloat(corpo.dataset.revelar || '62'); // segundos do vídeo
     var CHAVE = 'spolaor-oferta-viu-' + (corpo.dataset.servico || 'pagina');
 
-    /* ---------- Contagem real até 31/12 (igual para todo mundo, não reinicia) ---------- */
+    /* ---------- Contagem real até a data de data-fim (igual para todo mundo, não reinicia) ---------- */
     var faixa = document.getElementById('faixa');
     var campos = {
         d: document.getElementById('cd-dias'),
@@ -22,7 +22,7 @@
     function dois(n) { return String(n).padStart(2, '0'); }
     function encerrar() {
         faixa.classList.add('encerrada');
-        document.getElementById('faixa-texto').textContent = 'A oferta de fim de ano terminou em 31/12.';
+        document.getElementById('faixa-texto').textContent = 'A oferta terminou em ' + new Date(FIM).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', timeZone: 'America/Sao_Paulo' }) + '.';
         document.getElementById('faixa-contagem').hidden = true;
         document.querySelectorAll('[data-compra]').forEach(function (el) { el.hidden = true; });
         var fim = document.getElementById('oferta-encerrada');
@@ -115,7 +115,12 @@
         var link = el.dataset.link || '';
         var semLink = link.indexOf('COLE_') === 0;
         el.href = semLink ? '#' : link;
-        if (semLink) { el.title = 'Link de pagamento ainda não colado'; }
+        if (semLink && el.classList.contains('link-vista')) {
+            // Sem link à vista ainda: leva para o contato em vez de ficar sem ação.
+            el.href = '/contato';
+            el.textContent = 'Prefere pagar à vista? Fale com a gente';
+            semLink = false;
+        } else if (semLink) { el.title = 'Link de pagamento ainda não colado'; }
         else { el.target = '_blank'; el.rel = 'noopener'; }
         el.addEventListener('click', function (ev) {
             if (!aceite.checked) { ev.preventDefault(); alertar(); return; }
