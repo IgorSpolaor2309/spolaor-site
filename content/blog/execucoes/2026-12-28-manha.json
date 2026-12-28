@@ -1,0 +1,136 @@
+{
+  "turno": "2026-12-28-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "perfil-comercial-whatsapp-business-o-que-preencher",
+  "inicio": "2026-12-28T08:06:33-03:00",
+  "fim": "2026-12-28T08:11:03-03:00",
+  "motivo": "Item da pauta (informacoes-empresa-no-perfil-whatsapp): a Política de Mensagens do WhatsApp Business exige no perfil um contato de suporte correto e atualizado, e a ajuda oficial detalha cada campo; nenhum artigo do blog trata do perfil comercial (o de IA só cita a exigência em uma linha). O artigo anterior foi de consultoria/sites; este é de atendimento.",
+  "temas": [
+    {
+      "tema": "Perfil comercial do WhatsApp Business: exigência da política e campos",
+      "notas": "utilidade 4, servico 4, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais abertas e completas; dúvida prática; serviço diferente do anterior."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 4, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto em loja-virtual-parece-golpe-o-que-o-cliente-confere (identificação, endereço, contato, atendimento)."
+    },
+    {
+      "tema": "Agendar por mensagem: quando migrar para agendamento online",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Exigiria dados de fonte não pesquisados nesta execução; fica na pauta."
+    },
+    {
+      "tema": "Novidades Google/WhatsApp/Instagram de dezembro de 2026",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Busca não trouxe mudança oficial nova e confirmada nas últimas semanas que não esteja coberta."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business Google Perfil da Empresa Instagram novidade dezembro 2026 pequenas empresas",
+    "Decreto 7.962/2013 informações obrigatórias loja virtual CNPJ endereço site",
+    "faq.whatsapp.com WhatsApp Business editar perfil comercial horário de funcionamento endereço descrição"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://whatsappbusiness.com/pt-br/policy/",
+      "lida": true,
+      "como": "curl + extração de texto (versão pt-BR; também a versão em inglês em https://whatsappbusiness.com/policy/)",
+      "observacao": "Página indica 'Última atualização: 1º de janeiro de 2026'. O artigo de 16/12 registrou 23/09/2026 para a mesma política em business.whatsapp.com; hoje a página mostra 1º/01/2026."
+    },
+    {
+      "url": "https://faq.whatsapp.com/577829787429875/?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText; WebFetch para conferência",
+      "observacao": ""
+    },
+    {
+      "url": "https://faq.whatsapp.com/665179381840568/?cms_platform=android&locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText; WebFetch para conferência",
+      "observacao": ""
+    },
+    {
+      "url": "https://faq.whatsapp.com/793641088597363/?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "A política exige perfil com contato de suporte (e-mail, site ou telefone), informações corretas e atualizadas, sem se passar por outra empresa",
+      "fonte": "https://whatsappbusiness.com/pt-br/policy/",
+      "trecho": "Mantenha um perfil do WhatsApp Business com informações de contato do suporte ao cliente, incluindo um ou mais dos seguintes dados: endereço de email, endereço do site ou número de telefone."
+    },
+    {
+      "afirmacao": "Violação pode levar a limitar ou remover o acesso",
+      "fonte": "https://whatsappbusiness.com/pt-br/policy/",
+      "trecho": "Se o conteúdo ou as ações violarem nossos termos ou políticas, poderemos limitar ou remover seu acesso aos nossos serviços."
+    },
+    {
+      "afirmacao": "Análise automatizada e humana sobre informações de perfil comercial",
+      "fonte": "https://whatsappbusiness.com/pt-br/policy/",
+      "trecho": "O WhatsApp pode usar técnicas de processamento automatizado e equipes de análise humana para detectar e analisar as informações disponíveis para nós, incluindo informações de conta, grupo e perfil comercial"
+    },
+    {
+      "afirmacao": "Catálogo segue a Política Comercial da Meta",
+      "fonte": "https://whatsappbusiness.com/pt-br/policy/",
+      "trecho": "Se você usar os Catálogos ou fornecer qualquer outra experiência comercial para vender produtos ou serviços, deverá cumprir as políticas e proibições listadas na"
+    },
+    {
+      "afirmacao": "O perfil mostra nome, descrição, endereço, horário, categoria e mês/ano de criação",
+      "fonte": "https://faq.whatsapp.com/577829787429875/?locale=pt_BR",
+      "trecho": "As informações incluem o nome, a descrição, o endereço, o horário de atendimento e a categoria da empresa. O mês e o ano de criação da sua conta do WhatsApp Business também são exibidos no seu perfil comercial."
+    },
+    {
+      "afirmacao": "Bloqueados com o número salvo veem perfil e catálogo",
+      "fonte": "https://faq.whatsapp.com/577829787429875/?locale=pt_BR",
+      "trecho": "Pessoas bloqueadas por você não conseguem enviar mensagens para você nem ver suas informações de visto por último, mas podem acessar seu perfil comercial e seu catálogo."
+    },
+    {
+      "afirmacao": "Perfil completo reduz dúvidas como horário",
+      "fonte": "https://faq.whatsapp.com/665179381840568/?cms_platform=android&locale=pt_BR",
+      "trecho": "Assim, você receberá menos mensagens com dúvidas relacionadas a assuntos como seu horário de atendimento, por exemplo."
+    },
+    {
+      "afirmacao": "Categoria: até três, sem personalizadas",
+      "fonte": "https://faq.whatsapp.com/665179381840568/?cms_platform=android&locale=pt_BR",
+      "trecho": "Selecione até três categorias relevantes para sua empresa."
+    },
+    {
+      "afirmacao": "Empresa sem endereço físico pode definir área de cobertura; pino muda só o mapa",
+      "fonte": "https://faq.whatsapp.com/665179381840568/?cms_platform=android&locale=pt_BR",
+      "trecho": "Esta empresa não tem um endereço físico > Definir área de cobertura."
+    },
+    {
+      "afirmacao": "Horário: específicos, sempre aberta, somente com hora marcada",
+      "fonte": "https://faq.whatsapp.com/665179381840568/?cms_platform=android&locale=pt_BR",
+      "trecho": "Somente com hora marcada: use o botão para selecionar os dias em que sua empresa atende com hora marcada."
+    },
+    {
+      "afirmacao": "Regras do nome comercial (maiúsculas, emoji, nome de pessoa, termo genérico, localização, <3 caracteres, WhatsApp) e exceção de estilo",
+      "fonte": "https://faq.whatsapp.com/793641088597363/?locale=pt_BR",
+      "trecho": "Uma localização geográfica (por exemplo: São Paulo)"
+    },
+    {
+      "afirmacao": "Conta comum: cliente vê o nome salvo ou só o número",
+      "fonte": "https://faq.whatsapp.com/793641088597363/?locale=pt_BR",
+      "trecho": "Caso não tenham seu número de telefone salvo nos contatos, os clientes verão o número que você usou para registrar sua conta comercial."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu contra os textos extraídos: aprovado com correções. Corrigido: 'primeiro item' virou 'um dos itens' (era o segundo); retirado 'única exigência' e 'opcional'; superlativo sobre horário trocado pelo exemplo da ajuda; regras do nome detalhadas conforme a fonte e exceção restrita às regras de escrita; parágrafo sobre API reduzido a recomendação; atribuição 'política do WhatsApp' no título; menção à Política Comercial da Meta para catálogo. Antes da revisão, removida inferência sobre data de criação após troca de número."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

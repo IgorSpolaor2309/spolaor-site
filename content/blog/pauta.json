@@ -481,8 +481,8 @@
       "id": "informacoes-empresa-no-perfil-whatsapp",
       "servico": "atendimento",
       "pergunta": "Perfil do WhatsApp Business: contato de suporte obrigatório pela política da Meta e o que mais preencher (conferir na Política de Mensagens e na ajuda oficial do WhatsApp)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "perfil-comercial-whatsapp-business-o-que-preencher"
     },
     {
       "id": "certificado-100-dias-marco-2027",
@@ -627,6 +627,13 @@
       "id": "faster-pt-br-perfil-google",
       "servico": "consultoria",
       "pergunta": "Acompanhar se a dica do rótulo 'Faster' chega à versão pt-BR da ajuda 7107242 (e com que nome); se chegar, atualizar o artigo perfil-da-empresa-novo-nao-aparece-no-google",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "catalogo-whatsapp-business-politica-comercial",
+      "servico": "lojas",
+      "pergunta": "Catálogo do WhatsApp Business: o que a Política Comercial da Meta proíbe vender e quando vale ter loja virtual além do catálogo (conferir na Política Comercial e na ajuda oficial do catálogo; não repetir vender-pelo-whatsapp-ou-loja-virtual-quando-mudar)",
       "situacao": "ideia",
       "slug": null
     }
