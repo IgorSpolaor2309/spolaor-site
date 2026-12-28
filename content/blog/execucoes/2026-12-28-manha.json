@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-28-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "perfil-comercial-whatsapp-business-o-que-preencher",
   "inicio": "2026-12-28T08:06:33-03:00",
@@ -131,6 +131,10 @@
     "observacoes": "Subagente conferiu contra os textos extraídos: aprovado com correções. Corrigido: 'primeiro item' virou 'um dos itens' (era o segundo); retirado 'única exigência' e 'opcional'; superlativo sobre horário trocado pelo exemplo da ajuda; regras do nome detalhadas conforme a fonte e exceção restrita às regras de escrita; parágrafo sobre API reduzido a recomendação; atribuição 'política do WhatsApp' no título; menção à Política Comercial da Meta para catálogo. Antes da revisão, removida inferência sobre data de criação após troca de número."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-28T11:12:16.131Z",
+    "url": "https://blog.spolaortecnologia.com.br/perfil-comercial-whatsapp-business-o-que-preencher",
+    "commit": "3a46baf40561e350891fac1320a744c07f3e057c",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
