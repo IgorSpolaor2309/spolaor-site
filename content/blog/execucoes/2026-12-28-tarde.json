@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-28-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "funcionario-saiu-quais-acessos-da-empresa-tirar",
   "inicio": "2026-12-28T18:09:10-03:00",
@@ -182,6 +182,10 @@
     "observacoes": "O subagente conferiu os textos extraídos e aprovou com correções. Os 7 trechos do frontmatter batem literalmente com as fontes. Corrigido: nomear aparelhos não depende da assinatura (só ver quem enviou depende); 'muita empresa descobre' virou 'a empresa pode descobrir'; 'só quem tem acesso total' foi limitado ao Meta Business Suite; o parágrafo sobre a senha compartilhada do Instagram foi suavizado e completado como recomendação; o aviso de tradução por IA passou a ser atribuído só à página do Google; 'publicam' virou 'gerenciam postagens'; o nome do ícone no Android, que não foi confirmado, virou 'abra o menu do app'; o trecho sobre o domínio virou recomendação; 'costuma' virou 'pode'; 'Pela' virou 'Segundo a'. Antes da revisão, já tinham sido retiradas a menção ao 'antigo Gerenciador de Negócios' e uma generalização sobre o domínio."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-28T21:15:57.028Z",
+    "url": "https://blog.spolaortecnologia.com.br/funcionario-saiu-quais-acessos-da-empresa-tirar",
+    "commit": "318c5ee28bd9229b7288d73f29fcf45bca522349",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
