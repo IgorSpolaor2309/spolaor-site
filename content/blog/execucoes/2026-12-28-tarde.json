@@ -1,0 +1,187 @@
+{
+  "turno": "2026-12-28-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "funcionario-saiu-quais-acessos-da-empresa-tirar",
+  "inicio": "2026-12-28T18:09:10-03:00",
+  "fim": "2026-12-28T18:14:48-03:00",
+  "motivo": "Não houve novidade oficial que corrigisse ou complementasse o artigo da manhã (perfil comercial do WhatsApp Business), então o turno publica um artigo novo. Item da pauta perfil-google-acessos-e-responsaveis: roteiro de acessos a tirar quando um funcionário sai (Perfil da Empresa no Google, portfólio da Meta, aparelhos conectados ao WhatsApp Business), com páginas oficiais abertas. O serviço principal é consultoria (o da manhã foi atendimento). O texto não repete dono-do-perfil-da-empresa-no-google: a parte do Google é curta e remete a ele.",
+  "temas": [
+    {
+      "tema": "Funcionário saiu: lista de acessos a tirar (Google, Meta, WhatsApp)",
+      "notas": "utilidade 5, servico 4, busca 3, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais abertas e completas; dúvida de operação; serviço diferente do turno da manhã."
+    },
+    {
+      "tema": "Perguntas e respostas sumiram do Perfil da Empresa no Google",
+      "notas": "utilidade 3, servico 3, busca 4, original 3",
+      "decisao": "descartado",
+      "motivo": "A ajuda oficial aberta (maps/answer/7421661) ainda descreve o recurso. A remoção aparece só em veículos de terceiros e não foi confirmada em página oficial."
+    },
+    {
+      "tema": "Política de cancelamento de serviço com hora marcada",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Boa parte já está em sinal-por-pix-horario-marcado. Não houve tempo de ler o CDC e o Idec para um ângulo novo."
+    },
+    {
+      "tema": "Complemento ao artigo da manhã (perfil comercial do WhatsApp Business)",
+      "notas": "utilidade 2, servico 3, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "A busca não trouxe novidade oficial de dezembro sobre o perfil comercial."
+    }
+  ],
+  "pesquisas": [
+    "Google Perfil da Empresa WhatsApp Business Instagram Pix novidade dezembro 2026",
+    "política de cancelamento consulta agendada cliente faltou cobrar taxa CDC Procon orientação",
+    "WhatsApp Business perfil comercial novidade dezembro 2026",
+    "Google Business Profile Q&A removed \"Ask Maps\" support.google.com business answer questions and answers",
+    "support.google.com business remover usuário Perfil da Empresa proprietário principal transferir funcionário saiu",
+    "facebook.com/business/help remover pessoa portfólio empresarial Meta Business Suite acesso",
+    "faq.whatsapp.com dispositivos conectados desconectar WhatsApp Business computador sair",
+    "remover pessoas do portfólio empresarial (facebook.com, meta.com)",
+    "dispositivos conectados desconectar (faq.whatsapp.com)",
+    "remove people from business portfolio Meta Business Suite help (facebook.com)",
+    "Instagram conta profissional remover acesso de pessoa Central de Ajuda"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/3403100?hl=pt-BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.facebook.com/business/help/1312088372467053?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.facebook.com/business/help/299504287548592?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.facebook.com/business/help/608572510632070?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://faq.whatsapp.com/647349420360876?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://faq.whatsapp.com/395911122612120/?cms_platform=android&locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://faq.whatsapp.com/1920866721452534/?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://faq.whatsapp.com/506595211487528/?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": "Lida, não citada."
+    },
+    {
+      "url": "https://www.facebook.com/business/help/2169003770027706?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": "Lida, não citada (adicionar pessoas; mesmo aviso sobre 'Pessoas' e acesso total)."
+    },
+    {
+      "url": "https://support.google.com/maps/answer/7421661?hl=pt-BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": "Lida para o tema de perguntas e respostas (descartado)."
+    },
+    {
+      "url": "https://support.google.com/business/answer/14919062?hl=pt-BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": "Lida para o tema de perguntas e respostas (descartado). Trata do fim do chat em 2024."
+    },
+    {
+      "url": "https://support.google.com/business/answer/4669092?hl=pt-BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": "Lida, não citada."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://www.seroundtable.com/google-maps-qa-feature-ask-40594.html",
+      "motivo": "Só apareceu na busca. Não foi aberta porque o tema foi descartado por falta de fonte oficial."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Só proprietários adicionam ou removem pessoas; administradores editam, respondem avaliações e gerenciam postagens",
+      "fonte": "https://support.google.com/business/answer/3403100?hl=pt-BR",
+      "trecho": "Os administradores, antes conhecidos como \"gerentes de local\", têm basicamente o mesmo acesso ao perfil que os proprietários. A única exceção é que eles não podem adicionar ou remover usuários nem excluir o perfil."
+    },
+    {
+      "afirmacao": "A pessoa removida recebe e-mail e as postagens e respostas dela continuam",
+      "fonte": "https://support.google.com/business/answer/3403100?hl=pt-BR",
+      "trecho": "Quando você remove um usuário, ele recebe um e-mail. Essa pessoa não pode mudar as informações comerciais nem realizar tarefas administrativas, mas as respostas a avaliações, postagens, comentários e outras ações dela vão permanecer no Perfil da Empresa."
+    },
+    {
+      "afirmacao": "Novo proprietário ou administrador espera sete dias para remover pessoas ou transferir a propriedade principal",
+      "fonte": "https://support.google.com/business/answer/3403100?hl=pt-BR",
+      "trecho": "Quando você se torna proprietário ou administrador de um perfil, é necessário esperar sete dias para gerenciar alguns recursos."
+    },
+    {
+      "afirmacao": "O proprietário principal só sai depois de transferir",
+      "fonte": "https://support.google.com/business/answer/3403100?hl=pt-BR",
+      "trecho": "se você for o proprietário principal, não poderá se remover até transferir a propriedade principal para outra pessoa."
+    },
+    {
+      "afirmacao": "Remover pessoas do portfólio na seção Pessoas",
+      "fonte": "https://www.facebook.com/business/help/1312088372467053?locale=pt_BR",
+      "trecho": "Também é possível remover pessoas do seu portfólio empresarial na seção Pessoas das Configurações."
+    },
+    {
+      "afirmacao": "Gerenciar > Remover acesso para um ativo; também pela seção Contas; se não vê Pessoas, talvez não tenha acesso total",
+      "fonte": "https://www.facebook.com/business/help/299504287548592?locale=pt_BR",
+      "trecho": "Para alterar as permissões para um ativo de negócios, clique em Gerenciar à direita dele. Em seguida, você pode fazer alterações e clicar em Salvar ou pode clicar em Remover acesso e confirmar."
+    },
+    {
+      "afirmacao": "Remover quem não entrou em 90 dias, e-mails sem relação com a empresa, controle total idealmente para 10 ou menos, duas pessoas ativas, exportar permissões",
+      "fonte": "https://www.facebook.com/business/help/608572510632070?locale=pt_BR",
+      "trecho": "Limite o controle total somente para quem precisa dele, idealmente 10 ou menos pessoas."
+    },
+    {
+      "afirmacao": "Até quatro aparelhos conectados e um celular; caminho Dispositivos conectados > Desconectar; desconexão após 30 dias de inatividade",
+      "fonte": "https://faq.whatsapp.com/647349420360876?locale=pt_BR",
+      "trecho": "O WhatsApp desconectará automaticamente os dispositivos conectados após 30 dias de inatividade."
+    },
+    {
+      "afirmacao": "Nomear aparelhos; com múltiplos atendentes (Meta Verified/Meta One) ver quem enviou; sem o recurso, até quatro aparelhos",
+      "fonte": "https://faq.whatsapp.com/395911122612120/?cms_platform=android&locale=pt_BR",
+      "trecho": "O número máximo de dispositivos para os quais você pode atribuir a conta comercial depende dos benefícios da assinatura do Meta Verified ou do Meta One."
+    },
+    {
+      "afirmacao": "Na verificação em duas etapas dá para alterar a senha e o e-mail",
+      "fonte": "https://faq.whatsapp.com/1920866721452534/?locale=pt_BR",
+      "trecho": "Você pode habilitar ou desabilitar esse recurso, alterar sua senha, atualizar seu endereço de email e analisar seus dispositivos confiáveis."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "O subagente conferiu os textos extraídos e aprovou com correções. Os 7 trechos do frontmatter batem literalmente com as fontes. Corrigido: nomear aparelhos não depende da assinatura (só ver quem enviou depende); 'muita empresa descobre' virou 'a empresa pode descobrir'; 'só quem tem acesso total' foi limitado ao Meta Business Suite; o parágrafo sobre a senha compartilhada do Instagram foi suavizado e completado como recomendação; o aviso de tradução por IA passou a ser atribuído só à página do Google; 'publicam' virou 'gerenciam postagens'; o nome do ícone no Android, que não foi confirmado, virou 'abra o menu do app'; o trecho sobre o domínio virou recomendação; 'costuma' virou 'pode'; 'Pela' virou 'Segundo a'. Antes da revisão, já tinham sido retiradas a menção ao 'antigo Gerenciador de Negócios' e uma generalização sobre o domínio."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

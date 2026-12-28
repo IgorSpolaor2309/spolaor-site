@@ -586,8 +586,8 @@
       "id": "perfil-google-acessos-e-responsaveis",
       "servico": "consultoria",
       "pergunta": "Quem na empresa tem acesso a cada conta (Perfil da Empresa no Google, domínio, Instagram, WhatsApp) e como montar uma lista de acessos e responsáveis para agir rápido em golpe ou saída de funcionário (conferir nas páginas oficiais de gerenciamento de usuários de cada plataforma; não repetir dono-do-perfil-da-empresa-no-google)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "funcionario-saiu-quais-acessos-da-empresa-tirar"
     },
     {
       "id": "whatsapp-marketing-fim-cloud-api",
@@ -634,6 +634,13 @@
       "id": "catalogo-whatsapp-business-politica-comercial",
       "servico": "lojas",
       "pergunta": "Catálogo do WhatsApp Business: o que a Política Comercial da Meta proíbe vender e quando vale ter loja virtual além do catálogo (conferir na Política Comercial e na ajuda oficial do catálogo; não repetir vender-pelo-whatsapp-ou-loja-virtual-quando-mudar)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "instagram-equipe-sem-senha-compartilhada",
+      "servico": "consultoria",
+      "pergunta": "Equipe usando o Instagram da empresa sem compartilhar a senha: como dar acesso pelo portfólio da Meta e o que cada permissão permite (conferir na Central de Ajuda para Empresas da Meta; complementar, sem repetir, funcionario-saiu-quais-acessos-da-empresa-tirar)",
       "situacao": "ideia",
       "slug": null
     }
