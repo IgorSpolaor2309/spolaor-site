@@ -1,0 +1,132 @@
+{
+  "turno": "2026-12-29-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "catalogo-whatsapp-business-o-que-a-meta-proibe",
+  "inicio": "2026-12-29T08:06:43-03:00",
+  "fim": "2026-12-29T08:12:31-03:00",
+  "motivo": "Dúvida de operação de quem vende pelo WhatsApp (item recusado no catálogo, o que pode ser vendido), com regras oficiais da Meta e do WhatsApp abertas e lidas; serviço principal lojas, diferente do artigo anterior (consultoria); complementa sem repetir vender-pelo-whatsapp-ou-loja-virtual-quando-mudar e perfil-comercial-whatsapp-business-o-que-preencher.",
+  "temas": [
+    {
+      "tema": "Catálogo do WhatsApp Business: o que a Política Comercial da Meta proíbe e o que fazer na recusa",
+      "notas": "utilidade 4, servico 4, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Item da pauta; fontes oficiais abertas sustentam todo o texto."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 5, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto em loja-virtual-parece-golpe-o-que-o-cliente-confere, cliente-desistiu-da-compra-online e pedido-atrasado-loja-virtual."
+    },
+    {
+      "tema": "Política de cancelamento para serviço com hora marcada",
+      "notas": "utilidade 4, servico 4, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Sobreposição com sinal-por-pix-horario-marcado; fontes achadas eram cartilhas sem regra clara sobre valor de multa."
+    },
+    {
+      "tema": "Novidades de dezembro no Perfil da Empresa / Pix",
+      "notas": "utilidade 3, servico 3, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Busca não trouxe mudança oficial nova relevante; resultados eram blogs de marketing."
+    }
+  ],
+  "pesquisas": [
+    "novidades dezembro 2026 Google Perfil da Empresa WhatsApp Business Pix mudança pequenas empresas",
+    "loja virtual informações obrigatórias Decreto 7.962 CNPJ endereço site dúvida",
+    "política de cancelamento horário marcado salão clínica CDC multa falta cliente Procon",
+    "WhatsApp Business catálogo produto rejeitado análise Política Comercial ajuda",
+    "Políticas de Comércio Meta transparency itens proibidos WhatsApp catálogo"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.facebook.com/policies_center/commerce",
+      "lida": true,
+      "como": "curl + extração de texto; WebFetch",
+      "observacao": "Página em inglês, sem data de atualização."
+    },
+    {
+      "url": "https://whatsappbusiness.com/pt-br/policy/?lang=pt_BR",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Última atualização 1º/01/2026; versão em inglês (business.whatsapp.com/policy) também lida."
+    },
+    {
+      "url": "https://faq.whatsapp.com/780175293074108/?locale=pt_BR",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Página carregada por JavaScript; curl só trouxe o título; citações literais obtidas por WebFetch."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://transparency.meta.com/pt-br/policies/commerce-policies/",
+      "motivo": "HTTP 404; não usada."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "As Políticas de Comércio valem para FB, IG, WhatsApp e Messenger e citam o catálogo do WhatsApp Business",
+      "fonte": "https://www.facebook.com/policies_center/commerce",
+      "trecho": "on Facebook, Instagram, WhatsApp, or Messenger services designed for commerce – including, but not limited to, Facebook Marketplace , Shops on Facebook and Instagram , and WhatsApp Business Catalog"
+    },
+    {
+      "afirmacao": "Suplementos ingeríveis e produtos de saúde são proibidos",
+      "fonte": "https://www.facebook.com/policies_center/commerce",
+      "trecho": "Commerce content may not promote the buying, selling, or trading of medical and healthcare products and services, including medical devices or ingestible supplements."
+    },
+    {
+      "afirmacao": "Cosméticos usados ou fora da embalagem original são proibidos",
+      "fonte": "https://www.facebook.com/policies_center/commerce",
+      "trecho": "Commerce content may not promote the buying, selling, or trading of cosmetics that have been used, or that are not sold in their original packaging."
+    },
+    {
+      "afirmacao": "Produtos digitais para baixar, assinaturas e contas são proibidos",
+      "fonte": "https://www.facebook.com/policies_center/commerce",
+      "trecho": "Commerce content may not promote the buying, selling, or trading of downloadable digital content, digital subscriptions or digital accounts."
+    },
+    {
+      "afirmacao": "Serviços são restritos, exceto no app WhatsApp Business",
+      "fonte": "https://www.facebook.com/policies_center/commerce",
+      "trecho": "Commerce content may not promote the buying, selling, or trading of services, except on the WhatsApp Business app or through Appointments in Facebook or Instagram ."
+    },
+    {
+      "afirmacao": "Consequências: recusa/remoção, suspensão, medidas adicionais na reincidência",
+      "fonte": "https://www.facebook.com/policies_center/commerce",
+      "trecho": "If you repeatedly post commerce content that violates our policies, we may take additional action on your account."
+    },
+    {
+      "afirmacao": "Vender pelo catálogo item proibido pode levar à proibição de usar o WhatsApp para Empresas",
+      "fonte": "https://whatsappbusiness.com/pt-br/policy/",
+      "trecho": "Se você usar os Catálogos ou fornecer qualquer outra experiência comercial para vender ou facilitar a troca de produtos ou serviços proibidos pela Política de Comércio da Meta , poderemos proibir você de usar todos ou alguns dos serviços do WhatsApp para Empresas."
+    },
+    {
+      "afirmacao": "Proibição vale independentemente de licença",
+      "fonte": "https://whatsappbusiness.com/pt-br/policy/",
+      "trecho": "Essa proibição se aplica independentemente de licenças, registros ou outras aprovações globais ou locais que sua empresa possa ter."
+    },
+    {
+      "afirmacao": "Na API, setores regulamentados não podem ter experiência de compra e venda; no app não se pode enviar mensagens sobre eles",
+      "fonte": "https://whatsappbusiness.com/pt-br/policy/",
+      "trecho": "Você não pode enviar mensagens sobre qualquer Setor regulamentado no app WhatsApp Business . Você não pode fornecer qualquer experiência comercial para comprar ou vender produtos ou serviços que sejam de Setores regulamentados"
+    },
+    {
+      "afirmacao": "Item recusado mostra exclamação vermelha e pode ter outra análise solicitada",
+      "fonte": "https://faq.whatsapp.com/780175293074108/?locale=pt_BR",
+      "trecho": "um ícone com um sinal de exclamação vermelho será exibido ao lado do item. ... Toque em Solicitar outra análise. Informe o motivo da contestação. Toque em Continuar."
+    },
+    {
+      "afirmacao": "Catálogo não é para anúncios",
+      "fonte": "https://faq.whatsapp.com/780175293074108/?locale=pt_BR",
+      "trecho": "foi desenvolvido para exibir seus produtos e serviços, e não para veicular ou exibir anúncios."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente conferiu todas as afirmações e os trechos do frontmatter contra o texto original; sem erro grave. Corrigidos 3 pontos menores: exceção de serviços agora ressalva que serviços médicos e de saúde seguem vetados; 'anúncios' trocado por 'itens e publicações à venda'/'oferecer'; passo 'Solicitar outra análise' com '(se a opção aparecer)'."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

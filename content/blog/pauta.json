@@ -634,13 +634,20 @@
       "id": "catalogo-whatsapp-business-politica-comercial",
       "servico": "lojas",
       "pergunta": "Catálogo do WhatsApp Business: o que a Política Comercial da Meta proíbe vender e quando vale ter loja virtual além do catálogo (conferir na Política Comercial e na ajuda oficial do catálogo; não repetir vender-pelo-whatsapp-ou-loja-virtual-quando-mudar)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "catalogo-whatsapp-business-o-que-a-meta-proibe"
     },
     {
       "id": "instagram-equipe-sem-senha-compartilhada",
       "servico": "consultoria",
       "pergunta": "Equipe usando o Instagram da empresa sem compartilhar a senha: como dar acesso pelo portfólio da Meta e o que cada permissão permite (conferir na Central de Ajuda para Empresas da Meta; complementar, sem repetir, funcionario-saiu-quais-acessos-da-empresa-tirar)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "politica-cancelamento-fontes-procon",
+      "servico": "agendamento",
+      "pergunta": "Multa por cancelamento tardio em serviço com hora marcada: o que Procons e Idec consideram abusivo (só com orientação oficial que trate de valor ou percentual; não repetir sinal-por-pix-horario-marcado)",
       "situacao": "ideia",
       "slug": null
     }
