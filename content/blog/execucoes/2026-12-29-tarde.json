@@ -1,0 +1,128 @@
+{
+  "turno": "2026-12-29-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "dinheiro-recebido-a-noite-e-no-fim-de-semana-limite-banco-central",
+  "inicio": "2026-12-29T18:09:22-03:00",
+  "fim": "2026-12-29T18:22:00-03:00",
+  "motivo": "Regra nova e oficial (Resolução BCB 639, publicada no DOU de 21/12/2026) que muda a rotina de pagamentos de empresas que recebem à noite e no fim de semana; outro assunto em relação ao artigo da manhã (catálogo do WhatsApp), que não precisava de correção nem complemento; serviço principal automacao, diferente do anterior (lojas).",
+  "temas": [
+    {
+      "tema": "Limite de uso de recursos recebidos à noite, fim de semana e feriado (Resolução BCB 639)",
+      "notas": "utilidade 5, servico 3, busca 5, original 4",
+      "decisao": "escolhido",
+      "motivo": "Mudança concreta com data, texto oficial e voto do BC abertos e lidos."
+    },
+    {
+      "tema": "Equipe no Instagram da empresa sem senha compartilhada (pauta)",
+      "notas": "utilidade 4, servico 3, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "Grande sobreposição com funcionario-saiu-quais-acessos-da-empresa-tirar; fontes achadas eram de terceiros."
+    },
+    {
+      "tema": "Perguntas e respostas no Perfil da Empresa no Google (pauta)",
+      "notas": "utilidade 3, servico 2, busca 3, original 3",
+      "decisao": "descartado",
+      "motivo": "Nenhuma fonte oficial confirmando a mudança na busca."
+    },
+    {
+      "tema": "Complemento ao artigo da manhã (catálogo do WhatsApp)",
+      "notas": "utilidade 2, servico 4, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Busca não trouxe novidade oficial depois da manhã que corrigisse ou complementasse o artigo."
+    }
+  ],
+  "pesquisas": [
+    "WhatsApp Business novidade dezembro 2026 empresas",
+    "Instagram conta profissional dar acesso funcionário sem compartilhar senha portfólio empresarial Meta permissões",
+    "Google Perfil da Empresa perguntas e respostas removido 2026",
+    "Banco Central Pix resolução dezembro 2026 nova regra recebedores empresas",
+    "ANPD dezembro 2026 regulamento agentes de pequeno porte nova resolução",
+    "\"Resolução BCB nº 639\" limite recursos recebidos período noturno",
+    "bcb.gov.br nota imprensa limite uso recursos recebidos noite fins de semana feriados fraudes contas laranja"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639",
+      "lida": true,
+      "como": "curl na API de normativos do BCB (api/conteudo/app/normativos/exibenormativo) + extração de texto",
+      "observacao": "Texto integral; publicada no DOU de 21/12/2026, Seção 1, p. 176."
+    },
+    {
+      "url": "https://normativos.bcb.gov.br/Votos/BCB/2026195/Voto_do_BC_195_2026.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Voto 195/2026-BCB, 13 páginas, com minuta anexa."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "lida": true,
+      "como": "WebFetch (curl recebeu resposta vazia)",
+      "observacao": "Lido o art. 18-A, § 1º (redação da LC 188/2021)."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "motivo": "curl recebeu resposta vazia; a mesma página foi lida por WebFetch"
+    },
+    {
+      "url": "notícias de veículos (Exame, Finsiders, BPMoney etc.) vistas na busca",
+      "motivo": "não abertas nem usadas; só serviram para achar a norma"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Limite acumulado de R$ 7.000 (pessoas naturais, inclusive empresários individuais) e R$ 30.000 (PJ não autorizadas) para uso de recursos recebidos nos períodos, excedente até o dia útil seguinte",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639",
+      "trecho": "não poderão ser utilizados até o dia útil seguinte para transações de pagamento cujo valor acumulado ultrapasse os limites de segurança transacional"
+    },
+    {
+      "afirmacao": "Períodos: 20h às 6h; sábado 0h a domingo 24h; feriado dia inteiro",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639",
+      "trecho": "período noturno: o intervalo compreendido entre as vinte horas de um dia e as seis horas do dia seguinte"
+    },
+    {
+      "afirmacao": "Saldo anterior não conta; cheque especial não é saldo anterior",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639",
+      "trecho": "devem ser considerados exclusivamente os recursos creditados na conta durante o período de referência, desconsiderado o saldo existente antes do início desse período"
+    },
+    {
+      "afirmacao": "Soma acumulada contra fracionamento; agendamentos contam",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639",
+      "trecho": "aplica-se também às transações de pagamento agendadas previamente pelo cliente cuja execução ocorra no período de referência"
+    },
+    {
+      "afirmacao": "Diligência reforçada 2h antes e depois, sem limite propriamente dito",
+      "fonte": "https://normativos.bcb.gov.br/Votos/BCB/2026195/Voto_do_BC_195_2026.pdf",
+      "trecho": "esses intervalos não passam a se submeter aos limites propriamente ditos, mas a um dever qualificado de monitoramento e atenção"
+    },
+    {
+      "afirmacao": "Limite maior a pedido, após diligência; não é direito do cliente; revisão anual; cadastro prévio de contas",
+      "fonte": "https://normativos.bcb.gov.br/Votos/BCB/2026195/Voto_do_BC_195_2026.pdf",
+      "trecho": "A ampliação, contudo, não constitui direito do cliente. Ela resulta de decisão fundamentada da instituição"
+    },
+    {
+      "afirmacao": "Informar clientes de 01/01 a 28/02/2027; obrigatório a partir de 01/03/2027",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639",
+      "trecho": "A observância dos limites de que trata o inciso I do caput é obrigatória a partir de 1º de março de 2027."
+    },
+    {
+      "afirmacao": "Motivação: contas de passagem que retransferem em poucos minutos",
+      "fonte": "https://normativos.bcb.gov.br/Votos/BCB/2026195/Voto_do_BC_195_2026.pdf",
+      "trecho": "valores obtidos mediante fraude são recebidos e, em seguida, retransferidos em poucos minutos"
+    },
+    {
+      "afirmacao": "MEI definido como empresário individual (ou empreendedor de certas atividades); leitura provável: faixa de R$ 7 mil",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "trecho": "seja empresário individual que se enquadre na definição do art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), ou o empreendedor que exerça"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente conferiu as 11 afirmações e os trechos do frontmatter contra o texto original; sem erro grave. Corrigidos 5 pontos menores: exemplo do bar passou a tratar o MEI como leitura provável; 'só movimenta em dia útil' virou 'em horário comercial de dia útil' (a noite de dia útil também conta); 'excede o valor' virou 'excede o limite'; revisão anual atribuída à resolução, separada da citação do voto; 'da zero hora às 24h'."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

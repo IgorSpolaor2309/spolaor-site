@@ -650,6 +650,27 @@
       "pergunta": "Multa por cancelamento tardio em serviço com hora marcada: o que Procons e Idec consideram abusivo (só com orientação oficial que trate de valor ou percentual; não repetir sinal-por-pix-horario-marcado)",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "limite-recursos-noturnos-bcb-639",
+      "servico": "automacao",
+      "pergunta": "Dinheiro recebido à noite, no fim de semana e no feriado: limite de uso da Resolução BCB 639/2026 a partir de 01/03/2027",
+      "situacao": "usado",
+      "slug": "dinheiro-recebido-a-noite-e-no-fim-de-semana-limite-banco-central"
+    },
+    {
+      "id": "limite-noturno-bcb-639-marco-2027",
+      "servico": "automacao",
+      "pergunta": "Perto de 01/03/2027, conferir se o Banco Central publicou ajuste ou orientação complementar à Resolução BCB 639 (feriados considerados, classificação do MEI) e atualizar o artigo dinheiro-recebido-a-noite-e-no-fim-de-semana-limite-banco-central (só com texto oficial do BCB)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "pix-emprestimo-julho-2027",
+      "servico": "lojas",
+      "pergunta": "Oferta de crédito durante o pagamento por Pix (regra anunciada pelo BC em 28/12/2026, implementação a partir de 01/07/2027): o que muda para quem recebe por Pix na loja; só com a resolução oficial aberta",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }
