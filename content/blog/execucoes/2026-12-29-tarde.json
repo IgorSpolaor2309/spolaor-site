@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-29-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "dinheiro-recebido-a-noite-e-no-fim-de-semana-limite-banco-central",
   "inicio": "2026-12-29T18:09:22-03:00",
@@ -123,6 +123,10 @@
     "observacoes": "Revisor independente conferiu as 11 afirmações e os trechos do frontmatter contra o texto original; sem erro grave. Corrigidos 5 pontos menores: exemplo do bar passou a tratar o MEI como leitura provável; 'só movimenta em dia útil' virou 'em horário comercial de dia útil' (a noite de dia útil também conta); 'excede o valor' virou 'excede o limite'; revisão anual atribuída à resolução, separada da citação do voto; 'da zero hora às 24h'."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-29T21:15:42.859Z",
+    "url": "https://blog.spolaortecnologia.com.br/dinheiro-recebido-a-noite-e-no-fim-de-semana-limite-banco-central",
+    "commit": "1096aaf77c3c05d5b98782b18db0f1f829e23e78",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
