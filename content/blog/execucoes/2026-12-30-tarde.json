@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-30-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "medico-pode-cobrar-falta-do-paciente-cfm",
   "inicio": "2026-12-30T18:09:10-03:00",
@@ -122,6 +122,10 @@
     "observacoes": "Subagente conferiu contra os textos originais: trechos e citações literais, datas corretas, links internos existentes. Apontou e foi corrigido: despacho 102 'respondeu a um médico' (passou a 'analisou consulta encaminhada ao CFM'); omissão de que a Diretoria aprovou o despacho em 25/06/2026; precisão sobre a redação do art. 59 no CEM; inferência sobre retenção de valor; regência 'à qual'; generalização do relato das confirmações; frase sobre CDC passada a recomendação."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-30T21:16:10.622Z",
+    "url": "https://blog.spolaortecnologia.com.br/medico-pode-cobrar-falta-do-paciente-cfm",
+    "commit": "5fea19f136a53f44890bd6a16643169efd9fc0bb",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
