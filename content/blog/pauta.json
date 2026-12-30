@@ -390,8 +390,8 @@
       "id": "cobranca-de-falta-horario-marcado",
       "servico": "agendamento",
       "pergunta": "Cobrar pela falta em horário marcado: o que dizem o CDC, o Idec e, para consultas médicas, os pareceres do CFM (ler os pareceres e o despacho 1012/2026 no site do CFM antes de escrever; não repetir o artigo de sinal por Pix)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "medico-pode-cobrar-falta-do-paciente-cfm"
     },
     {
       "id": "boleto-cartao-baixa-recebimentos",
@@ -676,6 +676,13 @@
       "id": "sistema-pronto-sob-medida-fontes",
       "servico": "sistemas",
       "pergunta": "Sistema pronto ou sob medida: retomar só com fonte de alta confiança (Sebrae, guia oficial) além de blogs de fornecedores de ERP",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "cfm-resolucao-art-59-falta",
+      "servico": "agendamento",
+      "pergunta": "Acompanhar se o CFM publica resolução alterando o art. 59 do Código de Ética Médica (taxa por falta, Despacho 1012/2026); se sair, atualizar o artigo medico-pode-cobrar-falta-do-paciente-cfm (só com o texto oficial no site do CFM)",
       "situacao": "ideia",
       "slug": null
     }

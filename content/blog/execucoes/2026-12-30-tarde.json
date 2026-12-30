@@ -1,0 +1,127 @@
+{
+  "turno": "2026-12-30-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "medico-pode-cobrar-falta-do-paciente-cfm",
+  "inicio": "2026-12-30T18:09:10-03:00",
+  "fim": "2026-12-30T18:14:59-03:00",
+  "motivo": "Item da pauta (cobranca-de-falta-horario-marcado): despacho do CFM de junho de 2026 sobre taxa por falta, com documentos oficiais do CFM e do Cremers abertos e lidos. Assunto diferente do artigo da manhã (contrato com fornecedor/LGPD), que não precisava de correção nem complemento; serviço principal diferente (agendamento).",
+  "temas": [
+    {
+      "tema": "Médico pode cobrar do paciente que faltou? Despachos CFM 102/2025 e 1012/2026",
+      "notas": "utilidade 5, servico 4, busca 5, original 4",
+      "decisao": "escolhido",
+      "motivo": "Dúvida frequente de clínicas; fontes primárias oficiais abertas; não repete o artigo de sinal por Pix nem o de reduzir faltas."
+    },
+    {
+      "tema": "Complemento ao artigo da manhã (contrato com fornecedor de sistema)",
+      "notas": "utilidade 2, servico 3, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Não surgiu novidade que corrija ou complemente o artigo da manhã."
+    },
+    {
+      "tema": "Agendar por mensagem custa caro: quando migrar para agendamento online",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Sem fonte de alta confiança aberta nesta execução para além de recomendação."
+    },
+    {
+      "tema": "Novidades de dezembro em Perfil da Empresa/WhatsApp/Instagram",
+      "notas": "utilidade 2, servico 2, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "A busca não trouxe mudança recente oficial relevante para os clientes."
+    }
+  ],
+  "pesquisas": [
+    "dezembro 2026 novidade Perfil da Empresa Google WhatsApp Business Instagram pequenas empresas mudança",
+    "CFM parecer cobrança consulta falta paciente não comparece despacho 2026",
+    "CFM resolução altera artigo 59 Código de Ética Médica taxa de agendamento falta paciente (extended)"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/despachos/BR/2025/102_2025.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Íntegra lida."
+    },
+    {
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/despachos/BR/2026/1012_2026.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Íntegra lida; aprovado em reunião de diretoria em 25/06/2026."
+    },
+    {
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2217_2018.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Art. 59 e lista de modificações (2.222/2018, 2.226/2019)."
+    },
+    {
+      "url": "https://cremers.org.br/wp-content/uploads/2024/10/PARECER-No-SEI-162024-A-legalidade-de-cobranca-de-consulta-agendada-que-o-paciente-nao-compareceu.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Íntegra lida."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lida": true,
+      "como": "WebFetch e curl (--http1.1, após duas respostas vazias)",
+      "observacao": "Arts. 6º III, 46, 51 IV."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://sistemas.cfm.org.br/normas/",
+      "motivo": "Busca de normas do CFM não abriu sem login/JS; não foi possível listar resoluções de 2026. O artigo diz apenas o que o PDF do CEM mostra e recomenda conferir no site do CFM."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Art. 59 do CEM veda remuneração por atendimentos não prestados",
+      "fonte": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2217_2018.pdf",
+      "trecho": "Art. 59 Oferecer ou aceitar remuneração ou vantagens por paciente encaminhado ou recebido, bem como por atendimentos não prestados."
+    },
+    {
+      "afirmacao": "Para o CFM (2025), taxa de agendamento ou multa afronta o art. 59",
+      "fonte": "https://sistemas.cfm.org.br/normas/arquivos/despachos/BR/2025/102_2025.pdf",
+      "trecho": "quaisquer soluções que o médico empreender para minorar os efeitos das ausências dos pacientes em consultas agendadas, como cobrança de taxa de agendamento, ou multas, afrontará o disposto no art. 59."
+    },
+    {
+      "afirmacao": "Paciente responde por perdas e danos que comprovadamente causou",
+      "fonte": "https://sistemas.cfm.org.br/normas/arquivos/despachos/BR/2025/102_2025.pdf",
+      "trecho": "o paciente responde por perdas e danos que comprovadamente tenha dado causa"
+    },
+    {
+      "afirmacao": "Cobrança antecipada a paciente que não comparece configura infração (parecer CRM-PR transcrito)",
+      "fonte": "https://sistemas.cfm.org.br/normas/arquivos/despachos/BR/2025/102_2025.pdf",
+      "trecho": "A cobrança antecipada de consulta a paciente que não compareça a consulta configura infração ao CEM."
+    },
+    {
+      "afirmacao": "Despacho 1012/2026: base no direito civil, mas esbarra no art. 59; mudança só por resolução; encaminhado à Diretoria",
+      "fonte": "https://sistemas.cfm.org.br/normas/arquivos/despachos/BR/2026/1012_2026.pdf",
+      "trecho": "A eventual flexibilização da vedação não poderá ocorrer por meio de um Parecer-Consulta. Exigirá, obrigatoriamente, a avaliação por resolução."
+    },
+    {
+      "afirmacao": "Proporcionalidade e abusividade cabem ao Procon e ao Judiciário",
+      "fonte": "https://sistemas.cfm.org.br/normas/arquivos/despachos/BR/2026/1012_2026.pdf",
+      "trecho": "matéria de competência exclusiva dos órgãos de defesa do consumidor (Procon) e do Poder Judiciário."
+    },
+    {
+      "afirmacao": "Cremers 2024 admitiu pagamento pelo tempo à disposição com acordo prévio",
+      "fonte": "https://cremers.org.br/wp-content/uploads/2024/10/PARECER-No-SEI-162024-A-legalidade-de-cobranca-de-consulta-agendada-que-o-paciente-nao-compareceu.pdf",
+      "trecho": "é possível o pagamento pelo tempo à disposição do médico quando o não comparecimento do paciente não foi informado com uma antecedência mínima razoável, desde que previamente acordado entre as partes."
+    },
+    {
+      "afirmacao": "CDC: contrato não obriga sem conhecimento prévio; nula cláusula de desvantagem exagerada",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "IV - estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu contra os textos originais: trechos e citações literais, datas corretas, links internos existentes. Apontou e foi corrigido: despacho 102 'respondeu a um médico' (passou a 'analisou consulta encaminhada ao CFM'); omissão de que a Diretoria aprovou o despacho em 25/06/2026; precisão sobre a redação do art. 59 no CEM; inferência sobre retenção de valor; regência 'à qual'; generalização do relato das confirmações; frase sobre CDC passada a recomendação."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
