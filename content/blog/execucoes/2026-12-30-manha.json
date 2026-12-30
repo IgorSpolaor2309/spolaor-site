@@ -1,0 +1,146 @@
+{
+  "turno": "2026-12-30-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "contrato-com-fornecedor-de-sistema-dados-dos-clientes-lgpd",
+  "inicio": "2026-12-30T08:06:29-03:00",
+  "fim": "2026-12-30T08:12:39-03:00",
+  "motivo": "Item da pauta (fornecedor-incidente-clausula-contrato), ampliado para o contrato com o fornecedor que guarda dados dos clientes (papéis de controlador e operador, finalidade, suboperadores, incidente, devolução dos dados). Dúvida de contratação ligada a sistemas e consultoria, com LGPD e materiais oficiais da ANPD abertos; serviço diferente do artigo anterior (automação).",
+  "temas": [
+    {
+      "tema": "Contrato com fornecedor de sistema/loja: o que prever sobre os dados dos clientes (LGPD, guia da ANPD)",
+      "notas": "utilidade 4, servico 4, busca 3, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais abertas sustentam todo o texto; complementa sem repetir os artigos de vazamento, pedido de dados e exportação."
+    },
+    {
+      "tema": "Oferta de crédito durante o pagamento por Pix (Resolução BCB 603, vigência 01/07/2027)",
+      "notas": "utilidade 2, servico 2, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Nota oficial do BC (publicada no gov.br, 09/11/2026) diz que para quem recebe o Pix nada muda; pouco útil para os clientes da Spolaor."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 4, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto em vários artigos publicados (loja-virtual-parece-golpe, direito de arrependimento, pedido atrasado)."
+    },
+    {
+      "tema": "Sistema pronto ou sob medida",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Busca só trouxe textos de fornecedores de ERP; sem fonte de alta confiança para além de recomendação."
+    }
+  ],
+  "pesquisas": [
+    "novidade dezembro 2026 WhatsApp Business Perfil da Empresa Google Pix pequenas empresas",
+    "Decreto 7.962/2013 informações obrigatórias loja virtual CNPJ endereço site",
+    "Banco Central resolução crédito no Pix oferta de empréstimo durante pagamento Pix julho 2027 (extended)",
+    "\"sistema pronto ou sob medida\" OR \"o que automatizar primeiro\" pequena empresa dúvidas contratação",
+    "bcb.gov.br nota imprensa 28/12/2026 empréstimo no Pix resolução BCB (extended, gov.br)",
+    "ANPD Guia Orientativo Definições dos Agentes de Tratamento de Dados Pessoais e do Encarregado pdf",
+    "ANPD guia agentes de tratamento nova versão 2025 2026 cláusulas contratuais operador"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Arts. 5º, 16, 18, 33, 39, 42, 46, 47, 48 lidos. Primeira tentativa de curl teve resposta vazia; a segunda abriu."
+    },
+    {
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/Segunda_Versao_do_Guia_de_Agentes_de_Tratamento_retificada.pdf/@@display-file/file",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Guia v2.0, abril de 2022, diretrizes não vinculantes; pars. 3, 16, 17, 53-62, 64-67 e exemplo 8."
+    },
+    {
+      "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Modificado em 28/11/2026; pergunta 6 (papel do operador) e prazo de três dias úteis."
+    },
+    {
+      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Art. 14 (prazo em dobro, com exceção)."
+    },
+    {
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/orgaos-colegiados/crsfn/acesso-a-informacao/noticias/2026/bc-reforca-protecao-ao-consumidor-com-novas-regras-para-oferta-e-contratacao-de-credito-1",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Usada só para descartar o tema do crédito no Pix; não citada no artigo."
+    }
+  ],
+  "fontesNaoAbertas": [],
+  "afirmacoes": [
+    {
+      "afirmacao": "Controlador decide sobre o tratamento; operador trata em nome do controlador",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "trecho": "VII - operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador;"
+    },
+    {
+      "afirmacao": "A LGPD não obriga contrato, mas a ANPD o trata como boa prática; itens que podem constar",
+      "fonte": "guia ANPD v2.0",
+      "trecho": "Ainda que a LGPD não determine expressamente que o controlador e o operador devam firmar um contrato sobre o tratamento de dados, tal ajuste se mostra como uma boa prática"
+    },
+    {
+      "afirmacao": "Exemplo do e-commerce de livros: loja controladora, serviços de pagamento operadores",
+      "fonte": "guia ANPD v2.0",
+      "trecho": "o canal que realiza a venda é o controlador dos dados pessoais, enquanto cada serviço de pagamento disponível será um operador diferente"
+    },
+    {
+      "afirmacao": "Operador segue instruções do controlador (art. 39)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "trecho": "Art. 39. O operador deverá realizar o tratamento segundo as instruções fornecidas pelo controlador"
+    },
+    {
+      "afirmacao": "Responsabilidade solidária do operador é exceção; em regra, é do controlador",
+      "fonte": "guia ANPD v2.0",
+      "trecho": "pode ser considerada como uma excepcionalidade, já que em regra a responsabilidade é do controlador"
+    },
+    {
+      "afirmacao": "Operador deve dar ciência de suboperador; autorização formal recomendada",
+      "fonte": "guia ANPD v2.0",
+      "trecho": "(iii) dar ciência ao controlador em caso de contrato com suboperador"
+    },
+    {
+      "afirmacao": "Operador avisa incidente sem demora injustificada; recomenda-se prever em contrato; prazo de 3 dias úteis",
+      "fonte": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+      "trecho": "Recomenda-se que as obrigações referentes à comunicação de incidentes entre controladores e operadores sejam estabelecidas em contrato"
+    },
+    {
+      "afirmacao": "Pequeno porte pode ter prazo em dobro, com exceções",
+      "fonte": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022",
+      "trecho": "Art. 14. Aos agentes de tratamento de pequeno porte será concedido prazo em dobro"
+    },
+    {
+      "afirmacao": "Medidas de segurança (art. 46) e dever mesmo após o término (art. 47)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "trecho": "obriga-se a garantir a segurança da informação prevista nesta Lei em relação aos dados pessoais, mesmo após o seu término."
+    },
+    {
+      "afirmacao": "Transferência internacional só nos casos do art. 33, entre eles cláusulas contratuais",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "trecho": "Art. 33. A transferência internacional de dados pessoais somente é permitida nos seguintes casos"
+    },
+    {
+      "afirmacao": "Eliminação dos dados após o término do tratamento, com exceções (art. 16)",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "trecho": "Art. 16. Os dados pessoais serão eliminados após o término de seu tratamento"
+    },
+    {
+      "afirmacao": "Direitos do titular exercidos, em regra, perante o controlador",
+      "fonte": "guia ANPD v2.0",
+      "trecho": "os direitos dos titulares (art. 18) são, em regra, exercidos em face do controlador"
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as 12 afirmações contra o texto das fontes: todas OK, sem problema bloqueante. Ajustes aplicados: 'pode deixar de agir' (era afirmado como fato), 'em regra' nos direitos do titular, 'ao tratar do controlador' no par. 17, duração do tratamento em vez de vigência do contrato, art. 16 com 'obrigação legal ou regulatória pelo controlador', descrição sem 'recomenda', 'em geral' no lugar de 'na maior parte dos casos', 'podem entrar' na chamada final. Acrescentada menção ao prazo em dobro (Res. CD/ANPD 2/2022, aberta nesta execução)."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

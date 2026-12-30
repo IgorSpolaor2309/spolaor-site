@@ -544,8 +544,8 @@
       "id": "fornecedor-incidente-clausula-contrato",
       "servico": "sistemas",
       "pergunta": "Contrato com fornecedor de sistema ou loja: o que prever sobre aviso de incidente de segurança e acesso aos dados (conferir na ANPD e no Guia de agentes de tratamento antes de escrever)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "contrato-com-fornecedor-de-sistema-dados-dos-clientes-lgpd"
     },
     {
       "id": "extorsao-avaliacoes-negativas-google",
@@ -669,6 +669,13 @@
       "id": "pix-emprestimo-julho-2027",
       "servico": "lojas",
       "pergunta": "Oferta de crédito durante o pagamento por Pix (regra anunciada pelo BC em 28/12/2026, implementação a partir de 01/07/2027): o que muda para quem recebe por Pix na loja; só com a resolução oficial aberta",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "sistema-pronto-sob-medida-fontes",
+      "servico": "sistemas",
+      "pergunta": "Sistema pronto ou sob medida: retomar só com fonte de alta confiança (Sebrae, guia oficial) além de blogs de fornecedores de ERP",
       "situacao": "ideia",
       "slug": null
     }
