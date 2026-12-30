@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-30-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "contrato-com-fornecedor-de-sistema-dados-dos-clientes-lgpd",
   "inicio": "2026-12-30T08:06:29-03:00",
@@ -141,6 +141,10 @@
     "observacoes": "Subagente conferiu as 12 afirmações contra o texto das fontes: todas OK, sem problema bloqueante. Ajustes aplicados: 'pode deixar de agir' (era afirmado como fato), 'em regra' nos direitos do titular, 'ao tratar do controlador' no par. 17, duração do tratamento em vez de vigência do contrato, art. 16 com 'obrigação legal ou regulatória pelo controlador', descrição sem 'recomenda', 'em geral' no lugar de 'na maior parte dos casos', 'podem entrar' na chamada final. Acrescentada menção ao prazo em dobro (Res. CD/ANPD 2/2022, aberta nesta execução)."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-30T11:13:48.446Z",
+    "url": "https://blog.spolaortecnologia.com.br/contrato-com-fornecedor-de-sistema-dados-dos-clientes-lgpd",
+    "commit": "c16198c435527de59486e8490eb6ee97d53c97b6",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
