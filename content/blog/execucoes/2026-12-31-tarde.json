@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-31-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "instagram-da-empresa-acesso-da-equipe-sem-senha",
   "inicio": "2026-12-31T18:09:14-03:00",
@@ -177,6 +177,10 @@
     "observacoes": "Subagente conferiu as afirmações contra o texto original das páginas: nenhum problema crítico; trechos do front matter literais. Corrigidos: explicado que acesso total e controle total são o mesmo nível; 'portfólio dele' trocado por 'próprio portfólio'; visibilidade dos dados separada em dois grupos; 'contas que a empresa segue' trocado por 'que essa conta do Instagram segue'; remoção de quem não tem 2FA marcada como temporária ('até que configure'); 'auditoria periódica' virou recomendação nossa; dependência da agência marcada como tendência prática; nuance de que o administrador pode precisar da senha de novo; tensão com e-mail de domínio público tratada no passo 3; conferência da 2FA no passo 5."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-31T21:16:14.899Z",
+    "url": "https://blog.spolaortecnologia.com.br/instagram-da-empresa-acesso-da-equipe-sem-senha",
+    "commit": "e05036c3324dac8d808a6474f867669cc73fc697",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
