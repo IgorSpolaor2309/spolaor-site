@@ -1,0 +1,182 @@
+{
+  "turno": "2026-12-31-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "instagram-da-empresa-acesso-da-equipe-sem-senha",
+  "inicio": "2026-12-31T18:09:14-03:00",
+  "fim": "2026-12-31T18:45:00-03:00",
+  "motivo": "Nenhuma novidade oficial depois do turno da manhã corrige ou complementa o artigo emprestimo-no-pix-o-que-muda-para-a-loja (buscas sem notícia do BCB de 31/12). Escolhido o item da pauta instagram-equipe-sem-senha-compartilhada: dúvida de operação comum, fontes oficiais da Meta lidas na íntegra, serviço (consultoria) diferente do da manhã (lojas) e da tarde anterior (agendamento). Complementa, sem repetir, funcionario-saiu-quais-acessos-da-empresa-tirar (que trata da saída; este trata de dar acesso e da tabela de permissões).",
+  "temas": [
+    {
+      "tema": "Equipe no Instagram da empresa sem senha compartilhada: portfólio empresarial e permissões por tarefa",
+      "notas": "utilidade 4, servico 3, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais lidas, inclusive a tabela de permissões do Instagram; ângulo diferente dos artigos existentes."
+    },
+    {
+      "tema": "Atualizar o artigo da manhã (Empréstimo no Pix) com novidade do dia",
+      "notas": "utilidade 2, servico 4, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Não houve novidade oficial depois da manhã."
+    },
+    {
+      "tema": "Certificado de 100 dias a partir de 15/03/2027",
+      "notas": "utilidade 3, servico 4, busca 2, original 1",
+      "decisao": "adiado",
+      "motivo": "Já coberto em chrome-aviso-site-sem-https; a pauta pede revisar perto da data."
+    },
+    {
+      "tema": "Resolução BCB 602 (publicidade de crédito)",
+      "notas": "utilidade 3, servico 4, busca 2, original 3",
+      "decisao": "adiado",
+      "motivo": "Mesmo serviço (lojas) e mesmo assunto (crédito) do artigo da manhã."
+    },
+    {
+      "tema": "Sistema pronto ou sob medida",
+      "notas": "utilidade 4, servico 5, busca 4, original 2",
+      "decisao": "adiado",
+      "motivo": "A busca só trouxe blogs de fornecedores de ERP, sem fonte independente."
+    }
+  ],
+  "pesquisas": [
+    "Banco Central Pix novidade 31 de dezembro 2026",
+    "WhatsApp Business Google Perfil da Empresa Instagram mudança janeiro 2027 empresas",
+    "\"sistema pronto ou sob medida\" pequena empresa dúvida como escolher",
+    "facebook.com/business/help permissões conta do Instagram portfólio empresarial conteúdo mensagens atividade da comunidade insights acesso parcial"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.facebook.com/business/help/442345745885606?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.facebook.com/business/help/1242256693745272?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": "aba 'Perfil do Instagram' aberta por clique para ler a tabela"
+    },
+    {
+      "url": "https://www.facebook.com/business/help/620548115562686?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.facebook.com/business/help/2169003770027706?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.facebook.com/business/help/1717412048538897?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.facebook.com/business/help/608572510632070?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": ""
+    },
+    {
+      "url": "https://www.facebook.com/business/help/299504287548592?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": "Lida, não citada."
+    },
+    {
+      "url": "https://www.facebook.com/business/help/325571851329683?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": "Lida, não citada."
+    },
+    {
+      "url": "https://www.facebook.com/business/help/708679622611131?locale=pt_BR",
+      "lida": true,
+      "como": "Chromium (Playwright) innerText",
+      "observacao": "Lida, não citada (só índice)."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://help.metricool.com/pt/article/permissoes-no-meta-business-manager-157mz0y",
+      "motivo": "guia de terceiro visto só no resultado de busca; não usado"
+    },
+    {
+      "url": "https://tecnoblog.net/responde/como-adicionar-um-administrador-no-instagram/",
+      "motivo": "visto só no resultado de busca; não usado"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Acesso parcial a um ativo permite tarefas específicas",
+      "fonte": "https://www.facebook.com/business/help/442345745885606?locale=pt_BR",
+      "trecho": "As pessoas com acesso parcial a um ativo de negócios podem realizar tarefas específicas que foram atribuídas a elas, como criar conteúdo, gerenciar anúncios e responder a mensagens."
+    },
+    {
+      "afirmacao": "Acesso total é o antigo controle total",
+      "fonte": "https://www.facebook.com/business/help/442345745885606?locale=pt_BR",
+      "trecho": "As pessoas com acesso total (anteriormente chamado de controle total) podem gerenciar tudo no portfólio empresarial"
+    },
+    {
+      "afirmacao": "Acesso temporário de 3 a 75 dias, revogação automática",
+      "fonte": "https://www.facebook.com/business/help/442345745885606?locale=pt_BR",
+      "trecho": "O acesso temporário fornece apenas acesso básico por um período mínimo de 3 dias e máximo de 75 dias. As permissões serão automaticamente revogadas quando o acesso expirar"
+    },
+    {
+      "afirmacao": "Finanças podem vir marcadas ao dar acesso total ao portfólio",
+      "fonte": "https://www.facebook.com/business/help/442345745885606?locale=pt_BR",
+      "trecho": "quando você concede acesso total a um portfólio a uma pessoa, a permissão para gerenciar as finanças do portfólio pode ser selecionada por padrão."
+    },
+    {
+      "afirmacao": "Tabela de permissões do Instagram (Conteúdo, Mensagens, Atividade da comunidade, Anúncios, Insights, Acesso total)",
+      "fonte": "https://www.facebook.com/business/help/1242256693745272?locale=pt_BR",
+      "trecho": "Enviar e responder a mensagens diretas como a conta do Instagram"
+    },
+    {
+      "afirmacao": "Acesso total ao Instagram: dar e tirar acesso exceto de quem criou; gerenciar tudo",
+      "fonte": "https://www.facebook.com/business/help/1242256693745272?locale=pt_BR",
+      "trecho": "Dar acesso a outras pessoas e removê-lo, exceto a pessoa que criou a conta do Instagram"
+    },
+    {
+      "afirmacao": "Requisitos: conta profissional, controle total, um só portfólio por conta",
+      "fonte": "https://www.facebook.com/business/help/620548115562686?locale=pt_BR",
+      "trecho": "Cada conta do Instagram só pode ser adicionada a um portfólio empresarial."
+    },
+    {
+      "afirmacao": "Convite pelo e-mail da conta do Facebook; acesso básico padrão",
+      "fonte": "https://www.facebook.com/business/help/2169003770027706?locale=pt_BR",
+      "trecho": "Por padrão, as pessoas recebem acesso básico quando são adicionadas a um portfólio empresarial."
+    },
+    {
+      "afirmacao": "Pode levar alguns dias para os recursos ficarem disponíveis",
+      "fonte": "https://www.facebook.com/business/help/2169003770027706?locale=pt_BR",
+      "trecho": "Pode levar alguns dias para que todos os recursos fiquem disponíveis para as pessoas que participam de um portfólio."
+    },
+    {
+      "afirmacao": "Parceiro com controle total não pode recompartilhar o ativo",
+      "fonte": "https://www.facebook.com/business/help/1717412048538897?locale=pt_BR",
+      "trecho": "Somente a organização proprietária do ativo pode compartilhá-lo com outro portfólio empresarial."
+    },
+    {
+      "afirmacao": "Duas pessoas com controle total; idealmente 10 ou menos",
+      "fonte": "https://www.facebook.com/business/help/608572510632070?locale=pt_BR",
+      "trecho": "Limite o controle total somente para quem precisa dele, idealmente 10 ou menos pessoas."
+    },
+    {
+      "afirmacao": "Exportar arquivo de permissões na aba Pessoas",
+      "fonte": "https://www.facebook.com/business/help/608572510632070?locale=pt_BR",
+      "trecho": "As pessoas com controle total do portfólio podem exportar um arquivo com permissões de usuário da aba Pessoas nas Configurações do Meta Business Suite."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as afirmações contra o texto original das páginas: nenhum problema crítico; trechos do front matter literais. Corrigidos: explicado que acesso total e controle total são o mesmo nível; 'portfólio dele' trocado por 'próprio portfólio'; visibilidade dos dados separada em dois grupos; 'contas que a empresa segue' trocado por 'que essa conta do Instagram segue'; remoção de quem não tem 2FA marcada como temporária ('até que configure'); 'auditoria periódica' virou recomendação nossa; dependência da agência marcada como tendência prática; nuance de que o administrador pode precisar da senha de novo; tensão com e-mail de domínio público tratada no passo 3; conferência da 2FA no passo 5."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

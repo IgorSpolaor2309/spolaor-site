@@ -641,8 +641,8 @@
       "id": "instagram-equipe-sem-senha-compartilhada",
       "servico": "consultoria",
       "pergunta": "Equipe usando o Instagram da empresa sem compartilhar a senha: como dar acesso pelo portfólio da Meta e o que cada permissão permite (conferir na Central de Ajuda para Empresas da Meta; complementar, sem repetir, funcionario-saiu-quais-acessos-da-empresa-tirar)",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "instagram-da-empresa-acesso-da-equipe-sem-senha"
     },
     {
       "id": "politica-cancelamento-fontes-procon",
@@ -697,6 +697,13 @@
       "id": "publicidade-credito-res-602-marco-2027",
       "servico": "lojas",
       "pergunta": "Resolução BCB 602 (publicidade e oferta ativa de crédito, vigência citada pela imprensa em 31/03/2027): conferir no texto oficial se afeta lojas que anunciam parcelamento por meio de parceiros financeiros antes de escrever",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "agencia-dona-do-portfolio-meta",
+      "servico": "consultoria",
+      "pergunta": "O Instagram da empresa está no portfólio da agência ou de um ex-funcionário: como pedir a remoção e trazer para o portfólio da empresa (conferir na Central de Ajuda para Empresas da Meta: remover ativo de portfólio e pedido de acesso total)",
       "situacao": "ideia",
       "slug": null
     }
