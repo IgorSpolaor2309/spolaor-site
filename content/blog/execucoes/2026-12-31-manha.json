@@ -1,0 +1,173 @@
+{
+  "turno": "2026-12-31-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "emprestimo-no-pix-o-que-muda-para-a-loja",
+  "inicio": "2026-12-31T08:06:28-03:00",
+  "fim": "2026-12-31T08:11:56-03:00",
+  "motivo": "Item da pauta (pix-emprestimo-julho-2027): o BC divulgou em 28/12/2026 o manual 8.0 do Pix (IN BCB 801) com o capítulo de Empréstimo no Pix, que complementa a Resolução BCB 603; todos os textos oficiais foram abertos e lidos. Dúvida que vai chegar às lojas ('dá para parcelar no Pix?', devolução). Serviço principal (lojas) diferente dos dois artigos anteriores (sistemas e agendamento).",
+  "temas": [
+    {
+      "tema": "Empréstimo no Pix (Res. BCB 603 e manual 8.0): o que muda para a loja que recebe",
+      "notas": "utilidade 4, servico 4, busca 4, original 4",
+      "decisao": "escolhido",
+      "motivo": "Novidade oficial recente com efeito concreto no atendimento e na devolução; fontes primárias do BCB lidas; ângulo do recebedor pouco coberto."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962/2013)",
+      "notas": "utilidade 4, servico 5, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto no artigo loja-virtual-parece-golpe-o-que-o-cliente-confere (art. 2º do decreto, CNPJ, endereço)."
+    },
+    {
+      "tema": "Novidades de dezembro em Perfil da Empresa/WhatsApp/Instagram",
+      "notas": "utilidade 2, servico 2, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "A busca só trouxe blogs de terceiros, sem mudança oficial recente relevante."
+    },
+    {
+      "tema": "Agendar por mensagem custa caro: quando migrar para agendamento online",
+      "notas": "utilidade 4, servico 5, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Mesmo serviço do artigo anterior (agendamento) e sem fonte de alta confiança nova."
+    }
+  ],
+  "pesquisas": [
+    "dezembro 2026 mudança Google Perfil da Empresa WhatsApp Business Instagram Pix lojas virtuais novidade pequenas empresas",
+    "Decreto 7.962/2013 informações obrigatórias loja virtual CNPJ endereço site dúvidas",
+    "Banco Central resolução crédito no Pix oferta de crédito no pagamento dezembro 2026 (extended)",
+    "bcb.gov.br notícia \"Empréstimo no Pix\" requisitos experiência do usuário versão 8.0"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "lida": true,
+      "como": "curl na API de normativos do BCB (exibenormativo) + extração do texto",
+      "observacao": "texto integral"
+    },
+    {
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=1",
+      "lida": true,
+      "como": "curl na API de normativos do BCB + extração do texto",
+      "observacao": "lido o art. 12 do Regulamento compilado"
+    },
+    {
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=801",
+      "lida": true,
+      "como": "curl na API de normativos do BCB + extração do texto",
+      "observacao": "texto integral, inclusive o histórico de revisão do manual"
+    },
+    {
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao8-0.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "lido o capítulo 17; o layout das telas de exemplo se mistura ao texto"
+    },
+    {
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IV_RequisitosMinimosparaExperienciadoUsuario.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "versão 7.3 em vigor; usada só para achar o link da 8.0; não citada"
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/28/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix.html",
+      "motivo": "cobertura de imprensa vista só no resultado de busca; não usada (fontes primárias lidas)"
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Resolução 603 entra em vigor em 1º/07/2027",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "trecho": "Esta Resolução entra em vigor em 1º de julho de 2027."
+    },
+    {
+      "afirmacao": "Manual 8.0 (IN 801) entra em vigor em 1º/07/2027",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=801",
+      "trecho": "Esta Instrução Normativa entra em vigor em 1º de julho de 2027."
+    },
+    {
+      "afirmacao": "Loja recebe o valor integral na hora, qualquer que seja o número de parcelas",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "trecho": "A transação Pix associada à operação de crédito é efetivada de forma imediata e integral ao usuário recebedor, independentemente do número de parcelas e do prazo de pagamento contratados pelo usuário pagador."
+    },
+    {
+      "afirmacao": "Só o PSP do pagador oferece, autorizado pelo BC; crédito concedido por IF autorizada; direto, parceria ou terceiros",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "trecho": "A oferta de que trata o caput somente pode ser realizada por participante na modalidade provedor de conta transacional autorizado a funcionar pelo Banco Central do Brasil."
+    },
+    {
+      "afirmacao": "Oferta facultativa e limitável por critérios do banco",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "trecho": "A oferta de crédito durante a iniciação de uma transação Pix é facultativa."
+    },
+    {
+      "afirmacao": "Autorização prévia, efeito após 24 horas, revogável a qualquer tempo",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "trecho": "A autorização de que trata o caput produz efeito vinte e quatro horas após a manifestação de vontade do usuário pagador."
+    },
+    {
+      "afirmacao": "Opção desabilitada por padrão",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao8-0.pdf",
+      "trecho": "sendo a opção desabilitada selecionada por padrão"
+    },
+    {
+      "afirmacao": "Crédito não supera o valor do Pix; vedado em agendado, saque e troco",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "trecho": "É vedada a oferta de crédito durante a iniciação de um Pix ao usuário pagador: I - em valor superior ao da transação Pix; II - em transações agendadas; ou III - em transações com finalidade de saque ou de troco."
+    },
+    {
+      "afirmacao": "Mecanismos aceitos: incisos I, II, III, IV e VI do art. 12 (chave, QR dinâmico, QR estático, iniciador, NFC); Pix Automático (V) fora",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "trecho": "A oferta de crédito de que trata o caput somente pode ocorrer na iniciação de transação Pix por meio dos mecanismos previstos no art. 12, caput, incisos I, II, III, IV ou VI."
+    },
+    {
+      "afirmacao": "Lista do art. 12 do Regulamento",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=1",
+      "trecho": "VI - aproximação de um dispositivo habilitado com tecnologia Near Field Communication – NFC a outro dispositivo com mesma tecnologia."
+    },
+    {
+      "afirmacao": "Cheque especial continua permitido; oferta exclusivamente conforme a seção",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "trecho": "O disposto no caput não impede a realização de uma transação Pix mediante utilização do cheque especial vinculado à conta de depósitos à vista."
+    },
+    {
+      "afirmacao": "Opção com saldo marcada por padrão quando o saldo basta",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao8-0.pdf",
+      "trecho": "selecionada por padrão sempre que o saldo for suficiente para pagamento integral do valor da transação."
+    },
+    {
+      "afirmacao": "Termo 'Empréstimo' obrigatório; sem maior destaque; parcelas máximas com 'com juros'",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao8-0.pdf",
+      "trecho": "O termo \"Empréstimo\" é de uso obrigatório para identificar a opção de pagamento que envolva contratação de crédito"
+    },
+    {
+      "afirmacao": "Área obrigatoriamente chamada 'Empréstimo no Pix'",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao8-0.pdf",
+      "trecho": "A área específica prevista neste item deve ser denominada \"Empréstimo no Pix\", termo obrigatório de nomenclatura padrão, que não constitui marca."
+    },
+    {
+      "afirmacao": "Devolução e MED se aplicam; valor devolvido vai para antecipar a liquidação, sem pedido do cliente",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "trecho": "o valor devolvido para a conta do usuário pagador deve ser integralmente destinado à antecipação da liquidação, total ou parcial, da operação de crédito contratada."
+    },
+    {
+      "afirmacao": "Banco avisa que podem restar juros, tributos e encargos",
+      "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao8-0.pdf",
+      "trecho": "Quando aplicável, informação de que poderão permanecer valores a pagar relacionados à operação de crédito, inclusive em decorrência de juros, tributos e demais encargos incidentes até a data da liquidação."
+    },
+    {
+      "afirmacao": "Contrato autoriza compartilhamento com o PSP do recebedor; documento futuro do BC sobre identificação",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=603",
+      "trecho": "deve conter cláusula específica que autorize o compartilhamento das informações sobre a contratação com o participante prestador de serviços de pagamento do usuário recebedor."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Subagente conferiu as afirmações contra o texto original: nenhum problema crítico; todas as afirmações e os trechos confirmados. Corrigidos: 'a loja continua recebendo um Pix comum' trocado por 'o valor chega como num Pix comum: inteiro e na hora' (há compartilhamento futuro de informação com o PSP do recebedor); 'restante sai do saldo' atribuído ao manual; incluídas as três formas de oferta (direta, parceria, terceiros); ordem das opções no app descrita como no manual; devolução 'total ou parcialmente'; data da IN 801 como data do ato; 'sabe' trocado por 'é informado'."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

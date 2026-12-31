@@ -669,8 +669,8 @@
       "id": "pix-emprestimo-julho-2027",
       "servico": "lojas",
       "pergunta": "Oferta de crédito durante o pagamento por Pix (regra anunciada pelo BC em 28/12/2026, implementação a partir de 01/07/2027): o que muda para quem recebe por Pix na loja; só com a resolução oficial aberta",
-      "situacao": "ideia",
-      "slug": null
+      "situacao": "usado",
+      "slug": "emprestimo-no-pix-o-que-muda-para-a-loja"
     },
     {
       "id": "sistema-pronto-sob-medida-fontes",
@@ -683,6 +683,20 @@
       "id": "cfm-resolucao-art-59-falta",
       "servico": "agendamento",
       "pergunta": "Acompanhar se o CFM publica resolução alterando o art. 59 do Código de Ética Médica (taxa por falta, Despacho 1012/2026); se sair, atualizar o artigo medico-pode-cobrar-falta-do-paciente-cfm (só com o texto oficial no site do CFM)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "emprestimo-no-pix-identificacao-recebedor",
+      "servico": "lojas",
+      "pergunta": "Acompanhar se o Banco Central publica o documento previsto no art. 15-I da Resolução BCB 603 (identificação das operações de Empréstimo no Pix) e se o recebedor passa a ver essa informação; se sair, atualizar o artigo emprestimo-no-pix-o-que-muda-para-a-loja (só com texto oficial do BCB)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "publicidade-credito-res-602-marco-2027",
+      "servico": "lojas",
+      "pergunta": "Resolução BCB 602 (publicidade e oferta ativa de crédito, vigência citada pela imprensa em 31/03/2027): conferir no texto oficial se afeta lojas que anunciam parcelamento por meio de parceiros financeiros antes de escrever",
       "situacao": "ideia",
       "slug": null
     }
