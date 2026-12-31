@@ -1,6 +1,6 @@
 {
   "turno": "2026-12-31-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "emprestimo-no-pix-o-que-muda-para-a-loja",
   "inicio": "2026-12-31T08:06:28-03:00",
@@ -168,6 +168,10 @@
     "observacoes": "Subagente conferiu as afirmações contra o texto original: nenhum problema crítico; todas as afirmações e os trechos confirmados. Corrigidos: 'a loja continua recebendo um Pix comum' trocado por 'o valor chega como num Pix comum: inteiro e na hora' (há compartilhamento futuro de informação com o PSP do recebedor); 'restante sai do saldo' atribuído ao manual; incluídas as três formas de oferta (direta, parceria, terceiros); ordem das opções no app descrita como no manual; devolução 'total ou parcialmente'; data da IN 801 como data do ato; 'sabe' trocado por 'é informado'."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2026-12-31T11:13:10.908Z",
+    "url": "https://blog.spolaortecnologia.com.br/emprestimo-no-pix-o-que-muda-para-a-loja",
+    "commit": "9af02ec4aa827b7859ead6feda577dba565454f2",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
