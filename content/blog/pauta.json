@@ -696,7 +696,7 @@
     {
       "id": "publicidade-credito-res-602-marco-2027",
       "servico": "lojas",
-      "pergunta": "Resolução BCB 602 (publicidade e oferta ativa de crédito, vigência citada pela imprensa em 31/03/2027): conferir no texto oficial se afeta lojas que anunciam parcelamento por meio de parceiros financeiros antes de escrever",
+      "pergunta": "Resolução BCB 602 (publicidade e oferta ativa de crédito, vigência citada pela imprensa em 31/03/2027): conferir no texto oficial se afeta lojas que anunciam parcelamento por meio de parceiros financeiros antes de escrever [01/01/2027: texto oficial lido; trata de instituições financeiras e de pagamento, não de lojas — só retomar se houver efeito concreto para lojistas]",
       "situacao": "ideia",
       "slug": null
     },
@@ -704,6 +704,20 @@
       "id": "agencia-dona-do-portfolio-meta",
       "servico": "consultoria",
       "pergunta": "O Instagram da empresa está no portfólio da agência ou de um ex-funcionário: como pedir a remoção e trazer para o portfólio da empresa (conferir na Central de Ajuda para Empresas da Meta: remover ativo de portfólio e pedido de acesso total)",
+      "situacao": "ideia",
+      "slug": null
+    },
+    {
+      "id": "preco-errado-loja-virtual",
+      "servico": "lojas",
+      "pergunta": "Preço errado na loja virtual: a loja é obrigada a vender pelo valor anunciado?",
+      "situacao": "usado",
+      "slug": "preco-errado-na-loja-virtual-e-obrigada-a-vender"
+    },
+    {
+      "id": "estoque-esgotado-apos-venda",
+      "servico": "lojas",
+      "pergunta": "Produto vendido sem estoque na loja virtual: o que a loja deve oferecer ao cliente (art. 35 do CDC) e como sincronizar estoque entre loja, marketplace e loja física (conferir no CDC e em orientação oficial de Procon; não repetir preco-errado-na-loja-virtual-e-obrigada-a-vender)",
       "situacao": "ideia",
       "slug": null
     }

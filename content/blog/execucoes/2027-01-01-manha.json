@@ -1,0 +1,173 @@
+{
+  "turno": "2027-01-01-manha",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "preco-errado-na-loja-virtual-e-obrigada-a-vender",
+  "inicio": "2027-01-01T08:06:46-03:00",
+  "fim": "2027-01-01T08:15:25-03:00",
+  "motivo": "Dúvida real e frequente de operação de loja virtual (preço anunciado errado: a loja é obrigada a vender?), sustentada por texto legal (CDC, Lei 10.962/2004, Decreto 7.962/2013), notícia oficial do STJ e orientações do Procon-MG e do Idec, todas abertas e lidas. Serviço principal (lojas) diferente do artigo anterior (consultoria). Não repete artigos existentes: pedido-atrasado e loja-parece-golpe usam o art. 35/Decreto 7.962 para outros assuntos; nenhum trata de erro de preço.",
+  "temas": [
+    {
+      "tema": "Preço errado na loja virtual: obrigação de vender e exceção do erro grosseiro",
+      "notas": "utilidade 5, servico 4, busca 5, original 4",
+      "decisao": "escolhido",
+      "motivo": "Fontes oficiais lidas na íntegra; assunto inédito no blog."
+    },
+    {
+      "tema": "Informações obrigatórias na loja virtual (Decreto 7.962, pauta informacoes-obrigatorias-venda-online)",
+      "notas": "utilidade 4, servico 5, busca 4, original 1",
+      "decisao": "descartado",
+      "motivo": "Já coberto por loja-virtual-parece-golpe-o-que-o-cliente-confere, vender-pelo-whatsapp-ou-loja-virtual-quando-mudar e cliente-desistiu-da-compra-online."
+    },
+    {
+      "tema": "Tabela de preços da API do WhatsApp em 1º/01/2027",
+      "notas": "utilidade 2, servico 4, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Página oficial da Meta aberta: mudanças de 1º/01/2027 não citam o Brasil (só Índia, Indonésia, Colômbia e ajuste cambial); nada a atualizar."
+    },
+    {
+      "tema": "Perguntas e respostas no Perfil da Empresa (pauta perguntas-respostas-perfil-google)",
+      "notas": "utilidade 4, servico 3, busca 4, original 3",
+      "decisao": "adiado",
+      "motivo": "A página oficial aberta (developers.google.com sunset-dates) só confirma o fim da API em 03/11/2025; a remoção do recurso para o usuário continua sem página oficial da Ajuda (a URL 7421661 deu 404)."
+    },
+    {
+      "tema": "Resolução BCB 602 (pauta publicidade-credito-res-602-marco-2027)",
+      "notas": "utilidade 2, servico 2, busca 2, original 3",
+      "decisao": "descartado",
+      "motivo": "Texto oficial aberto: trata de autorização seletiva de propaganda e oferta ativa por instituições financeiras e de pagamento, não de lojas."
+    },
+    {
+      "tema": "CBS/IBS na nota fiscal em 2027",
+      "notas": "utilidade 4, servico 2, busca 4, original 2",
+      "decisao": "descartado",
+      "motivo": "Fora do foco dos serviços e com resultados de busca contraditórios (suposto adiamento para março); sem fonte oficial aberta."
+    }
+  ],
+  "pesquisas": [
+    "mudanças janeiro 2027 Pix WhatsApp Business Google Perfil da Empresa pequenas empresas",
+    "loja virtual informações obrigatórias site Decreto 7.962/2013 CNPJ endereço o que precisa aparecer",
+    "política de cancelamento serviço agendado Procon orientação consumidor remarcação",
+    "WhatsApp Business Platform pricing update January 1 2027 rate card changes",
+    "support.google.com Perfil da Empresa \"perguntas e respostas\" descontinuado ajuda oficial",
+    "CBS 2027 começa cobrança 1º de janeiro 2027 Simples Nacional nota fiscal campos IBS CBS obrigatórios Receita Federal",
+    "STJ erro grosseiro preço loja virtual não obriga fornecedor cumprir oferta notícia stj.jus.br",
+    "Procon orientação erro de preço anunciado internet consumidor direito oferta art. 35",
+    "\"Erro grosseiro de sistema não obriga empresas a emitir passagens\" stj.jus.br"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lida": true,
+      "como": "curl + extração de texto (e WebFetch)",
+      "observacao": "Arts. 30 e 35."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm",
+      "lida": true,
+      "como": "curl + extração de texto (e WebFetch)",
+      "observacao": "Art. 5º."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Art. 4º, V e parágrafo único."
+    },
+    {
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/Erro-grosseiro-de-sistema-nao-obriga-empresas-a-emitir-passagens-compradas-a-preco-muito-baixo.aspx",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Notícia completa do STJ, 16/06/2020."
+    },
+    {
+      "url": "https://www.mpmg.mp.br/data/files/DC/87/08/08/1A44A7109CEB34A7760849A8/Notas%20T_cnicas%20n_%2001_SEDC_C_digo%20de%20Defesa%20do%20Consumidor_Erratas%20sobre%20ofertas%20publicit_rias%20em%20preju_zo%20ao%20consumidor_Procon-MG_12%20de%20novemb.pdf",
+      "lida": true,
+      "como": "curl+pdftotext",
+      "observacao": "Nota técnica inteira (5 páginas)."
+    },
+    {
+      "url": "https://idec.org.br/materia/anunciou-e-nao-cumpriu",
+      "lida": true,
+      "como": "curl (versão de impressão idec.org.br/print/30649 e URL canônica)",
+      "observacao": "Página sem data visível."
+    },
+    {
+      "url": "https://developers.facebook.com/docs/whatsapp/pricing",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Usada só para descartar o tema da tabela de 1º/01/2027."
+    },
+    {
+      "url": "https://developers.google.com/my-business/content/sunset-dates",
+      "lida": true,
+      "como": "WebFetch",
+      "observacao": "Usada só para avaliar o tema de perguntas e respostas."
+    },
+    {
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=602",
+      "lida": true,
+      "como": "curl na API de normativos do BCB",
+      "observacao": "Usada só para descartar o tema."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://support.google.com/business/answer/7421661?hl=pt-BR",
+      "motivo": "HTTP 404; não usada."
+    },
+    {
+      "url": "https://www.tjrj.jus.br/web/portal-conhecimento/noticias/noticia/-/visualizar-conteudo/5736540/7313706",
+      "motivo": "HTTP 502 e erro de certificado; substituída pela notícia original do STJ."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "Publicidade suficientemente precisa obriga o fornecedor e integra o contrato (CDC art. 30).",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "Art. 30. Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato"
+    },
+    {
+      "afirmacao": "Se o fornecedor recusa a oferta, o consumidor escolhe entre cumprimento forçado, equivalente ou rescisão com restituição (CDC art. 35).",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "trecho": "o consumidor poderá, alternativamente e à sua livre escolha: I - exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade; II - aceitar outro produto ou prestação de serviço equivalente; III - rescindir o contrato"
+    },
+    {
+      "afirmacao": "Divergência de preços para o mesmo produto: vale o menor.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm",
+      "trecho": "Art. 5º No caso de divergência de preços para o mesmo produto entre os sistemas de informação de preços utilizados pelo estabelecimento, o consumidor pagará o menor dentre eles."
+    },
+    {
+      "afirmacao": "STJ (REsp 1.794.991, 3ª Turma, 2020): erro grosseiro com cancelamento em dois dias e sem cobrança afastou a emissão das passagens.",
+      "fonte": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/Erro-grosseiro-de-sistema-nao-obriga-empresas-a-emitir-passagens-compradas-a-preco-muito-baixo.aspx",
+      "trecho": "O colegiado, levando em conta que a reserva foi cancelada dois dias depois e que não houve cobrança no cartão de crédito, entendeu que não seria possível, em razão de um erro grosseiro no sistema de preços do site, exigir a emissão dos bilhetes de viagem."
+    },
+    {
+      "afirmacao": "No mesmo caso, a condenação de R$ 2 mil por danos morais foi mantida.",
+      "fonte": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/Erro-grosseiro-de-sistema-nao-obriga-empresas-a-emitir-passagens-compradas-a-preco-muito-baixo.aspx",
+      "trecho": "Por não considerar o valor irrisório ou exagerado, a Terceira Turma manteve a indenização por danos morais em R$ 2 mil."
+    },
+    {
+      "afirmacao": "Procon-MG: só o erro flagrantemente grosseiro afastaria, em tese, a oferta; errata pela mesma via e com mesmo destaque; estoque como desculpa.",
+      "fonte": "https://www.mpmg.mp.br/data/files/DC/87/08/08/1A44A7109CEB34A7760849A8/Notas%20T_cnicas%20n_%2001_SEDC_C_digo%20de%20Defesa%20do%20Consumidor_Erratas%20sobre%20ofertas%20publicit_rias%20em%20preju_zo%20ao%20consumidor_Procon-MG_12%20de%20novemb.pdf",
+      "trecho": "A errata deverá ser publicada pela mesma via de divulgação do anúncio retificado, bem como em banners localizados na entrada de todas as lojas participantes da promoção."
+    },
+    {
+      "afirmacao": "Idec: diferença muito grande afasta o direito ao preço menor; exemplo do celular de R$ 2.000 por R$ 20.",
+      "fonte": "https://idec.org.br/materia/anunciou-e-nao-cumpriu",
+      "trecho": "se o valor causar surpresa e/ou estranhamento ao consumidor (por exemplo, um celular que custa R$ 2.000 anunciado por R$ 20), este não pode exigir que o produto seja vendido pelo preço errado"
+    },
+    {
+      "afirmacao": "Loja virtual deve responder às demandas do atendimento eletrônico em até cinco dias.",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "trecho": "Parágrafo único. A manifestação do fornecedor às demandas previstas no inciso V do caput será encaminhada em até cinco dias ao consumidor."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu os trechos e as citações contra o texto original: todos batem. Apontou 13 ajustes (nenhum grave), todos aplicados: a extensão do art. 5º da Lei 10.962 a anúncio e carrinho passou a ser atribuída ao Idec ou marcada como tendência; foi retirada a relação sem fonte entre divergência de preço e erro grosseiro; a comparação de custo virou recomendação; a errata passou a ter 'no mínimo o mesmo destaque', como diz a nota do Procon-MG; foi acrescentado 'em tese' e 'só o caso concreto'; as inferências foram marcadas como 'tende a'; a fala passou a ser atribuída a Igor Britto (Idec); ficou 'condenadas a pagar' em vez de 'pagaram'; o frete entrou como recomendação; o prazo de 5 dias foi separado do prazo do Procon; a chamada para a Spolaor ficou com 'podem incluir'; mais ajustes de estilo."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}
