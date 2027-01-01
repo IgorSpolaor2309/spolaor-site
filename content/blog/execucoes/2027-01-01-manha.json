@@ -1,6 +1,6 @@
 {
   "turno": "2027-01-01-manha",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "preco-errado-na-loja-virtual-e-obrigada-a-vender",
   "inicio": "2027-01-01T08:06:46-03:00",
@@ -168,6 +168,10 @@
     "observacoes": "Revisor independente (subagente) conferiu os trechos e as citações contra o texto original: todos batem. Apontou 13 ajustes (nenhum grave), todos aplicados: a extensão do art. 5º da Lei 10.962 a anúncio e carrinho passou a ser atribuída ao Idec ou marcada como tendência; foi retirada a relação sem fonte entre divergência de preço e erro grosseiro; a comparação de custo virou recomendação; a errata passou a ter 'no mínimo o mesmo destaque', como diz a nota do Procon-MG; foi acrescentado 'em tese' e 'só o caso concreto'; as inferências foram marcadas como 'tende a'; a fala passou a ser atribuída a Igor Britto (Idec); ficou 'condenadas a pagar' em vez de 'pagaram'; o frete entrou como recomendação; o prazo de 5 dias foi separado do prazo do Procon; a chamada para a Spolaor ficou com 'podem incluir'; mais ajustes de estilo."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2027-01-01T11:16:36.771Z",
+    "url": "https://blog.spolaortecnologia.com.br/preco-errado-na-loja-virtual-e-obrigada-a-vender",
+    "commit": "a1fd1a890594b4a35b9de5e5694312fca14973ba",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
