@@ -1,0 +1,143 @@
+{
+  "turno": "2027-01-01-tarde",
+  "situacao": "enviado",
+  "acao": "novo",
+  "artigo": "pix-vai-ser-taxado-em-2027-split-payment",
+  "inicio": "2027-01-01T18:09:15-03:00",
+  "fim": "2027-01-01T18:15:43-03:00",
+  "motivo": "Boato de 'taxação do Pix' em 2027 levou comércios a anunciar que só aceitariam dinheiro; Receita Federal e CGIBS publicaram em 30/12/2026 comunicado oficial sobre o split payment e, em 23/12/2026, o adiamento da CBS/IBS para 01/03/2027. Dúvida real, recente e com fontes oficiais lidas. Não é correção nem complemento do artigo da manhã (preço errado na loja virtual); serviço principal (automação) diferente do da manhã (lojas). O tema CBS, descartado de manhã por falta de fonte oficial, agora tem comunicado oficial aberto.",
+  "temas": [
+    {
+      "tema": "Pix vai ser taxado em 2027? Split payment e adiamento da CBS/IBS",
+      "notas": "utilidade 5, servico 3, busca 5, original 4",
+      "decisao": "escolhido",
+      "motivo": "Comunicados oficiais de 23/12 e 30/12/2026 e LC 214 lidos; assunto inédito no blog."
+    },
+    {
+      "tema": "Instagram no portfólio da agência (pauta agencia-dona-do-portfolio-meta)",
+      "notas": "utilidade 4, servico 3, busca 3, original 2",
+      "decisao": "adiado",
+      "motivo": "Sobrepõe em boa parte instagram-da-empresa-acesso-da-equipe-sem-senha (publicado ontem à tarde, também consultoria) e funcionario-saiu-quais-acessos-da-empresa-tirar."
+    },
+    {
+      "tema": "Janela gratuita de anúncio que leva ao WhatsApp (pauta janela-gratuita-anuncio-whatsapp)",
+      "notas": "utilidade 3, servico 4, busca 3, original 2",
+      "decisao": "descartado",
+      "motivo": "Já explicada em whatsapp-api-cobranca-mensagens-de-servico."
+    },
+    {
+      "tema": "Política de cancelamento de serviço agendado (pauta politica-cancelamento-servico-agendado)",
+      "notas": "utilidade 4, servico 4, busca 3, original 1",
+      "decisao": "descartado",
+      "motivo": "Coberta por sinal-por-pix-horario-marcado e medico-pode-cobrar-falta-do-paciente-cfm; buscas só trouxeram cartilhas genéricas."
+    },
+    {
+      "tema": "Atualizar o artigo da manhã (preco-errado-na-loja-virtual-e-obrigada-a-vender)",
+      "notas": "utilidade 2, servico 4, busca 2, original 1",
+      "decisao": "descartado",
+      "motivo": "Nenhuma novidade surgida depois da manhã que o corrija ou complemente."
+    }
+  ],
+  "pesquisas": [
+    "novidades janeiro 2027 WhatsApp Business Instagram Google Perfil da Empresa pequenas empresas mudança",
+    "Meta Business Help Center remove asset from business portfolio request full access Instagram account agency",
+    "Procon cancelamento serviço agendado remarcação multa orientação consumidor salão clínica",
+    "Banco Central Pix novidade dezembro 2026 janeiro 2027 comerciantes regra nova",
+    "ANPD dezembro 2026 regulamento agentes de pequeno porte nova resolução",
+    "Receita Federal esclarece Pix não será tributado reforma tributária split payment 2027 gov.br",
+    "\"split payment\" Pix taxação falso nota Receita Federal dezembro 2026 (gov.br)",
+    "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária 1º de março 2027"
+  ],
+  "fontesAbertas": [
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Comunicado completo de 30/12/2026."
+    },
+    {
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Mesmo texto no site do Ministério da Fazenda; não citada no artigo."
+    },
+    {
+      "url": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "lida": true,
+      "como": "curl + extração de texto (e WebFetch)",
+      "observacao": "Comunicado de 23/12/2026 com perguntas e respostas; a primeira tentativa de curl foi recusada pelo servidor, a segunda abriu."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Arts. 27, 31 e 33."
+    },
+    {
+      "url": "https://portal6.com.br/2026/12/19/comerciantes-divulgam-que-nao-vao-aceitar-mais-pix-a-partir-de-janeiro-de-2027/",
+      "lida": true,
+      "como": "curl + extração de texto",
+      "observacao": "Reportagem usada só para descrever o boato; a data de início da CBS citada nela (janeiro) foi superada pelo comunicado de 23/12 e não foi usada."
+    }
+  ],
+  "fontesNaoAbertas": [
+    {
+      "url": "https://cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+      "motivo": "Servidor recusou a requisição (Request Rejected); substituída pela página da Receita Federal com o mesmo comunicado."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "afirmacao": "O split payment não cria tributo nem cobrança adicional sobre pagamentos; é forma de recolher CBS e IBS já devidos; sem taxa de uso pelo governo.",
+      "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+      "trecho": "O split payment não cria tributos, não aumenta a carga tributária e não representa uma cobrança adicional sobre pagamentos ou transferências financeiras. Trata-se exclusivamente de uma forma de recolhimento da CBS e do IBS já devidos nas operações, sem cobrança de taxas de utilização pelo governo."
+    },
+    {
+      "afirmacao": "Primeira etapa gradual a partir de 2027, conclusão prevista para 2028, opcional e só B2B, sem vendas a consumidor final pessoa física.",
+      "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+      "trecho": "a primeira etapa de implementação do split payment ocorrerá gradualmente, a partir de 2027, com conclusão prevista para 2028. [...] Sua utilização será opcional e restrita às operações entre empresas (B2B), sem aplicação às vendas de bens e serviços para consumidores finais pessoas físicas."
+    },
+    {
+      "afirmacao": "Principais instituições financeiras aptas no segundo semestre de 2027.",
+      "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+      "trecho": "A expectativa é que, no segundo semestre de 2027, as principais instituições financeiras estejam aptas a oferecer a funcionalidade."
+    },
+    {
+      "afirmacao": "CBS, IBS e Imposto Seletivo começam em 01/03/2027, em cumprimento a acordo judicial homologado pelo relator e submetido a referendo do Plenário do STF.",
+      "fonte": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "trecho": "O início definitivo e improrrogável da incidência e cobrança da CBS, do IBS e do Imposto Seletivo, novos tributos criados na Reforma Tributária do Consumo, será em 1º de março de 2027."
+    },
+    {
+      "afirmacao": "Até 28/02/2027 seguem PIS/Cofins, IPI e IOF-Seguros; destaque de CBS/IBS é teste sem cobrança.",
+      "fonte": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "trecho": "Até 28/02/2027 continua a incidência e cobrança de PIS/Cofins, IPI e IOF-Seguros sujeitos a exatamente o mesmo regime jurídico e às mesmas obrigações tributárias vigentes atualmente."
+    },
+    {
+      "afirmacao": "Simples 'puro' não precisa modificar procedimentos até 28/02/2027; demais destacam com alíquotas reais de 10,4% (CBS) e 0,1% (IBS) desde 01/01/2027.",
+      "fonte": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "trecho": "os destaques de CBS e IBS nos documentos fiscais deverão ser realizados com indicação das alíquotas reais da CBS (10,4%) e do IBS (0,1%), aplicando-se eventuais redutores. Exceção: as empresas do Simples Nacional não optantes pelo regime regular da CBS e IBS"
+    },
+    {
+      "afirmacao": "Cinco modalidades de extinção de débitos de IBS e CBS (art. 27 da LC 214).",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "trecho": "I - compensação com créditos [...] II - pagamento pelo contribuinte; III - recolhimento na liquidação financeira da operação ( split payment ) [...] IV - recolhimento pelo adquirente [...] V - pagamento por aquele a quem esta Lei Complementar atribuir responsabilidade."
+    },
+    {
+      "afirmacao": "Prestadores de pagamento segregam e recolhem IBS e CBS na liquidação (art. 31).",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "trecho": "os prestadores de serviços de pagamento eletrônico e as instituições operadoras de sistemas de pagamentos deverão segregar e recolher ao Comitê Gestor do IBS e à RFB, no momento da liquidação financeira da transação ( split payment ), os valores do IBS e da CBS"
+    },
+    {
+      "afirmacao": "Avisos de comércios nas redes diziam que não aceitariam Pix; justificativa confunde imposto e forma de recolher.",
+      "fonte": "https://portal6.com.br/2026/12/19/comerciantes-divulgam-que-nao-vao-aceitar-mais-pix-a-partir-de-janeiro-de-2027/",
+      "trecho": "A justificativa sobre os pagamentos eletrônicos confunde duas coisas: o imposto devido na venda e a forma de recolhê-lo."
+    }
+  ],
+  "revisao": {
+    "situacao": "aprovado",
+    "observacoes": "Revisor independente (subagente) conferiu as afirmações e os trechos contra o texto extraído das fontes: todos conferem, sem erro grave. Ajustes aplicados: citação literal corrigida ('opcional e restrita'); frase do Portal 6 passou a ir entre aspas; 'Dois pontos da lei' virou 'Dois pontos' e o ponto sobre pagamento em dinheiro passou a citar o comunicado; 'sem split a própria empresa paga' virou 'quitado pelas outras modalidades, em geral pela própria empresa'; 'imposto devido continua o mesmo' (nuance do art. 33); descrição atribuída à Receita e ao CGIBS e sem sugerir que já funciona; acordo judicial descrito como sujeito a referendo do Plenário do STF; concordância corrigida; seção de tecnologia marcada como avaliação nossa e ligada à CBS/IBS nas notas; acrescentada a regra de destaque com alíquotas reais para quem não é do Simples puro."
+  },
+  "verificacao": {
+    "situacao": "pendente"
+  }
+}

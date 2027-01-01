@@ -720,6 +720,20 @@
       "pergunta": "Produto vendido sem estoque na loja virtual: o que a loja deve oferecer ao cliente (art. 35 do CDC) e como sincronizar estoque entre loja, marketplace e loja física (conferir no CDC e em orientação oficial de Procon; não repetir preco-errado-na-loja-virtual-e-obrigada-a-vender)",
       "situacao": "ideia",
       "slug": null
+    },
+    {
+      "id": "pix-taxado-split-payment-2027",
+      "servico": "automacao",
+      "pergunta": "Pix vai ser taxado em 2027? O que o split payment muda para quem recebe por Pix",
+      "situacao": "usado",
+      "slug": "pix-vai-ser-taxado-em-2027-split-payment"
+    },
+    {
+      "id": "split-payment-etapa-obrigatoria",
+      "servico": "automacao",
+      "pergunta": "Acompanhar no site da Receita Federal/CGIBS se sai ato com data da etapa obrigatória do split payment ou aplicação a vendas a consumidor final, e o referendo do STF ao acordo do adiamento (01/03/2027); se sair, atualizar o artigo pix-vai-ser-taxado-em-2027-split-payment (só com texto oficial)",
+      "situacao": "ideia",
+      "slug": null
     }
   ]
 }
