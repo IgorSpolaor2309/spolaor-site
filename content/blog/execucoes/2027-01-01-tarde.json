@@ -1,6 +1,6 @@
 {
   "turno": "2027-01-01-tarde",
-  "situacao": "enviado",
+  "situacao": "publicado",
   "acao": "novo",
   "artigo": "pix-vai-ser-taxado-em-2027-split-payment",
   "inicio": "2027-01-01T18:09:15-03:00",
@@ -138,6 +138,10 @@
     "observacoes": "Revisor independente (subagente) conferiu as afirmações e os trechos contra o texto extraído das fontes: todos conferem, sem erro grave. Ajustes aplicados: citação literal corrigida ('opcional e restrita'); frase do Portal 6 passou a ir entre aspas; 'Dois pontos da lei' virou 'Dois pontos' e o ponto sobre pagamento em dinheiro passou a citar o comunicado; 'sem split a própria empresa paga' virou 'quitado pelas outras modalidades, em geral pela própria empresa'; 'imposto devido continua o mesmo' (nuance do art. 33); descrição atribuída à Receita e ao CGIBS e sem sugerir que já funciona; acordo judicial descrito como sujeito a referendo do Plenário do STF; concordância corrigida; seção de tecnologia marcada como avaliação nossa e ligada à CBS/IBS nas notas; acrescentada a regra de destaque com alíquotas reais para quem não é do Simples puro."
   },
   "verificacao": {
-    "situacao": "pendente"
+    "situacao": "ok",
+    "em": "2027-01-01T21:16:54.651Z",
+    "url": "https://blog.spolaortecnologia.com.br/pix-vai-ser-taxado-em-2027-split-payment",
+    "commit": "fab593be070a03353434c3e883e9da1352d904c9",
+    "detalhes": "Página no ar com título, canonical, sem noindex e no sitemap."
   }
 }
